@@ -59,5 +59,11 @@
     "r2": 0.95,
     "class": "open-weight models of 30B total parameters or fewer",
     "projection": "by the end of 2026"
+  },
+  "fully_open": {
+    "patterns": [
+      "^olmo"
+    ],
+    "note": "Open weights, open training data and an open training recipe (code, logs, intermediate checkpoints)."
   }
 }

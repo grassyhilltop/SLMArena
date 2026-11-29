@@ -14,7 +14,7 @@ def main():
     tpl = open(os.path.join(ROOT, "src", "template.html"), encoding="utf-8").read()
 
     # Only what the page needs; drop bulky fields.
-    data["site"] = {k: site[k] for k in ("site_name", "repo", "site_url", "author", "affiliation", "newsletter")}
+    data["site"] = {k: site[k] for k in ("site_name", "repo", "site_url", "author", "affiliation", "newsletter", "fully_open")}
     data.pop("unclassified", None)
     data.pop("events", None)
     # Escape every "<" (and > and &) so no third-party string can end or confuse the <script> block.

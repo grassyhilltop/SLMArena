@@ -586,6 +586,10 @@ def main():
         if hit and w["aa_index"] is None:
             w["aa_index"] = hit.get("index")
     watch.sort(key=lambda w: w["date"] or "", reverse=True)
+    # fully open = open weights plus open data and recipe (site.json: fully_open.patterns, matched on the name)
+    fo = [re.compile(x, re.I) for x in site.get("fully_open", {}).get("patterns", [])]
+    for rec in list(slms) + watch:
+        rec["fully_open"] = any(r.search(rec["name"] or "") for r in fo)
     eci_of = {m["model"]: m["eci"] for m in all_models}
     estimates, backtest = estimate_unscored(eci_of, watch)
     for w in watch:

@@ -294,6 +294,10 @@ section.block > .sec-head { display: flex; flex-direction: column; gap: 8px; mar
 .pill { display: inline-block; font: 500 10px/1 var(--mono); letter-spacing: 0.04em; padding: 2px 5px; border-radius: 4px; border: 1px solid var(--rule); color: var(--ink-2); }
 .pill.rec { border-color: var(--slm); color: var(--slm); }
 .pill.new { border-color: var(--clay); color: var(--clay); }
+.pill.open { border-color: var(--green); color: var(--green); }
+.pill.est { border-style: dashed; }
+tr.est-row td { font-style: italic; color: var(--ink-2); }
+tr.est-row td .chip { background: none; border: 1px dashed var(--ink-3); color: var(--ink-2); font-style: normal; }
 .gpu { display: inline-flex; gap: 3px; }
 .gpu i { width: 8px; height: 8px; border-radius: 2px; background: var(--grid); display: inline-block; }
 .gpu i.on { background: var(--slm); }
@@ -431,13 +435,14 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
       <div class="sec-head">
         <span class="eyebrow">Leaderboard</span>
         <h2>Every scored model that fits your GPU</h2>
-        <p class="soft">Ranked by ECI. Pick your card's memory to see what runs on it at 4-bit. Rank (UB) is 1 plus the number of models whose whole interval lies above this model's, so close models often share a rank.</p>
+        <p class="soft">Ranked by ECI. Pick your card's memory to see what runs on it at 4-bit. Rank (UB) is 1 plus the number of models whose whole interval lies above this model's, so close models often share a rank. “Include estimates” adds unscored contenders where their developers' claims would put them, marked as estimates; official ranks stay as Epoch's scores set them.</p>
       </div>
       <div class="controls" style="padding-top:0" role="group" aria-label="Leaderboard filters">
         <div class="ctl"><span id="lbl-vram">GPU memory</span><div class="seg" id="ctl-vram" role="group" aria-labelledby="lbl-vram"></div></div>
         <div class="ctl"><span id="lbl-recent">Released</span><div class="seg" id="ctl-recent" role="group" aria-labelledby="lbl-recent"></div></div>
         <div class="ctl"><label for="lb-region">Models from</label><select class="sel" id="lb-region"></select></div>
         <div class="ctl"><label for="lb-active">Active params</label><select class="sel" id="lb-active"></select></div>
+        <button type="button" class="switch" role="switch" id="lb-est" aria-checked="false" title="Add unscored models at their estimated ECI, marked as estimates; they never change the official ranks"><span class="knob"></span>Include estimates</button>
         <div class="ctl"><label for="q" class="eyebrow">Search</label><input id="q" type="search" placeholder="Model or lab" style="font:400 13.5px var(--sans);padding:7px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--surface);color:var(--ink);width:170px"></div>
       </div>
       <div class="tbl-wrap"><table class="lb" id="lb"></table></div>
@@ -702,7 +707,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     frontier1y: { tab: "Frontier lag", q: "How good is today's best SLM?" }
   };
   var HASH_REGION = { us: "US", china: "China", rest: "Other" };
-  var state = { threshold: "selfrep", preview: null, def: "fit32", window: "since2023", from: "2023-07-01", to: "auto", sota: false, est: false,
+  var state = { lbEst: false, threshold: "selfrep", preview: null, def: "fit32", window: "since2023", from: "2023-07-01", to: "auto", sota: false, est: false,
     region: "all", active: "all", colorBy: "none", hl: null, wide: false, skin: null, vram: 32, recent: "all", q: "", showAll: false, sort: { key: "eci", dir: -1 } };
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem("slm-state") || "{}") || {}; } catch (e) {}
@@ -713,6 +718,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     if (TK.indexOf(p) >= 0) state.threshold = p;
     if (p === "lag") state.threshold = "frontier1y";
     if (p === "sota") state.sota = true;
+    if (p === "lbest") state.lbEst = true;
     if (p === "est") state.est = true;
     if (p === "wide") state.wide = true;
     if (HASH_REGION[p]) state.region = HASH_REGION[p];
@@ -1519,9 +1525,19 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     base.sort(function (a, b) { return b.eci - a.eci; });
     base.forEach(function (m, i) { m._rank = i > 0 && base[i - 1].eci === m.eci ? base[i - 1]._rank : i + 1; });
     base.forEach(function (m) { m._ub = 1 + base.filter(function (o) { return o.lo != null && m.hi != null && o.lo > m.hi; }).length; });
-    var rows = q ? base.filter(function (m) { return (m.name + " " + m.org).toLowerCase().indexOf(q) >= 0; }) : base.slice();
+    // estimates: unscored contenders at their estimated ECI; they get a provisional "≈" position, never an official rank
+    var estRows = !state.lbEst ? [] : ((D.estimates && D.estimates.models) || []).map(function (e) {
+      var w = D.watchlist.filter(function (x) { return (x.hf_repo || "").toLowerCase() === e.hf_repo.toLowerCase(); })[0];
+      if (!w || !w.params_b) return null;
+      var vram = Math.round(w.params_b * D.rule.bytes_per_param_4bit * 10) / 10, gpu = GPU.filter(function (g) { return w.params_b <= g * D.rule.max_params_b / D.rule.vram_gb; })[0];
+      return { est: true, id: "est-" + e.hf_repo, name: e.name, org: w.org || "", eci: e.eci, lo: e.lo, hi: e.hi, params_b: w.params_b, active_b: w.active_b, vram4_gb: vram, min_gpu_gb: gpu || null,
+        date: w.date, region: w.region || "Other", country: w.country || "", hf_repo: e.hf_repo, downloads: null, fully_open: !!w.fully_open,
+        _rank: 1 + base.filter(function (o) { return o.eci > e.eci; }).length, _ub: null };
+    }).filter(function (m) { return m && inScope(m) && m.min_gpu_gb && m.min_gpu_gb <= state.vram && (state.recent === "all" || m.date >= cut); });
+    var all = base.concat(estRows);
+    var rows = q ? all.filter(function (m) { return (m.name + " " + m.org).toLowerCase().indexOf(q) >= 0; }) : all.slice();
     var col = COLS.filter(function (c) { return c.key === state.sort.key; })[0] || COLS[3];
-    rows.sort(function (a, b) { var x = col.sort(a), y = col.sort(b); return (x < y ? -1 : x > y ? 1 : 0) * state.sort.dir; });
+    rows.sort(function (a, b) { var x = col.sort(a), y = col.sort(b); if (x == null) x = state.sort.dir > 0 ? 1e9 : -1e9; if (y == null) y = state.sort.dir > 0 ? 1e9 : -1e9; return (x < y ? -1 : x > y ? 1 : x === y && a.est !== b.est ? (a.est ? 1 : -1) : 0) * (x === y ? 1 : state.sort.dir); });
     var shown = state.showAll ? rows : rows.slice(0, 25);
     var lo = d3.min(shown, function (m) { return m.lo; }), hi = d3.max(shown, function (m) { return m.hi; });
     var tb = $("#lb"); tb.textContent = "";
@@ -1547,18 +1563,20 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
       GPU.forEach(function (g) { gpu.appendChild(h("i", { cls: g >= m.min_gpu_gb ? "on" : null })); });
       var tags = h("span", { style: "display:inline-flex;gap:6px;margin-left:8px;vertical-align:0" });
       if (recR[m.id]) tags.appendChild(h("span", { cls: "pill rec", title: state.region === "all" ? "Beat every earlier single-GPU model on its release day" : "Beat every earlier single-GPU model in this group on its release day" }, "record"));
+      if (m.est) tags.appendChild(h("span", { cls: "pill est", title: "Not an Epoch score: estimated from its developer's benchmark claims (see Contenders). The ≈ position shows where it would land; official ranks are unchanged." }, "estimate"));
+      if (m.fully_open) tags.appendChild(h("span", { cls: "pill open", title: (SITE.fully_open && SITE.fully_open.note) || "Open weights, data and training recipe" }, "fully open"));
       if (m.date >= recentCut) tags.appendChild(h("span", { cls: "pill new" }, "new"));
-      body.appendChild(h("tr", null,
-        h("td", { cls: "num" }, h("span", { cls: "chip " + (m._rank <= 3 ? "r" + m._rank : "rn") }, String(m._rank))),
+      body.appendChild(h("tr", { cls: m.est ? "est-row" : null },
+        h("td", { cls: "num" }, h("span", { cls: "chip " + (m.est ? "rn" : m._rank <= 3 ? "r" + m._rank : "rn"), title: m.est ? "Would rank about #" + m._rank + " on its claims" : null }, (m.est ? "≈" : "") + String(m._rank))),
         h("td", { cls: "l" }, h("div", { cls: "mname" }, h("span", null, link ? h("a", { href: link, target: "_blank", rel: "noopener" }, m.name) : m.name), h("span", { cls: "org" }, m.org, tags))),
         h("td", { cls: "num", style: "font-weight:600" }, f1(m.eci)),
-        h("td", { title: f1(m.lo) + "–" + f1(m.hi) }, svg),
-        h("td", { cls: "num soft" }, String(m._ub)),
+        h("td", { title: (m.est ? "90% range of the estimate " : "") + f1(m.lo) + "–" + f1(m.hi) }, svg),
+        h("td", { cls: "num soft" }, m._ub == null ? "–" : String(m._ub)),
         h("td", { cls: "num" }, paramsLabel(m)),
         h("td", { cls: "num" }, m.vram4_gb + " GB"),
         h("td", null, gpu, h("span", { cls: "num soft", style: "margin-left:8px" }, m.min_gpu_gb + " GB")),
         h("td", { cls: "num soft" }, fDate(m.date)),
-        h("td", { cls: "num soft" }, compact(m.downloads))));
+        h("td", { cls: "num soft" }, m.downloads == null ? "–" : compact(m.downloads))));
     });
     tb.appendChild(body);
     if (!shown.length) body.appendChild(h("tr", null, h("td", { colspan: String(COLS.length), cls: "l" }, "No models match.")));
@@ -1568,11 +1586,13 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     more.onclick = function () { state.showAll = !state.showAll; renderBoard(); };
     var lbdl = $("#lb-dl"); lbdl.textContent = "";
     lbdl.appendChild(dlControl("Download this table (CSV)", "slmarena-leaderboard.csv", function () {
-      var out = [["rank", "rank_ub", "model", "eci", "eci_low", "eci_high", "organization", "country", "region", "params_b", "active_b", "vram_4bit_gb", "smallest_gpu_gb", "release_date", "hf_downloads_30d", "hugging_face"]];
-      rows.forEach(function (m) { out.push([m._rank, m._ub, m.name, m.eci, m.lo, m.hi, m.org, m.country, m.region, m.params_b, m.active_b || "", m.vram4_gb, m.min_gpu_gb, m.date, m.downloads, m.hf_repo ? "https://huggingface.co/" + m.hf_repo : ""]); });
+      var out = [["rank", "rank_ub", "status", "model", "eci", "eci_low", "eci_high", "organization", "country", "region", "params_b", "active_b", "vram_4bit_gb", "smallest_gpu_gb", "release_date", "hf_downloads_30d", "hugging_face"]];
+      rows.forEach(function (m) { out.push([m.est ? "~" + m._rank : m._rank, m._ub == null ? "" : m._ub, m.est ? "estimate (not an Epoch score)" : "Epoch ECI", m.name, m.eci, m.lo, m.hi, m.org, m.country, m.region, m.params_b, m.active_b || "", m.vram4_gb, m.min_gpu_gb, m.date, m.downloads, m.hf_repo ? "https://huggingface.co/" + m.hf_repo : ""]); });
       return out;
     }));
-    $("#lb-note").textContent = base.length + " of " + D.slms.filter(inScope).length + " scored " + scopeNoun().replace("SLMs", "models") + " fit " + state.vram + " GB at 4-bit" + (state.recent === "12m" ? " and came out in the last 12 months" : "") + (q ? "; " + rows.length + " match “" + state.q.trim() + "”" : "") + ". Interval = Epoch's credible interval for the ECI. 4-bit weights estimated at 0.5 GB per billion parameters. HF downloads = last 30 days.";
+    $("#lb-est").setAttribute("aria-checked", String(state.lbEst));
+    $("#lb-est").onclick = function () { state.lbEst = !state.lbEst; renderBoard(); };
+    $("#lb-note").textContent = (estRows.length ? estRows.length + " estimated contender" + (estRows.length === 1 ? "" : "s") + " shown in italics with a ≈ position. " : "") + base.length + " of " + D.slms.filter(inScope).length + " scored " + scopeNoun().replace("SLMs", "models") + " fit " + state.vram + " GB at 4-bit" + (state.recent === "12m" ? " and came out in the last 12 months" : "") + (q ? "; " + rows.length + " match “" + state.q.trim() + "”" : "") + ". Interval = Epoch's credible interval for the ECI. 4-bit weights estimated at 0.5 GB per billion parameters. HF downloads = last 30 days.";
   }
 
   // ---------- watchlist
@@ -1582,7 +1602,8 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     D.watchlist.forEach(function (w) {
       box.appendChild(h("div", { cls: "card wcard" },
         h("span", { cls: "eyebrow" }, (w.date ? fDate(w.date) : "") + (w.org ? " · " + w.org : "")),
-        h("div", { cls: "wn" }, w.hf_repo ? h("a", { href: "https://huggingface.co/" + w.hf_repo, target: "_blank", rel: "noopener", style: "text-decoration:none" }, w.name) : w.name),
+        h("div", { cls: "wn" }, w.hf_repo ? h("a", { href: "https://huggingface.co/" + w.hf_repo, target: "_blank", rel: "noopener", style: "text-decoration:none" }, w.name) : w.name,
+          w.fully_open ? h("span", { cls: "pill open", style: "margin-left:8px;vertical-align:2px", title: (SITE.fully_open && SITE.fully_open.note) || "" }, "fully open") : null),
         h("div", { cls: "wm num" }, (w.params_b ? w.params_b + "B" + (w.active_b ? " (" + w.active_b + "B active)" : "") + " · " + f1(w.params_b * D.rule.bytes_per_param_4bit) + " GB at 4-bit" : "")),
         w.estimate ? h("div", { cls: "est-line num" }, "Estimated ECI ", h("b", null, "≈ " + f1(w.estimate.eci)), " (90% range " + f1(w.estimate.lo) + "–" + f1(w.estimate.hi) + ")") : null,
         w.estimate && th("selfrep") ? h("div", { cls: "wm" }, (function () { var g = w.estimate.eci - th("selfrep").value; return Math.abs(g) < 0.05 ? "At the self-replication floor, on its claims" : f1(Math.abs(g)) + (g < 0 ? " below" : " above") + " the self-replication floor (" + th("selfrep").ref_model + "), on its claims"; })()) : null,

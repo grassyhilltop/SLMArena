@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-28T18:57:28+00:00",
- "today": "2026-11-28",
+ "generated": "2026-11-29T03:09:46+00:00",
+ "today": "2026-11-29",
  "epoch_fetched": "2026-11-28",
  "rule": {
   "max_params_b": 48.0,
@@ -44,7 +44,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3.6 27B",
@@ -75,7 +76,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 4 31B IT",
@@ -106,7 +108,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen 3.6 35B-A3B",
@@ -137,7 +140,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3.5-35B-A3B",
@@ -168,7 +172,8 @@
    "record": {
     "fit32": true,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 4 26B A4B",
@@ -199,7 +204,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3.5-9B",
@@ -230,7 +236,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
@@ -261,7 +268,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-32B",
@@ -292,7 +300,8 @@
    "record": {
     "fit32": true,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "QwQ-32B",
@@ -323,7 +332,8 @@
    "record": {
     "fit32": true,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-14B",
@@ -354,7 +364,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "gpt-oss-20b",
@@ -385,7 +396,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
@@ -416,7 +428,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-30B-A3B",
@@ -447,7 +460,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen3-8B",
@@ -478,7 +492,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Phi-4",
@@ -509,7 +524,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 3 27B",
@@ -540,7 +556,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 2 27B",
@@ -571,7 +588,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder-32B",
@@ -602,7 +620,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "phi-3-small 7.4B",
@@ -633,7 +652,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "phi-3-medium 14B",
@@ -664,7 +684,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder-14B",
@@ -695,7 +716,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Mistral NeMo",
@@ -726,7 +748,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Mixtral 8x7B",
@@ -757,7 +780,8 @@
    "record": {
     "fit32": true,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 2 9B",
@@ -788,7 +812,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Llama 3.1-8B",
@@ -819,7 +844,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "phi-3-mini 3.8B",
@@ -850,7 +876,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Llama 3-8B",
@@ -881,7 +908,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder (7B)",
@@ -912,7 +940,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 7B",
@@ -943,7 +972,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Mistral 7B v0.1",
@@ -974,7 +1004,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Yi-9B",
@@ -1005,7 +1036,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen-14B",
@@ -1036,7 +1068,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "DeepSeek-Coder-V2-Lite-Base",
@@ -1067,7 +1100,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Falcon 2 11B",
@@ -1098,7 +1132,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "internlm-20b",
@@ -1129,7 +1164,8 @@
    "record": {
     "fit32": true,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder-3B",
@@ -1160,7 +1196,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "LLaMA-33B",
@@ -1191,7 +1228,8 @@
    "record": {
     "fit32": true,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Llama 2-13B",
@@ -1222,7 +1260,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Phi-2",
@@ -1253,7 +1292,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "StarCoder 2 15B",
@@ -1284,7 +1324,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Yi 6B",
@@ -1315,7 +1356,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Baichuan2-13B",
@@ -1346,7 +1388,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Falcon-40B",
@@ -1377,7 +1420,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder (1.5B)",
@@ -1408,7 +1452,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen-7B",
@@ -1439,7 +1484,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "LLaMA-13B",
@@ -1470,7 +1516,8 @@
    "record": {
     "fit32": false,
     "anthropic": true
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "MPT-30B",
@@ -1501,7 +1548,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "internlm-7b",
@@ -1532,7 +1580,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Baichuan 2-7B",
@@ -1563,7 +1612,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "INTELLECT-1",
@@ -1594,7 +1644,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Llama 2-7B",
@@ -1625,7 +1676,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "LLaMA-7B",
@@ -1656,7 +1708,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "DeepSeek Coder 33B",
@@ -1687,7 +1740,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "vicuna-13b-v1.1",
@@ -1718,7 +1772,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Gemma 2B",
@@ -1749,7 +1804,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "CodeQwen1.5-7B",
@@ -1780,7 +1836,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "chatglm2-6b",
@@ -1811,7 +1868,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "MPT-7B",
@@ -1842,7 +1900,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Falcon-7B",
@@ -1873,7 +1932,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "StarCoder 2 7B",
@@ -1904,7 +1964,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "XGen-7B",
@@ -1935,7 +1996,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Phi-1.5",
@@ -1966,7 +2028,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen2.5-Coder-0.5B",
@@ -1997,7 +2060,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "DeepSeek Coder 6.7B",
@@ -2028,7 +2092,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "StarCoder 2 3B",
@@ -2059,7 +2124,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "open_llama_7b",
@@ -2090,7 +2156,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Qwen-1_8B",
@@ -2121,7 +2188,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "RedPajama-INCITE-7B-Base",
@@ -2152,7 +2220,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Dolly 2.0-12b",
@@ -2183,7 +2252,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   },
   {
    "model": "Cerebras-GPT-13B",
@@ -2214,7 +2284,8 @@
    "record": {
     "fit32": false,
     "anthropic": false
-   }
+   },
+   "fully_open": false
   }
  ],
  "frontier_steps": [
@@ -2395,7 +2466,7 @@
    "value": 153.03,
    "ref_model": "Gemini 3 Pro",
    "ref_date": "2025-11-18",
-   "as_of": "2025-11-28",
+   "as_of": "2025-11-29",
    "ref_params_b": null
   }
  ],
@@ -2821,7 +2892,7 @@
    "sxx": 14.394159711643999,
    "s": 3.8666834442911644,
    "t": 1.782,
-   "trend_today": 159.22,
+   "trend_today": 159.27,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2861,7 +2932,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-11-28",
+   "start": "2024-11-29",
    "points": 8,
    "slope_per_year": 11.5,
    "r2": 0.939,
@@ -2872,7 +2943,7 @@
    "sxx": 2.644880706481125,
    "s": 1.9427868865971836,
    "t": 1.943,
-   "trend_today": 153.9,
+   "trend_today": 153.93,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2923,7 +2994,7 @@
    "sxx": 16.55976494725082,
    "s": 3.785036007206966,
    "t": 1.761,
-   "trend_today": 158.62,
+   "trend_today": 158.67,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2963,7 +3034,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-11-28",
+   "start": "2024-11-29",
    "points": 8,
    "slope_per_year": 12.38,
    "r2": 0.904,
@@ -2974,7 +3045,7 @@
    "sxx": 2.480818122844923,
    "s": 2.5928790903484664,
    "t": 1.943,
-   "trend_today": 153.44,
+   "trend_today": 153.47,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3156,7 +3227,7 @@
     "eci": 152.69,
     "frontier_model": "Gemini 3 Pro",
     "frontier_date": "2025-11-18",
-    "months": 12.3
+    "months": 12.4
    }
   },
   "anthropic": {
@@ -3320,7 +3391,7 @@
     "eci": 152.69,
     "frontier_model": "Gemini 3 Pro",
     "frontier_date": "2025-11-18",
-    "months": 12.3
+    "months": 12.4
    }
   }
  },
@@ -3602,7 +3673,7 @@
    "anthropic": 152.69
   },
   {
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "frontier": 173.16,
    "fit32": 152.69,
    "anthropic": 152.69
@@ -3722,6 +3793,7 @@
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
+   "fully_open": false,
    "estimate": {
     "name": "Inkling 2 Mini",
     "hf_repo": "thinkingmachines/Inkling-2-Mini",
@@ -3822,6 +3894,7 @@
    "country": "China",
    "region": "China",
    "aa_index": null,
+   "fully_open": false,
    "estimate": {
     "name": "SenseNova-Loop-9B",
     "hf_repo": "sensenova/SenseNova-Loop-9B",
@@ -3922,6 +3995,7 @@
    "country": "China",
    "region": "China",
    "aa_index": 20.4,
+   "fully_open": false,
    "estimate": {
     "name": "Nanbeige4.3-33B",
     "hf_repo": "Nanbeige/Nanbeige4.3-33B",
@@ -4002,6 +4076,7 @@
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
+   "fully_open": false,
    "estimate": {
     "name": "Flint",
     "hf_repo": "RecursiveSI/flint",
@@ -4073,6 +4148,7 @@
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
+   "fully_open": false,
    "estimate": {
     "name": "Dory 1.0 4B",
     "hf_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
@@ -4173,6 +4249,7 @@
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 13.9,
+   "fully_open": false,
    "estimate": {
     "name": "K2 Horizon 32B",
     "hf_repo": "IFM/K2-Horizon-32B",
@@ -4233,6 +4310,7 @@
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 13.8,
+   "fully_open": false,
    "estimate": {
     "name": "K2 Horizon MoVA 36B A4B",
     "hf_repo": "IFM/K2-Horizon-MoVA-36B-A4B",
@@ -4333,6 +4411,7 @@
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 10.6,
+   "fully_open": false,
    "estimate": {
     "name": "K2 Horizon 7B",
     "hf_repo": "IFM/K2-Horizon-7B",
@@ -4374,6 +4453,7 @@
    "country": "",
    "region": "Other",
    "aa_index": null,
+   "fully_open": false,
    "estimate": {
     "name": "G9v3-39A5B",
     "hf_repo": "ai9stars/G9v3-39A5B",
@@ -4474,6 +4554,7 @@
    "country": "United States of America",
    "region": "US",
    "aa_index": 6.3,
+   "fully_open": false,
    "estimate": {
     "name": "Muse Glimmer",
     "hf_repo": "meta-models/Muse-Glimmer-30B",
