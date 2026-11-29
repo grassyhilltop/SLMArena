@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:09:46+00:00",
+ "generated": "2026-11-29T03:25:27+00:00",
  "today": "2026-11-29",
  "epoch_fetched": "2026-11-28",
  "rule": {
@@ -4743,6 +4743,516 @@
      }
     ]
    }
+  },
+  {
+   "name": "Olmo 3.1 32B Think",
+   "org": "Allen Institute for AI",
+   "hf_repo": "allenai/Olmo-3.1-32B-Think",
+   "date": "2025-12-12",
+   "params_b": 32.2,
+   "active_b": null,
+   "note": "Fully open (weights, data, code). The best Olmo checkpoint: the Olmo 3 32B Think RL run continued to 2,300 steps. Scores from Ai2's own harness; Ai2 labels GPQA without the Diamond subset.",
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": true,
+   "estimate": {
+    "name": "Olmo 3.1 32B Think",
+    "hf_repo": "allenai/Olmo-3.1-32B-Think",
+    "eci": 133.12,
+    "sd": 3.88,
+    "lo": 126.73,
+    "hi": 139.5,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 136.43,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 133.65
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 137.52
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 135.14
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 139.4
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 130.48,
+      "sigma": 5.42,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 133.29
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 132.03
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 131.86
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 124.74
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 135.03,
+      "sigma": 8.95,
+      "spread": 4.79,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 132.69
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 133.66
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 142.11
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 131.68
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Olmo 3 7B Think",
+   "org": "Allen Institute for AI",
+   "hf_repo": "allenai/Olmo-3-7B-Think",
+   "date": "2025-11-20",
+   "params_b": 7.3,
+   "active_b": null,
+   "note": "Fully open. Reasoning model (SFT, DPO, then RLVR). Scores from Ai2's own harness.",
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": true,
+   "estimate": {
+    "name": "Olmo 3 7B Think",
+    "hf_repo": "allenai/Olmo-3-7B-Think",
+    "eci": 128.19,
+    "sd": 3.88,
+    "lo": 121.81,
+    "hi": 134.56,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 133.67,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 130.89
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 134.76
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 132.38
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 136.64
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 126.59,
+      "sigma": 5.41,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 129.4
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 128.15
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 127.97
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 120.86
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 123.82,
+      "sigma": 8.95,
+      "spread": 4.78,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 121.48
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 122.44
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 130.89
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 120.47
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Olmo 3 7B Instruct",
+   "org": "Allen Institute for AI",
+   "hf_repo": "allenai/Olmo-3-7B-Instruct",
+   "date": "2025-11-20",
+   "params_b": 7.3,
+   "active_b": null,
+   "note": "Fully open. Chat model without long reasoning (SFT, DPO, RLVR). Scores from Ai2's own harness.",
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": true,
+   "estimate": {
+    "name": "Olmo 3 7B Instruct",
+    "hf_repo": "allenai/Olmo-3-7B-Instruct",
+    "eci": 121.27,
+    "sd": 3.88,
+    "lo": 114.89,
+    "hi": 127.65,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 119.3,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 116.53
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 120.39
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 118.01
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 122.28
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 124.58,
+      "sigma": 5.41,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 127.38
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 126.13
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 125.95
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 118.84
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 115.35,
+      "sigma": 8.95,
+      "spread": 4.78,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 113.01
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 113.97
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 122.42
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 112.0
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "estimates": {
@@ -5578,15 +6088,500 @@
       ]
      }
     ]
+   },
+   {
+    "name": "Olmo 3.1 32B Think",
+    "hf_repo": "allenai/Olmo-3.1-32B-Think",
+    "eci": 133.12,
+    "sd": 3.88,
+    "lo": 126.73,
+    "hi": 139.5,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 136.43,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 133.65
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 137.52
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 135.14
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 88.6,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 139.4
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 130.48,
+      "sigma": 5.42,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 133.29
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 132.03
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 131.86
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 57.5,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 124.74
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 135.03,
+      "sigma": 8.95,
+      "spread": 4.79,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 132.69
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 133.66
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 142.11
+       },
+       {
+        "table": "olmo3_olmo-3.1-32b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3.1-32B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 86.4,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 131.68
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Olmo 3 7B Think",
+    "hf_repo": "allenai/Olmo-3-7B-Think",
+    "eci": 128.19,
+    "sd": 3.88,
+    "lo": 121.81,
+    "hi": 134.56,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 133.67,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 130.89
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 134.76
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 132.38
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 86.6,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 136.64
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 126.59,
+      "sigma": 5.41,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 129.4
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 128.15
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 127.97
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 46.2,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 120.86
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 123.82,
+      "sigma": 8.95,
+      "spread": 4.78,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 121.48
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 122.44
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 130.89
+       },
+       {
+        "table": "olmo3_olmo-3-7b-think",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Think",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 77.8,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 120.47
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Olmo 3 7B Instruct",
+    "hf_repo": "allenai/Olmo-3-7B-Instruct",
+    "eci": 121.27,
+    "sd": 3.88,
+    "lo": 114.89,
+    "hi": 127.65,
+    "benchmarks": [
+     {
+      "benchmark": "BBH",
+      "estimate": 119.3,
+      "sigma": 7.09,
+      "spread": 2.54,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 90.6,
+        "reference_eci": 136.87,
+        "estimate": 116.53
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 84.4,
+        "reference_eci": 132.1,
+        "estimate": 120.39
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 82.4,
+        "reference_eci": 127.56,
+        "estimate": 118.01
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "BigBenchHard (0-shot CoT)",
+        "claimed": 71.2,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 66.0,
+        "reference_eci": 118.66,
+        "estimate": 122.28
+       }
+      ]
+     },
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 124.58,
+      "sigma": 5.41,
+      "spread": 3.88,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 67.3,
+        "reference_eci": 136.87,
+        "estimate": 127.38
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 57.7,
+        "reference_eci": 132.1,
+        "estimate": 126.13
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 45.0,
+        "reference_eci": 127.56,
+        "estimate": 125.95
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "GPQA (Ai2 harness; likely the main set, not Diamond)",
+        "claimed": 40.4,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 39.9,
+        "reference_eci": 118.66,
+        "estimate": 118.84
+       }
+      ]
+     },
+     {
+      "benchmark": "MMLU",
+      "estimate": 115.35,
+      "sigma": 8.95,
+      "spread": 4.78,
+      "n": 4,
+      "rows": [
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Qwen3-32B",
+        "reference_claimed": 88.8,
+        "reference_eci": 136.87,
+        "estimate": 113.01
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Qwen3-8B",
+        "reference_claimed": 85.4,
+        "reference_eci": 132.1,
+        "estimate": 113.97
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Gemma 3 27B",
+        "reference_claimed": 74.6,
+        "reference_eci": 127.56,
+        "estimate": 122.42
+       },
+       {
+        "table": "olmo3_olmo-3-7b-instruct",
+        "source": "https://huggingface.co/allenai/Olmo-3-7B-Instruct",
+        "claimed_benchmark": "MMLU (0-shot CoT)",
+        "claimed": 69.1,
+        "reference": "Gemma 2 27B",
+        "reference_claimed": 76.1,
+        "reference_eci": 118.66,
+        "estimate": 112.0
+       }
+      ]
+     }
+    ]
    }
   ],
   "backtest": {
+   "BBH": {
+    "rmse": 6.62,
+    "pairs": 540,
+    "models": 39,
+    "edi": 105.98,
+    "slope": 0.0669
+   },
    "GPQA diamond": {
     "rmse": 3.78,
     "pairs": 13478,
     "models": 181,
     "edi": 133.9,
     "slope": 0.1171
+   },
+   "MMLU": {
+    "rmse": 7.56,
+    "pairs": 2722,
+    "models": 92,
+    "edi": 102.52,
+    "slope": 0.053
    },
    "Terminal Bench": {
     "rmse": 2.91,

@@ -22,5 +22,9 @@
 * This is the only maintained repository. `grassyhilltop/tiny-LMArena` only redirects here; do not mirror changes to it.
 * Never send the owner's name, email or GitHub handle to external services (User-Agent stays neutral).
 * Estimates for unscored models (`config/claims.csv`, `estimate_unscored()`) are display-only: they must never feed
-  ranks, trend fits, thresholds or alerts, and every claim needs a reference model with a known ECI from the same
-  table, plus a source link. They are shown off by default and always marked as estimates.
+  official ranks, trend fits, thresholds or alerts, and every claim needs a reference model with a known ECI from the
+  same table (or the same harness and settings, as on Ai2's Olmo cards), plus a source link. They are shown off by
+  default and always marked as estimates; the leaderboard's "Include estimates" switch shows them at a provisional ≈
+  position without renumbering scored models (owner, 29 Nov 2026).
+* Track the Olmo family (fully open weights, data and recipe) on the watchlist whether or not Epoch scores it, as the
+  marker of where fully open Western recipes sit (owner, 29 Nov 2026).

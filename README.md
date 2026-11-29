@@ -25,6 +25,10 @@ By Joel Sadler, University of Virginia, School of Data Science. The earlier name
   controls (from July 2023 down to the last six months); colour by region or lab; a wide-chart mode; beige, white or dark
   themes. Hover any point or date for details; download the chart data as CSV.
 * **Findings**: the headline events (measured, on trend, projected), and what changed since Anthropic's post.
+* **What is listed**: every open-weights model up to 48B that Epoch has given an ECI. Epoch scores mainly leading
+  releases from the main labs, so fine-tunes, merges and re-uploads are not listed. The leaderboard can add estimated
+  contenders ("Include estimates", marked ≈, never changing official ranks) or show only record-setters ("Records only").
+  Fully open models (open weights, data and recipe, today the Olmo family) carry a "fully open" tag.
 * **Contenders**: new single-GPU models Epoch has not scored yet, with estimates from their developers' benchmark
   claims (Fig. 2) where possible, anchored to a model with a known ECI in the same table and converted with Epoch's
   benchmark slope. Estimates are never used for ranks, fits, thresholds or alerts.
@@ -72,7 +76,8 @@ python3 scripts/update_data.py && python3 scripts/build_page.py
   The daily log lists open models with unknown size; add them here.
 * `config/watchlist.csv` lists notable single-GPU models without an ECI score yet. They drop off once Epoch scores them.
 * `config/claims.csv` holds developer-reported scores for those models, each with its source and the reference models
-  (known ECI) reported in the same table. Only ECI benchmarks are used (today Terminal-Bench 2.x and GPQA Diamond);
+  (known ECI) reported in the same table. Only ECI benchmarks are used (Terminal-Bench 2.x and GPQA Diamond, plus MMLU and BBH for tables such as
+  Olmo's, weighted by their back-tested error);
   the method and back-test are in `estimate_unscored()` in `scripts/update_data.py` and on the page.
 
 ## Credits
