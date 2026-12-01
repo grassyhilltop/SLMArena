@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29T19:14:11+00:00",
- "today": "2026-11-29",
- "epoch_fetched": "2026-11-29",
+ "generated": "2026-12-01T00:05:14+00:00",
+ "today": "2026-12-01",
+ "epoch_fetched": "2026-12-01",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -2466,7 +2466,7 @@
    "value": 153.03,
    "ref_model": "Gemini 3 Pro",
    "ref_date": "2025-11-18",
-   "as_of": "2025-11-29",
+   "as_of": "2025-12-01",
    "ref_params_b": null
   }
  ],
@@ -2892,7 +2892,7 @@
    "sxx": 14.394159711643999,
    "s": 3.8666834442911644,
    "t": 1.782,
-   "trend_today": 159.27,
+   "trend_today": 159.36,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2932,7 +2932,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-11-29",
+   "start": "2024-12-01",
    "points": 8,
    "slope_per_year": 11.5,
    "r2": 0.939,
@@ -2943,7 +2943,7 @@
    "sxx": 2.644880706481125,
    "s": 1.9427868865971836,
    "t": 1.943,
-   "trend_today": 153.93,
+   "trend_today": 153.99,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2994,7 +2994,7 @@
    "sxx": 16.55976494725082,
    "s": 3.785036007206966,
    "t": 1.761,
-   "trend_today": 158.67,
+   "trend_today": 158.77,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3034,7 +3034,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-11-29",
+   "start": "2024-12-01",
    "points": 8,
    "slope_per_year": 12.38,
    "r2": 0.904,
@@ -3045,7 +3045,7 @@
    "sxx": 2.480818122844923,
    "s": 2.5928790903484664,
    "t": 1.943,
-   "trend_today": 153.47,
+   "trend_today": 153.54,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3673,7 +3673,13 @@
    "anthropic": 152.69
   },
   {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
+   "frontier": 173.16,
+   "fit32": 152.69,
+   "anthropic": 152.69
+  },
+  {
+   "date": "2026-12-01",
    "frontier": 173.16,
    "fit32": 152.69,
    "anthropic": 152.69
