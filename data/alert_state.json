@@ -82,5 +82,13 @@
   "Cerebras-GPT-13B",
   "Inkling 2 Mini"
  ],
- "crossed": []
+ "crossed": [],
+ "released": [
+  "release:Qwen/Qwen4-35B-A3B",
+  "release:RecursiveSI/flint-v1.1",
+  "release:microsoft/Aion-1.0-Instruct-2.3B",
+  "release:thinkingmachines/Inkling-2-Mini",
+  "release:sensenova/SenseNova-Loop-9B"
+ ],
+ "attention": []
 }

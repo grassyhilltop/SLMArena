@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T22:30:07+00:00",
+ "generated": "2026-12-05T22:53:01+00:00",
  "today": "2026-12-05",
  "epoch_fetched": "2026-12-05",
  "rule": {
@@ -3844,11 +3844,40 @@
    "estimate": {
     "name": "Qwen4-35B-A3B",
     "hf_repo": "Qwen/Qwen4-35B-A3B",
-    "eci": 151.19,
-    "sd": 3.81,
-    "lo": 144.92,
-    "hi": 157.46,
+    "eci": 152.59,
+    "sd": 3.26,
+    "lo": 147.22,
+    "hi": 157.96,
     "benchmarks": [
+     {
+      "benchmark": "APEX-Agents",
+      "estimate": 156.44,
+      "sigma": 6.33,
+      "spread": 1.68,
+      "n": 2,
+      "rows": [
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
+        "claimed": 59.0,
+        "reference": "Qwen 3.8 27B",
+        "reference_claimed": 47.5,
+        "reference_eci": 152.56,
+        "estimate": 157.63
+       },
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
+        "claimed": 59.0,
+        "reference": "Inkling 2 Mini",
+        "reference_claimed": 50.9,
+        "reference_eci": 151.67,
+        "estimate": 155.25
+       }
+      ]
+     },
      {
       "benchmark": "GPQA diamond",
       "estimate": 151.19,
@@ -3880,6 +3909,36 @@
      }
     ]
    }
+  },
+  {
+   "name": "flint-v1.1",
+   "org": "Recursive",
+   "hf_repo": "RecursiveSI/flint-v1.1",
+   "date": "2026-12-02",
+   "params_b": 39.8,
+   "active_b": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "auto": true,
+   "note": "New on Hugging Face 2026-12-02; found by the daily release scan. No benchmark claims added yet, so no estimate.",
+   "fully_open": false,
+   "estimate": null
+  },
+  {
+   "name": "Aion-1.0-Instruct-2.3B",
+   "org": "Microsoft",
+   "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",
+   "date": "2026-11-18",
+   "params_b": 2.3,
+   "active_b": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "auto": true,
+   "note": "New on Hugging Face 2026-11-18; found by the daily release scan. No benchmark claims added yet, so no estimate.",
+   "fully_open": false,
+   "estimate": null
   },
   {
    "name": "SenseNova-Loop-9B",
@@ -6473,11 +6532,40 @@
    {
     "name": "Qwen4-35B-A3B",
     "hf_repo": "Qwen/Qwen4-35B-A3B",
-    "eci": 151.19,
-    "sd": 3.81,
-    "lo": 144.92,
-    "hi": 157.46,
+    "eci": 152.59,
+    "sd": 3.26,
+    "lo": 147.22,
+    "hi": 157.96,
     "benchmarks": [
+     {
+      "benchmark": "APEX-Agents",
+      "estimate": 156.44,
+      "sigma": 6.33,
+      "spread": 1.68,
+      "n": 2,
+      "rows": [
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
+        "claimed": 59.0,
+        "reference": "Qwen 3.8 27B",
+        "reference_claimed": 47.5,
+        "reference_eci": 152.56,
+        "estimate": 157.63
+       },
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
+        "claimed": 59.0,
+        "reference": "Inkling 2 Mini",
+        "reference_claimed": 50.9,
+        "reference_eci": 151.67,
+        "estimate": 155.25
+       }
+      ]
+     },
      {
       "benchmark": "GPQA diamond",
       "estimate": 151.19,
@@ -6511,6 +6599,13 @@
    }
   ],
   "backtest": {
+   "APEX-Agents": {
+    "rmse": 6.1,
+    "pairs": 3220,
+    "models": 65,
+    "edi": 156.47,
+    "slope": 0.0916
+   },
    "BBH": {
     "rmse": 6.61,
     "pairs": 540,
@@ -6542,18 +6637,5 @@
   }
  },
  "unclassified": [],
- "events": [
-  {
-   "type": "top3",
-   "title": "Inkling 2 Mini enters the top 3 (ECI 151.7)",
-   "detail": "Rank 2 of 72 single-GPU models.",
-   "key": "Inkling 2 Mini"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Inkling 2 Mini (ECI 151.7, rank 2)",
-   "detail": "26.4B parameters, released 2026-11-20.",
-   "key": "Inkling 2 Mini"
-  }
- ]
+ "events": []
 }

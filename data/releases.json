@@ -1,0 +1,67 @@
+[
+ {
+  "hf_repo": "Qwen/Qwen4-35B-A3B",
+  "first_seen": "2026-12-05",
+  "name": "Qwen4-35B-A3B",
+  "org": "Alibaba",
+  "country": "China",
+  "created": "2026-12-03",
+  "params_b": 35.0,
+  "active_b": 3.0,
+  "params_all_in_b": 56.8,
+  "likes": 5146,
+  "downloads": 63617
+ },
+ {
+  "hf_repo": "RecursiveSI/flint-v1.1",
+  "first_seen": "2026-12-05",
+  "name": "flint-v1.1",
+  "org": "Recursive",
+  "country": "United States of America",
+  "created": "2026-12-02",
+  "params_b": 39.8,
+  "active_b": null,
+  "params_all_in_b": 39.8,
+  "likes": 228,
+  "downloads": 2085
+ },
+ {
+  "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",
+  "first_seen": "2026-12-05",
+  "name": "Aion-1.0-Instruct-2.3B",
+  "org": "Microsoft",
+  "country": "United States of America",
+  "created": "2026-11-18",
+  "params_b": 2.3,
+  "active_b": null,
+  "params_all_in_b": 2.3,
+  "likes": 172,
+  "downloads": 10735
+ },
+ {
+  "hf_repo": "thinkingmachines/Inkling-2-Mini",
+  "first_seen": "2026-12-05",
+  "name": "Inkling-2-Mini",
+  "org": "Thinking Machines",
+  "country": "United States of America",
+  "created": "2026-11-17",
+  "params_b": 26.4,
+  "active_b": null,
+  "params_all_in_b": 26.4,
+  "likes": 3998,
+  "downloads": 335645
+ },
+ {
+  "hf_repo": "sensenova/SenseNova-Loop-9B",
+  "first_seen": "2026-12-05",
+  "name": "SenseNova-Loop-9B",
+  "org": "SenseTime",
+  "country": "China",
+  "created": "2026-11-17",
+  "params_b": 9.0,
+  "active_b": null,
+  "params_all_in_b": 9.7,
+  "likes": 658,
+  "downloads": 7525
+ }
+]
