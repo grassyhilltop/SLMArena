@@ -194,6 +194,72 @@ def crossing(fit, value):
 
 # ---------------------------------------------------------------- estimates for unscored models
 
+def norm_name(name):
+    """Match key for model names across sources: 'Qwen 3.8 27B', 'Qwen3.8-27B' and 'qwen3.8-27b (high)' all match;
+    a trailing 'IT', 'Instruct' or 'Chat' and anything in brackets is ignored."""
+    s = re.sub(r"\([^)]*\)", "", (name or "").lower())
+    s = re.sub(r"[^a-z0-9]", "", s)
+    return re.sub(r"(instruct|chat|it)$", "", s)
+
+
+RELEASE_SKIP = re.compile(r"(gguf|awq|gptq|fp8|fp4|nvfp4|mxfp|int4|int8|w4a16|w8a8|mlx|onnx|bnb|exl2|[-_]base\b|embed|rerank|guard|"
+                          r"\basr\b|\btts\b|aligner|reward|\bprm\b|draft|eagle|-dpo$|-sft$|"
+                          # domain or task models, not general single-GPU chat models
+                          r"med|bio|clinic|health|gui|svg|docling|ocr|drive|robot|research|safety|translat|speech|audio|music)", re.I)
+RELEASE_PIPES = {"text-generation", "image-text-to-text", "any-to-any"}
+
+
+def size_from_name(name):
+    """Total and active parameters (billions) written in a model name, e.g. '35B-A3B' -> (35, 3)."""
+    m = re.search(r"(?<![A-Za-z0-9.])(\d+(?:\.\d+)?)[Bb](?![a-zA-Z])", name)
+    a = re.search(r"[-_]A(\d+(?:\.\d+)?)B(?![a-zA-Z])", name)
+    return (float(m.group(1)) if m else None), (float(a.group(1)) if a else None)
+
+
+def scan_releases(cfg, today, known):
+    """New first-party models from the watched Hugging Face accounts, at most max_params_b, created in the last
+    lookback_days. Returns the updated list (entries persist for 120 days)."""
+    orgs = cfg.get("orgs", {})
+    lookback, min_likes, cap = cfg.get("lookback_days", 21), cfg.get("min_likes", 20), cfg.get("max_params_b", 48)
+    by_repo = {r["hf_repo"].lower(): r for r in known}
+    deadline, fails = time.monotonic() + 120, 0
+    for org, (org_name, country) in orgs.items():
+        if time.monotonic() > deadline or fails >= 3:
+            print("::warning::Release scan stopped early (time or errors); the next run continues", file=sys.stderr)
+            break
+        url = ("https://huggingface.co/api/models?author=" + urllib.parse.quote(org) + "&sort=createdAt&direction=-1&limit=25"
+               "&expand%5B%5D=createdAt&expand%5B%5D=safetensors&expand%5B%5D=pipeline_tag&expand%5B%5D=likes"
+               "&expand%5B%5D=downloads&expand%5B%5D=tags")
+        try:
+            items = json.loads(fetch(url, timeout=15, tries=2))
+        except Exception as e:
+            fails += 1
+            print(f"  release scan failed for {org}: {e}", file=sys.stderr)
+            continue
+        for it in items:
+            repo, created = it.get("id") or "", (it.get("createdAt") or "")[:10]
+            if not repo or not created or (today - parse_date(created)).days > lookback:
+                continue
+            name = repo.split("/", 1)[1]
+            tags = it.get("tags") or []
+            if (it.get("pipeline_tag") not in RELEASE_PIPES or RELEASE_SKIP.search(name)
+                    or any(t.startswith(("base_model:quantized:", "base_model:adapter:", "base_model:merge:")) for t in tags)):
+                continue
+            total, active = size_from_name(name)
+            st = (it.get("safetensors") or {}).get("total")
+            if total is None and st:
+                total = round(st / 1e9, 1)
+            if total is None or total > cap or (it.get("likes") or 0) < min_likes:
+                continue
+            rec = by_repo.get(repo.lower(), {"hf_repo": repo, "first_seen": today.isoformat()})
+            rec.update({"name": name, "org": org_name, "country": country, "created": created, "params_b": total,
+                        "active_b": active, "params_all_in_b": round(st / 1e9, 1) if st else None,
+                        "likes": it.get("likes"), "downloads": it.get("downloads")})
+            by_repo[repo.lower()] = rec
+    return sorted([r for r in by_repo.values() if (today - parse_date(r["created"])).days <= 120],
+                  key=lambda r: r["created"], reverse=True)
+
+
 def logit(p):
     p = min(max(p, 0.01), 0.99)
     return math.log(p / (1 - p))
@@ -232,10 +298,36 @@ def estimate_unscored(eci_of, watch):
         if len(errs) >= 20:
             backtest[b] = {"rmse": round(math.sqrt(sum(e * e for e in errs) / len(errs)), 2), "pairs": len(errs),
                            "models": len(perf[b]), "edi": round(params[b][0], 2), "slope": round(slope, 4)}
+    # Second, independent signal: the Artificial Analysis Intelligence Index, which AA measures itself (no developer
+    # claims) and usually publishes within days of a release. Calibrated on models with both an AA index and an ECI
+    # (config/aa_calibration.csv, one index version); its error is the leave-one-out RMSE of that fit.
+    aa_fit, aa_of = None, {}
+    cal_path = os.path.join(CONFIG, "aa_calibration.csv")
+    if os.path.exists(cal_path):
+        cal = list(csv.DictReader(open(cal_path, encoding="utf-8")))
+        for r in cal:
+            v = to_float(r.get("aa_index"))
+            if v is not None:
+                aa_of[norm_name(r["model"])] = {"index": v, "variant": r.get("aa_variant", ""), "url": r.get("url", ""), "version": r.get("aa_version", "")}
+        pts = [(aa_of[norm_name(r["model"])]["index"], eci_of[r["model"]]) for r in cal
+               if r["model"] in eci_of and norm_name(r["model"]) in aa_of]
+        if len(pts) >= 12:
+            f = ols(pts)
+            loo = []
+            for i in range(len(pts)):
+                fi = ols(pts[:i] + pts[i + 1:])
+                loo.append(fi["a"] + fi["b"] * pts[i][0] - pts[i][1])
+            aa_fit = {"a": f["a"], "b": f["b"], "n": len(pts), "r2": f["r2"],
+                      "rmse": math.sqrt(sum(e * e for e in loo) / len(loo))}
+            backtest["AA Intelligence Index"] = {"rmse": round(aa_fit["rmse"], 2), "pairs": len(pts), "models": len(pts),
+                                                 "slope": round(f["b"], 3), "intercept": round(f["a"], 2), "r2": round(f["r2"], 3)}
     targets = collections.OrderedDict()
     for c in claims:
         if c["role"] == "target":
             targets.setdefault(c["hf_repo"], c["model"])
+    for w in watch:  # tracked models with an AA index but no developer table still get an (AA-only) estimate
+        if w.get("hf_repo") and norm_name(w["name"]) in aa_of:
+            targets.setdefault(w["hf_repo"], w["name"])
     watched = {(w["hf_repo"] or "").lower() for w in watch}
     out = []
     for repo, name in targets.items():
@@ -263,6 +355,14 @@ def estimate_unscored(eci_of, watch):
             sigma = math.sqrt(backtest[b]["rmse"] ** 2 + spread ** 2)
             per_b.append({"benchmark": b, "estimate": round(mean, 2), "sigma": round(sigma, 2),
                           "spread": round(spread, 2), "n": len(vals), "rows": rows})
+        aa = aa_of.get(norm_name(name))
+        if aa_fit and aa:
+            v = aa_fit["a"] + aa_fit["b"] * aa["index"]
+            per_b.append({"benchmark": "AA Intelligence Index", "kind": "index", "estimate": round(v, 2), "sigma": round(aa_fit["rmse"], 2),
+                          "spread": 0.0, "n": aa_fit["n"],
+                          "rows": [{"claimed_benchmark": "Artificial Analysis Intelligence Index" + (" " + aa["version"] if aa["version"] else ""),
+                                    "claimed": aa["index"], "variant": aa["variant"], "source": aa["url"], "estimate": round(v, 2),
+                                    "reference": f"calibration on {aa_fit['n']} Epoch-scored models"}]})
         if not per_b:
             continue
         w = [1 / p["sigma"] ** 2 for p in per_b]
@@ -323,6 +423,26 @@ def main():
 
     overrides = {r["epoch_model"]: r for r in csv.DictReader(open(os.path.join(CONFIG, "models.csv"), encoding="utf-8"))}
 
+    # Tracked models: the curated watchlist plus new releases found on Hugging Face. Anything tracked that Epoch
+    # scores is matched by Hugging Face repo, by name (spelling-insensitive) or by an alias, and takes its size from
+    # here when Epoch gives none, so a tracked model is never dropped from the board for want of a size.
+    releases_path = os.path.join(DATA, "releases.json")
+    releases = read_json(releases_path, [])
+    if not args.offline and site.get("release_watch"):
+        releases = scan_releases(site["release_watch"], today, releases)
+    write_json(releases_path, releases)
+    watch_rows = list(csv.DictReader(open(os.path.join(CONFIG, "watchlist.csv"), encoding="utf-8")))
+    tracked = {}
+    for w in watch_rows:
+        ent = {"name": w["name"], "hf_repo": w["hf_repo"], "params_b": to_float(w["params_b"]), "active_b": to_float(w["active_b"]), "src": "watchlist"}
+        for k in [norm_name(w["name"]), (w["hf_repo"] or "").lower()] + [norm_name(a) for a in (w.get("aliases") or "").split(";") if a.strip()]:
+            if k:
+                tracked.setdefault(k, ent)
+    for r in releases:
+        ent = {"name": r["name"], "hf_repo": r["hf_repo"], "params_b": r["params_b"], "active_b": r.get("active_b"), "src": "release scan"}
+        for k in (norm_name(r["name"]), r["hf_repo"].lower()):
+            tracked.setdefault(k, ent)
+
     # 2. Hugging Face metadata (cached, so a flaky API never blanks the page) ------
     hf_cache_path = os.path.join(DATA, "hf_cache.json")
     hf_cache = read_json(hf_cache_path, {})
@@ -363,12 +483,6 @@ def main():
     anth_max = site.get("anthropic_class_max_b", 31)
 
     all_models, slms, unclassified = [], [], []
-    # Contenders we already track know their own size: when Epoch scores one without a parameter count, use the
-    # watchlist's (so a newly scored model is never dropped silently for want of a size).
-    def _norm(x):
-        return re.sub(r"[^a-z0-9.]", "", (x or "").lower())
-    watch_size = {_norm(w["name"]): w for w in csv.DictReader(open(os.path.join(CONFIG, "watchlist.csv"), encoding="utf-8"))
-                  if to_float(w.get("params_b"))}
     for r in eci_rows:
         eci = to_float(r["eci"])
         if eci is None or not r["date"]:
@@ -398,6 +512,11 @@ def main():
             m = re.search(r"huggingface\.co/([^/\s]+/[^/\s?#]+)", epoch_links[name])
             reserved = {"blog", "papers", "spaces", "datasets", "collections", "docs", "organizations", "models", "posts", "learn"}
             hf_repo = m.group(1) if m and m.group(1).split("/")[0].lower() not in reserved else ""
+        wl = tracked.get(norm_name(name)) or (tracked.get(hf_repo.lower()) if hf_repo else None)
+        if params is None and wl and wl.get("params_b"):
+            params, psrc = wl["params_b"], "tracked list (" + wl["src"] + ")"
+            hf_repo = hf_repo or wl.get("hf_repo") or ""
+            ov = dict(ov, active_b=ov.get("active_b") or (str(wl["active_b"]) if wl.get("active_b") else ""))
         if params is None and name in epoch_params:
             params, psrc = epoch_params[name], "Epoch AI"
         info = {}
@@ -406,13 +525,8 @@ def main():
             info = hf_info(hf_repo)
         if params is None and info.get("params_b"):
             params, psrc = info["params_b"], "Hugging Face safetensors"
-        wl = watch_size.get(_norm(name))
-        if params is None and wl:
-            params, psrc = to_float(wl["params_b"]), "watchlist (curated)"
-            hf_repo = hf_repo or wl.get("hf_repo") or ""
-            ov = dict(ov, active_b=ov.get("active_b") or wl.get("active_b") or "")
         if params is None:
-            unclassified.append({"model": name, "date": rec["date"], "eci": eci, "org": rec["org"]})
+            unclassified.append({"model": name, "date": rec["date"], "eci": eci, "org": rec["org"], "hf_repo": hf_repo})
             continue
         rec["params_b"] = round(params, 2)
         if params > max_params:
@@ -578,12 +692,21 @@ def main():
         match = slm_repos.get(repo)
         aa_rows.append(dict(x, slm_id=match["id"] if match else None, eci=match["eci"] if match else None))
     watch = []
-    for w in csv.DictReader(open(os.path.join(CONFIG, "watchlist.csv"), encoding="utf-8")):
-        if (w["hf_repo"] or "").lower() in slm_repos:
+    slm_names = {norm_name(m["model"]) for m in slms} | {norm_name(m["name"]) for m in slms}
+    for w in watch_rows:
+        if (w["hf_repo"] or "").lower() in slm_repos or norm_name(w["name"]) in slm_names:
             continue  # it has an ECI score now
         watch.append({"name": w["name"], "org": w["org"], "hf_repo": w["hf_repo"], "date": w["release_date"],
                       "params_b": to_float(w["params_b"]), "active_b": to_float(w["active_b"]), "note": w["note"],
                       "country": w.get("country", ""), "region": region_of(w.get("country", "")), "aa_index": None})
+    for r in releases:
+        if r["hf_repo"].lower() in slm_repos or norm_name(r["name"]) in slm_names:
+            continue
+        if any((w["hf_repo"] or "").lower() == r["hf_repo"].lower() or norm_name(w["name"]) == norm_name(r["name"]) for w in watch):
+            continue
+        watch.append({"name": r["name"], "org": r["org"], "hf_repo": r["hf_repo"], "date": r["created"], "params_b": r["params_b"],
+                      "active_b": r.get("active_b"), "country": r["country"], "region": region_of(r["country"]), "aa_index": None,
+                      "auto": True, "note": "New on Hugging Face " + r["created"] + "; found by the daily release scan. No benchmark claims added yet, so no estimate."})
     for x in aa_rows:
         if x["slm_id"] or not x.get("params_b") or x["params_b"] > max_params:
             continue
@@ -645,7 +768,15 @@ def main():
     seeding = ast is None
     if seeding:
         ast = {"leaders": [], "top3": [], "scored": [], "crossed": []}
-    events = []
+    seed_releases = "released" not in ast  # first run with the release scan: remember what is out, announce nothing
+    for k in ("released", "attention"):
+        ast.setdefault(k, [])
+    events, attention = [], []
+    prev_est = {}
+    for w in (prev.get("watchlist") or []):
+        if w.get("estimate"):
+            prev_est[(w.get("hf_repo") or "").lower()] = w["estimate"]
+            prev_est[norm_name(w["name"])] = w["estimate"]
 
     def note(kind, key, event):
         if key in ast[kind]:
@@ -661,8 +792,28 @@ def main():
         note("top3", m["model"], {"type": "top3", "title": f"{m['name']} enters the top 3 (ECI {m['eci']:.1f})",
                                   "detail": f"Rank {m['rank']} of {len(slms)} single-GPU models."})
     for m in slms:
+        pe = prev_est.get((m.get("hf_repo") or "").lower()) or prev_est.get(norm_name(m["name"])) or prev_est.get(norm_name(m["model"]))
         note("scored", m["model"], {"type": "new_model", "title": f"New single-GPU model scored: {m['name']} (ECI {m['eci']:.1f}, rank {m['rank']})",
-                                    "detail": f"{m['params_b']}B parameters, released {m['date']}."})
+                                    "detail": f"{m['params_b']}B parameters, released {m['date']}."
+                                              + (f" Our estimate from its developer's claims was {pe['eci']:.1f} ({pe['lo']:.1f}-{pe['hi']:.1f})." if pe else "")})
+    for r in releases:
+        key = "release:" + r["hf_repo"]
+        if seed_releases:
+            if key not in ast["released"]:
+                ast["released"].append(key)
+            continue
+        if r["hf_repo"].lower() in slm_repos:
+            continue
+        size = f"{r['params_b']:g}B" + (f", {r['active_b']:g}B active" if r.get("active_b") else "")
+        note("released", key, {"type": "release", "title": f"New single-GPU model released: {r['name']} ({r['org']}, {size})",
+                               "detail": f"Released on Hugging Face on {r['created']}: https://huggingface.co/{r['hf_repo']} . "
+                                         f"Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives."})
+    # Open models Epoch scored but we could not size: tell the owner (a GitHub issue), never the list.
+    for u in unclassified:
+        if u["model"] not in ast["attention"]:
+            ast["attention"].append(u["model"])
+            if not seeding:
+                attention.append(u)
     for th in thresholds:
         if th.get("stale"):
             continue
@@ -712,6 +863,9 @@ def main():
                 w.writerow([today.isoformat(), m["rank"], m["name"], m["eci"], m["lo"], m["hi"]])
 
     write_json(os.path.join(DATA, "events_pending.json"), events)
+    write_json(os.path.join(DATA, "attention_pending.json"), attention)
+    if unclassified:
+        print("::warning::Open models with unknown size (add to config/models.csv or the watchlist): " + ", ".join(u["model"] for u in unclassified), file=sys.stderr)
     if events:
         log = read_json(os.path.join(DATA, "events_log.json"), [])
         log.extend(dict(e, date=today.isoformat()) for e in events)

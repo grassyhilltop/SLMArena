@@ -133,6 +133,28 @@ def test_live(site, max_list=3):
         sys.exit("send failed")
 
 
+def owner_issues():
+    """Open models Epoch scored that we could not size: one GitHub issue each, so the owner (who watches the
+    repository) hears about it without the mailing list getting a half-finished alert."""
+    path = os.path.join(ROOT, "data", "attention_pending.json")
+    if not os.path.exists(path):
+        return
+    items = json.load(open(path, encoding="utf-8"))
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    for u in items:
+        title = f"Needs a size: Epoch scored {u['model']} (ECI {u['eci']:.1f})"
+        body = (f"Epoch published an ECI for the open-weights model **{u['model']}** ({u.get('org', '')}, released {u['date']}), "
+                f"but neither Epoch nor Hugging Face gives a parameter count{' (repo ' + u['hf_repo'] + ')' if u.get('hf_repo') else ''}, "
+                "so it is not on the leaderboard yet.\n\nAdd its size to `config/models.csv` (or to `config/watchlist.csv` if it is "
+                "a tracked contender) and the next daily run will place it and send the usual alerts.")
+        if not repo:
+            print("attention (no GITHUB_REPOSITORY):", title)
+            continue
+        r = subprocess.run(["gh", "api", f"repos/{repo}/issues", "-f", f"title={title}", "-f", f"body={body}"], capture_output=True, text=True)
+        print("issue:", title, "ok" if r.returncode == 0 else f"failed: {r.stderr.strip()[:200]}")
+    os.remove(path)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--test", action="store_true")
@@ -149,6 +171,7 @@ def main():
     if a.test:
         events = [{"title": f"Test alert from {site['site_name']}", "detail": "If you can read this, alerts work."}]
     elif os.path.exists(PENDING):
+        owner_issues()
         events = json.load(open(PENDING, encoding="utf-8"))
     else:
         print("No events.")

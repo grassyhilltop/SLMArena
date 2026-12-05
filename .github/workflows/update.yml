@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # owner-only notices: an open model Epoch scored that we could not size
 
 concurrency:
   group: daily-update

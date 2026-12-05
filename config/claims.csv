@@ -110,3 +110,6 @@ olmo3_olmo-3-7b-instruct,https://huggingface.co/allenai/Olmo-3.1-32B-Think,refer
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,target,Qwen4-35B-A3B,Qwen/Qwen4-35B-A3B,,GPQA diamond,GPQA (Diamond),86.9
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Qwen 3.8 27B,GPQA diamond,GPQA (Diamond),89.2
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Inkling 2 Mini,GPQA diamond,GPQA (Diamond),86.9
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,target,Qwen4-35B-A3B,Qwen/Qwen4-35B-A3B,,APEX-Agents,APEX Agents v1.1 (Mercor),59.0
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Qwen 3.8 27B,APEX-Agents,APEX Agents v1.1 (Mercor),47.5
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Inkling 2 Mini,APEX-Agents,APEX Agents v1.1 (Mercor),50.9

@@ -26,5 +26,8 @@
   same table (or the same harness and settings, as on Ai2's Olmo cards), plus a source link. They are shown off by
   default and always marked as estimates; the leaderboard's "Include estimates" switch shows them at a provisional ≈
   position without renumbering scored models (owner, 29 Nov 2026).
+* Nothing tracked may drop out silently (owner, 5 Dec 2026): the tracked list (watchlist plus the daily Hugging Face
+  release scan) is matched to Epoch's data by repo, spelling-insensitive name or alias; its curated size is used when
+  Epoch has none; new releases from watched labs are announced; any open model still unsized opens an owner issue.
 * Track the Olmo family (fully open weights, data and recipe) on the watchlist whether or not Epoch scores it, as the
   marker of where fully open Western recipes sit (owner, 29 Nov 2026).

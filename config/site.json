@@ -65,5 +65,161 @@
       "^olmo"
     ],
     "note": "Open weights, open training data and an open training recipe (code, logs, intermediate checkpoints)."
+  },
+  "release_watch": {
+    "note": "Daily scan of these Hugging Face accounts for new first-party general-purpose models of at most 48B parameters (the size in the name, else the safetensors total) with at least 100 likes. Quantized copies, adapters, merges, base checkpoints and domain models (medical, GUI, OCR, speech and so on) are skipped. Each new release is announced once and joins the tracked list.",
+    "lookback_days": 21,
+    "min_likes": 100,
+    "max_params_b": 48,
+    "orgs": {
+      "Qwen": [
+        "Alibaba",
+        "China"
+      ],
+      "google": [
+        "Google DeepMind",
+        "United States of America"
+      ],
+      "meta-llama": [
+        "Meta AI",
+        "United States of America"
+      ],
+      "meta-models": [
+        "Meta AI",
+        "United States of America"
+      ],
+      "mistralai": [
+        "Mistral AI",
+        "France"
+      ],
+      "microsoft": [
+        "Microsoft",
+        "United States of America"
+      ],
+      "nvidia": [
+        "NVIDIA",
+        "United States of America"
+      ],
+      "allenai": [
+        "Allen Institute for AI",
+        "United States of America"
+      ],
+      "deepseek-ai": [
+        "DeepSeek",
+        "China"
+      ],
+      "thinkingmachines": [
+        "Thinking Machines",
+        "United States of America"
+      ],
+      "openai": [
+        "OpenAI",
+        "United States of America"
+      ],
+      "ibm-granite": [
+        "IBM",
+        "United States of America"
+      ],
+      "LiquidAI": [
+        "Liquid AI",
+        "United States of America"
+      ],
+      "zai-org": [
+        "Z.ai (Zhipu AI)",
+        "China"
+      ],
+      "moonshotai": [
+        "Moonshot AI",
+        "China"
+      ],
+      "MiniMaxAI": [
+        "MiniMax",
+        "China"
+      ],
+      "sensenova": [
+        "SenseTime",
+        "China"
+      ],
+      "baidu": [
+        "Baidu",
+        "China"
+      ],
+      "tencent": [
+        "Tencent",
+        "China"
+      ],
+      "ByteDance-Seed": [
+        "ByteDance",
+        "China"
+      ],
+      "stepfun-ai": [
+        "StepFun",
+        "China"
+      ],
+      "internlm": [
+        "Shanghai AI Laboratory",
+        "China"
+      ],
+      "XiaomiMiMo": [
+        "Xiaomi",
+        "China"
+      ],
+      "Nanbeige": [
+        "Nanbeige",
+        "China"
+      ],
+      "LLM360": [
+        "LLM360",
+        "United Arab Emirates"
+      ],
+      "tiiuae": [
+        "Technology Innovation Institute",
+        "United Arab Emirates"
+      ],
+      "swiss-ai": [
+        "Swiss AI Initiative",
+        "Switzerland"
+      ],
+      "HuggingFaceTB": [
+        "Hugging Face",
+        "United States of America"
+      ],
+      "CohereLabs": [
+        "Cohere",
+        "Canada"
+      ],
+      "ai21labs": [
+        "AI21 Labs",
+        "Israel"
+      ],
+      "upstage": [
+        "Upstage",
+        "Korea (Republic of)"
+      ],
+      "LGAI-EXAONE": [
+        "LG AI Research",
+        "Korea (Republic of)"
+      ],
+      "sarvamai": [
+        "Sarvam AI",
+        "India"
+      ],
+      "apple": [
+        "Apple",
+        "United States of America"
+      ],
+      "amd": [
+        "AMD",
+        "United States of America"
+      ],
+      "xai-org": [
+        "xAI",
+        "United States of America"
+      ],
+      "RecursiveSI": [
+        "Recursive",
+        "United States of America"
+      ]
+    }
   }
 }

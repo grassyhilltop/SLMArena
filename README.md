@@ -66,6 +66,12 @@ python3 scripts/update_data.py && python3 scripts/build_page.py
 
 * **GitHub**: every alert is published as a release. Anyone can follow with *Watch → Custom → Releases*, or the feed
   at `/releases.atom`. Works now, no setup.
+* **What triggers an alert** (each fires once): a new #1, a new top-3 entry, a newly scored single-GPU model (with our
+  earlier estimate, if it was a contender), a threshold crossed, and a new general-purpose single-GPU release from a
+  watched lab on Hugging Face (`release_watch` in `config/site.json`; quantized copies, adapters, base and domain models
+  are skipped).
+* **Owner notices**: if Epoch scores an open model that neither Epoch, Hugging Face nor the tracked list can size, the
+  daily run opens a GitHub issue instead of emailing the list.
 * **Email (Buttondown, list `tinylm`)**: the sign-up form posts to Buttondown. Alert emails are sent by the daily
   workflow using the repository secret `BUTTONDOWN_API_KEY` (Settings → Secrets and variables → Actions). Use **Actions → Daily update → Run workflow →
   Test alert** to check: it creates a pre-release here and a draft (not a send) in Buttondown.
@@ -74,7 +80,10 @@ python3 scripts/update_data.py && python3 scripts/build_page.py
 
 * `config/models.csv` maps Epoch model names to display names and Hugging Face repos, and fills in sizes Epoch lacks.
   The daily log lists open models with unknown size; add them here.
-* `config/watchlist.csv` lists notable single-GPU models without an ECI score yet. They drop off once Epoch scores them.
+* `config/watchlist.csv` lists notable single-GPU models without an ECI score yet; the daily release scan adds new
+  first-party releases to the tracked list automatically (`data/releases.json`). Tracked models are matched to Epoch's
+  list by Hugging Face repo, by spelling-insensitive name, or by the optional `aliases` column (semicolon-separated),
+  and their curated size is used when Epoch gives none. They drop off once Epoch scores them.
 * `config/claims.csv` holds developer-reported scores for those models, each with its source and the reference models
   (known ECI) reported in the same table. Only ECI benchmarks are used (Terminal-Bench 2.x and GPQA Diamond, plus MMLU and BBH for tables such as
   Olmo's, weighted by their back-tested error);

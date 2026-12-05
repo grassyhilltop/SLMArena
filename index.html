@@ -582,7 +582,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
       </div>
       <div class="card sub">
         <div class="prose" style="gap:10px">
-          <p>One short email when a single-GPU model crosses a tracked threshold, takes the #1 spot, enters the top 3 or gets its first ECI score. Nothing else.</p>
+          <p>One short email when a single-GPU model crosses a tracked threshold, takes the #1 spot, enters the top 3 or gets its first ECI score, and when a major lab releases a new general-purpose single-GPU model (before Epoch scores it). Nothing else.</p>
           <div id="sub-form-slot"></div>
           <p class="muted" style="font-size:12.5px" id="sub-fine"></p>
         </div>
@@ -794,6 +794,12 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
 
   // ---------- plain-language answers to the three questions
   // Fewer than five best-at-release models: the band is too wide for a date to mean anything.
+  // one line of evidence behind an estimate: a developer's benchmark claim, or the independent AA index
+  function evidenceText(b, long) {
+    var r = b.rows[0];
+    if (b.kind === "index") return "AA Intelligence Index " + r.claimed + (r.variant ? " (" + r.variant + ")" : "") + " → " + f1(b.estimate) + (long ? " (independent; calibrated on " + b.n + " scored models)" : "");
+    return r.claimed_benchmark + ": claimed " + r.claimed + "% → " + f1(b.estimate) + (long ? " (" + b.n + " comparison" + (b.n > 1 ? "s" : "") + ")" : "");
+  }
   function fewPts() { return !!(MODEL.F && MODEL.F.points < 5); }
   function fewAns(s, nm) { return { ans: "Too few models to project", why: "Only " + MODEL.F.points + " best-at-release models since " + fMon(MODEL.F.start) + ". Best: " + s.best.name + ", " + f1(s.gap) + " below." }; }
   // Epoch names some models with their date, e.g. "GPT-4 (Mar 2023)"; do not repeat it.
@@ -1363,7 +1369,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
         tip.appendChild(h("div", { cls: "tv num" }, "≈ " + f1(e.eci) + " ECI"));
         tip.appendChild(line("90% range " + f1(e.lo) + "–" + f1(e.hi), "num"));
         tip.appendChild(line(fDate(e.date) + " · " + (e.org || "")));
-        e.benchmarks.forEach(function (b) { tip.appendChild(line(b.rows[0].claimed_benchmark + ": claimed " + b.rows[0].claimed + "% → " + f1(b.estimate) + " (" + b.n + " comparison" + (b.n > 1 ? "s" : "") + ")", "num")); });
+        e.benchmarks.forEach(function (b) { tip.appendChild(line(evidenceText(b, true), "num")); });
         tip.appendChild(line("Not an official Epoch score. Method below.", "muted"));
       } else if (p.kind === "cross") {
         tip.appendChild(h("div", null, h("b", null, "SLM trend meets " + t.label.toLowerCase().replace("sota", "SOTA"))));
@@ -1860,7 +1866,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
         tip.appendChild(h("div", null, h("b", null, e.name), e.org ? " · " + e.org : ""));
         tip.appendChild(h("div", { cls: "tv num" }, "≈ " + f1(e.eci) + " ECI (estimate)"));
         tip.appendChild(h("div", { cls: "num" }, "90% range " + f1(e.lo) + "–" + f1(e.hi)));
-        e.benchmarks.forEach(function (b) { tip.appendChild(h("div", { cls: "num" }, b.rows[0].claimed_benchmark + ": claimed " + b.rows[0].claimed + "% → " + f1(b.estimate))); });
+        e.benchmarks.forEach(function (b) { tip.appendChild(h("div", { cls: "num" }, evidenceText(b, false))); });
         tip.hidden = false;
         var sc = box.clientWidth / W; tip.style.left = Math.min(box.clientWidth - tip.offsetWidth, x(e.hi) * sc + 50) + "px"; tip.style.top = Math.max(0, (cy - 20) * sc) + "px";
       }).on("pointerleave", function () { tip.hidden = true; });
@@ -1874,7 +1880,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     et.appendChild(h("thead", null, h("tr", null, h("th", { scope: "col", cls: "l" }, "Model"), h("th", { scope: "col" }, "Est. ECI"), h("th", { scope: "col" }, "90% range"), h("th", { scope: "col" }, "vs. floor"), h("th", { scope: "col" }, "Size"), h("th", { scope: "col", cls: "l" }, "Based on"))));
     var eb = h("tbody");
     EM.forEach(function (e) {
-      var basis = e.benchmarks.map(function (b) { var refs = {}; b.rows.forEach(function (r) { var sm = D.slms.filter(function (m) { return m.model === r.reference; })[0]; refs[sm ? sm.name : r.reference] = 1; }); return b.rows[0].claimed_benchmark + " vs " + Object.keys(refs).join(", "); }).join("; ");
+      var basis = e.benchmarks.map(function (b) { if (b.kind === "index") return "AA Intelligence Index " + b.rows[0].claimed + " (independent; " + b.rows[0].reference + ")"; var refs = {}; b.rows.forEach(function (r) { var sm = D.slms.filter(function (m) { return m.model === r.reference; })[0]; refs[sm ? sm.name : r.reference] = 1; }); return b.rows[0].claimed_benchmark + " vs " + Object.keys(refs).join(", "); }).join("; ");
       var srcs = {}; e.benchmarks.forEach(function (b) { b.rows.forEach(function (r) { srcs[r.source] = r.table; }); });
       var cell = h("td", { cls: "l", style: "white-space:normal;font-size:12.5px;min-width:260px" }, basis + ". Sources: ");
       Object.keys(srcs).forEach(function (u, i) { if (i) cell.appendChild(document.createTextNode(", ")); cell.appendChild(h("a", { href: u, target: "_blank", rel: "noopener" }, u.replace("https://huggingface.co/", ""))); });
