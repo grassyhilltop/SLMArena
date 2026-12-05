@@ -80,3 +80,4 @@ Qwen3-235B-A22B-Instruct (Jul 2025),,Qwen/Qwen3-235B-A22B-Instruct-2507,,,,,,
 Kimi K2 (Jul 2025),,moonshotai/Kimi-K2-Instruct,,,,,,
 Mistral Large 2 (Jul 2024),,mistralai/Mistral-Large-Instruct-2407,,,,,,
 "DeepSeek-V2 (MoE-236B, May 2024)",,deepseek-ai/DeepSeek-V2,,,,,,
+Inkling 2 Mini,Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,26.4,5.4,yes,Thinking Machines,United States of America,"Size from the model card (Epoch lists none). Looped mixture of experts: 3.4B active, about 5.4B effective."

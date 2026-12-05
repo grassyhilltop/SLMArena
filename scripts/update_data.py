@@ -363,6 +363,12 @@ def main():
     anth_max = site.get("anthropic_class_max_b", 31)
 
     all_models, slms, unclassified = [], [], []
+    # Contenders we already track know their own size: when Epoch scores one without a parameter count, use the
+    # watchlist's (so a newly scored model is never dropped silently for want of a size).
+    def _norm(x):
+        return re.sub(r"[^a-z0-9.]", "", (x or "").lower())
+    watch_size = {_norm(w["name"]): w for w in csv.DictReader(open(os.path.join(CONFIG, "watchlist.csv"), encoding="utf-8"))
+                  if to_float(w.get("params_b"))}
     for r in eci_rows:
         eci = to_float(r["eci"])
         if eci is None or not r["date"]:
@@ -400,6 +406,11 @@ def main():
             info = hf_info(hf_repo)
         if params is None and info.get("params_b"):
             params, psrc = info["params_b"], "Hugging Face safetensors"
+        wl = watch_size.get(_norm(name))
+        if params is None and wl:
+            params, psrc = to_float(wl["params_b"]), "watchlist (curated)"
+            hf_repo = hf_repo or wl.get("hf_repo") or ""
+            ov = dict(ov, active_b=ov.get("active_b") or wl.get("active_b") or "")
         if params is None:
             unclassified.append({"model": name, "date": rec["date"], "eci": eci, "org": rec["org"]})
             continue

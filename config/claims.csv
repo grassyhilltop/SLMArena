@@ -107,3 +107,6 @@ olmo3_olmo-3-7b-instruct,https://huggingface.co/allenai/Olmo-3.1-32B-Think,refer
 olmo3_olmo-3-7b-instruct,https://huggingface.co/allenai/Olmo-3.1-32B-Think,reference,,,Gemma 2 27B,GPQA diamond,"GPQA (Ai2 harness; likely the main set, not Diamond)",39.9
 olmo3_olmo-3-7b-instruct,https://huggingface.co/allenai/Olmo-3.1-32B-Think,reference,,,Gemma 2 27B,MMLU,MMLU (0-shot CoT),76.1
 olmo3_olmo-3-7b-instruct,https://huggingface.co/allenai/Olmo-3.1-32B-Think,reference,,,Gemma 2 27B,BBH,BigBenchHard (0-shot CoT),66.0
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,target,Qwen4-35B-A3B,Qwen/Qwen4-35B-A3B,,GPQA diamond,GPQA (Diamond),86.9
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Qwen 3.8 27B,GPQA diamond,GPQA (Diamond),89.2
+qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Inkling 2 Mini,GPQA diamond,GPQA (Diamond),86.9
