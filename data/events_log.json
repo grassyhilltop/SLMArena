@@ -5,5 +5,19 @@
   "detail": "Rank 3 of 71 single-GPU models.",
   "key": "Qwen 3.6 35B-A3B",
   "date": "2026-12-03"
+ },
+ {
+  "type": "top3",
+  "title": "Inkling 2 Mini enters the top 3 (ECI 151.7)",
+  "detail": "Rank 2 of 72 single-GPU models.",
+  "key": "Inkling 2 Mini",
+  "date": "2026-12-05"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Inkling 2 Mini (ECI 151.7, rank 2)",
+  "detail": "26.4B parameters, released 2026-11-20.",
+  "key": "Inkling 2 Mini",
+  "date": "2026-12-05"
  }
 ]

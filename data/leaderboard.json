@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:14:57+00:00",
+ "generated": "2026-12-05T22:30:07+00:00",
  "today": "2026-12-05",
  "epoch_fetched": "2026-12-05",
  "rule": {
@@ -12,7 +12,7 @@
  "counts": {
   "eci_models": 264,
   "open_models": 128,
-  "slms": 71
+  "slms": 72
  },
  "slms": [
   {
@@ -48,6 +48,38 @@
    "fully_open": false
   },
   {
+   "model": "Inkling 2 Mini",
+   "date": "2026-11-20",
+   "eci": 151.67,
+   "lo": 149.82,
+   "hi": 153.63,
+   "org": "Thinking Machines",
+   "open": true,
+   "access": "Open weights (unrestricted)",
+   "country": "United States of America",
+   "region": "US",
+   "params_b": 26.4,
+   "id": "inkling-2-mini",
+   "name": "Inkling 2 Mini",
+   "params_source": "curated",
+   "active_b": 5.4,
+   "vram4_gb": 13.2,
+   "min_gpu_gb": 24,
+   "anthropic_class": true,
+   "hf_repo": "thinkingmachines/Inkling-2-Mini",
+   "source_url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "downloads": 335645,
+   "likes": 3996,
+   "note": "Size from the model card (Epoch lists none). Looped mixture of experts: 3.4B active, about 5.4B effective.",
+   "rank": 2,
+   "rank_ub": 1,
+   "record": {
+    "fit32": false,
+    "anthropic": false
+   },
+   "fully_open": false
+  },
+  {
    "model": "Qwen3.6 27B",
    "date": "2026-04-22",
    "eci": 146.77,
@@ -71,8 +103,8 @@
    "downloads": 2186989,
    "likes": 2368,
    "note": "",
-   "rank": 2,
-   "rank_ub": 2,
+   "rank": 3,
+   "rank_ub": 3,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -103,8 +135,8 @@
    "downloads": 2839630,
    "likes": 3200,
    "note": "",
-   "rank": 3,
-   "rank_ub": 2,
+   "rank": 4,
+   "rank_ub": 3,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -135,8 +167,8 @@
    "downloads": 4898763,
    "likes": 4475,
    "note": "",
-   "rank": 4,
-   "rank_ub": 2,
+   "rank": 5,
+   "rank_ub": 3,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -167,8 +199,8 @@
    "downloads": 771391,
    "likes": 1568,
    "note": "",
-   "rank": 5,
-   "rank_ub": 2,
+   "rank": 6,
+   "rank_ub": 3,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -199,8 +231,8 @@
    "downloads": 4183286,
    "likes": 1838,
    "note": "",
-   "rank": 6,
-   "rank_ub": 3,
+   "rank": 7,
+   "rank_ub": 4,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -231,8 +263,8 @@
    "downloads": 5390731,
    "likes": 2466,
    "note": "",
-   "rank": 7,
-   "rank_ub": 5,
+   "rank": 8,
+   "rank_ub": 6,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -263,8 +295,8 @@
    "downloads": 80089,
    "likes": 390,
    "note": "",
-   "rank": 8,
-   "rank_ub": 6,
+   "rank": 9,
+   "rank_ub": 7,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -295,8 +327,8 @@
    "downloads": 3808719,
    "likes": 801,
    "note": "",
-   "rank": 9,
-   "rank_ub": 6,
+   "rank": 10,
+   "rank_ub": 7,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -327,8 +359,8 @@
    "downloads": 27696,
    "likes": 2974,
    "note": "",
-   "rank": 10,
-   "rank_ub": 7,
+   "rank": 11,
+   "rank_ub": 8,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -359,8 +391,8 @@
    "downloads": 13287432,
    "likes": 561,
    "note": "",
-   "rank": 11,
-   "rank_ub": 7,
+   "rank": 12,
+   "rank_ub": 8,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -391,8 +423,8 @@
    "downloads": 4996880,
    "likes": 5370,
    "note": "",
-   "rank": 12,
-   "rank_ub": 8,
+   "rank": 13,
+   "rank_ub": 9,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -423,8 +455,8 @@
    "downloads": 698361,
    "likes": 858,
    "note": "",
-   "rank": 13,
-   "rank_ub": 7,
+   "rank": 14,
+   "rank_ub": 8,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -455,8 +487,8 @@
    "downloads": 1022556,
    "likes": 990,
    "note": "",
-   "rank": 14,
-   "rank_ub": 8,
+   "rank": 15,
+   "rank_ub": 9,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -487,8 +519,8 @@
    "downloads": 5412224,
    "likes": 2221,
    "note": "",
-   "rank": 15,
-   "rank_ub": 9,
+   "rank": 16,
+   "rank_ub": 10,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -519,8 +551,8 @@
    "downloads": 177294,
    "likes": 2346,
    "note": "",
-   "rank": 16,
-   "rank_ub": 14,
+   "rank": 17,
+   "rank_ub": 15,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -551,8 +583,8 @@
    "downloads": 231218,
    "likes": 2078,
    "note": "",
-   "rank": 17,
-   "rank_ub": 15,
+   "rank": 18,
+   "rank_ub": 16,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -583,8 +615,8 @@
    "downloads": 20362,
    "likes": 581,
    "note": "",
-   "rank": 18,
-   "rank_ub": 18,
+   "rank": 19,
+   "rank_ub": 19,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -615,8 +647,8 @@
    "downloads": 474233,
    "likes": 2221,
    "note": "",
-   "rank": 19,
-   "rank_ub": 16,
+   "rank": 20,
+   "rank_ub": 17,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -647,8 +679,8 @@
    "downloads": 8176,
    "likes": 183,
    "note": "",
-   "rank": 20,
-   "rank_ub": 18,
+   "rank": 21,
+   "rank_ub": 19,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -679,8 +711,8 @@
    "downloads": 23429,
    "likes": 231,
    "note": "",
-   "rank": 21,
-   "rank_ub": 18,
+   "rank": 22,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -711,8 +743,8 @@
    "downloads": 74591,
    "likes": 1742,
    "note": "",
-   "rank": 22,
-   "rank_ub": 18,
+   "rank": 23,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -743,8 +775,8 @@
    "downloads": 1318243,
    "likes": 223,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 23,
-   "rank_ub": 18,
+   "rank": 24,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -775,8 +807,8 @@
    "downloads": 32192,
    "likes": 1848,
    "note": "",
-   "rank": 24,
-   "rank_ub": 18,
+   "rank": 25,
+   "rank_ub": 19,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -807,8 +839,8 @@
    "downloads": 269002,
    "likes": 1179,
    "note": "",
-   "rank": 25,
-   "rank_ub": 18,
+   "rank": 26,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -839,8 +871,8 @@
    "downloads": 3769894,
    "likes": 9209,
    "note": "",
-   "rank": 26,
-   "rank_ub": 18,
+   "rank": 27,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -871,8 +903,8 @@
    "downloads": 325481,
    "likes": 1494,
    "note": "",
-   "rank": 27,
-   "rank_ub": 18,
+   "rank": 28,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -903,8 +935,8 @@
    "downloads": 101952,
    "likes": 6826,
    "note": "",
-   "rank": 28,
-   "rank_ub": 19,
+   "rank": 29,
+   "rank_ub": 20,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -935,8 +967,8 @@
    "downloads": 1671761,
    "likes": 881,
    "note": "",
-   "rank": 29,
-   "rank_ub": 18,
+   "rank": 30,
+   "rank_ub": 19,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -967,8 +999,8 @@
    "downloads": 109799,
    "likes": 3479,
    "note": "",
-   "rank": 30,
-   "rank_ub": 21,
+   "rank": 31,
+   "rank_ub": 22,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -999,8 +1031,8 @@
    "downloads": 334562,
    "likes": 4242,
    "note": "",
-   "rank": 31,
-   "rank_ub": 21,
+   "rank": 32,
+   "rank_ub": 22,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1031,8 +1063,8 @@
    "downloads": 10158,
    "likes": 188,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 32,
-   "rank_ub": 19,
+   "rank": 33,
+   "rank_ub": 20,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1063,8 +1095,8 @@
    "downloads": 3860,
    "likes": 221,
    "note": "",
-   "rank": 33,
-   "rank_ub": 21,
+   "rank": 34,
+   "rank_ub": 22,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1095,8 +1127,8 @@
    "downloads": 5747,
    "likes": 149,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 34,
-   "rank_ub": 23,
+   "rank": 35,
+   "rank_ub": 24,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1127,8 +1159,8 @@
    "downloads": 5779,
    "likes": 219,
    "note": "",
-   "rank": 35,
-   "rank_ub": 23,
+   "rank": 36,
+   "rank_ub": 24,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1159,8 +1191,8 @@
    "downloads": 469,
    "likes": 77,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 36,
-   "rank_ub": 24,
+   "rank": 37,
+   "rank_ub": 25,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1191,8 +1223,8 @@
    "downloads": 384413,
    "likes": 161,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 37,
-   "rank_ub": 23,
+   "rank": 38,
+   "rank_ub": 24,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1223,8 +1255,8 @@
    "downloads": null,
    "likes": null,
    "note": "Original LLaMA weights were released by request only; no official Hugging Face repo",
-   "rank": 38,
-   "rank_ub": 26,
+   "rank": 39,
+   "rank_ub": 27,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -1255,8 +1287,8 @@
    "downloads": 9865,
    "likes": 661,
    "note": "",
-   "rank": 39,
-   "rank_ub": 28,
+   "rank": 40,
+   "rank_ub": 29,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -1287,8 +1319,8 @@
    "downloads": 173281,
    "likes": 3542,
    "note": "",
-   "rank": 40,
-   "rank_ub": 28,
+   "rank": 41,
+   "rank_ub": 29,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1319,8 +1351,8 @@
    "downloads": 10926,
    "likes": 684,
    "note": "",
-   "rank": 41,
-   "rank_ub": 25,
+   "rank": 42,
+   "rank_ub": 26,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1351,8 +1383,8 @@
    "downloads": 17333,
    "likes": 377,
    "note": "",
-   "rank": 42,
-   "rank_ub": 29,
+   "rank": 43,
+   "rank_ub": 30,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1383,8 +1415,8 @@
    "downloads": 1091,
    "likes": 82,
    "note": "",
-   "rank": 43,
-   "rank_ub": 29,
+   "rank": 44,
+   "rank_ub": 30,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1415,8 +1447,8 @@
    "downloads": 12790,
    "likes": 2450,
    "note": "",
-   "rank": 44,
-   "rank_ub": 29,
+   "rank": 45,
+   "rank_ub": 30,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1447,8 +1479,8 @@
    "downloads": 222259,
    "likes": 173,
    "note": "",
-   "rank": 45,
-   "rank_ub": 29,
+   "rank": 46,
+   "rank_ub": 30,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1479,8 +1511,8 @@
    "downloads": 38481,
    "likes": 408,
    "note": "",
-   "rank": 46,
-   "rank_ub": 29,
+   "rank": 47,
+   "rank_ub": 30,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1511,8 +1543,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 47,
-   "rank_ub": 32,
+   "rank": 48,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -1543,8 +1575,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 48,
-   "rank_ub": 32,
+   "rank": 49,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1575,8 +1607,8 @@
    "downloads": 1269,
    "likes": 96,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 49,
-   "rank_ub": 32,
+   "rank": 50,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1607,8 +1639,8 @@
    "downloads": 1809,
    "likes": 85,
    "note": "",
-   "rank": 50,
-   "rank_ub": 32,
+   "rank": 51,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1639,8 +1671,8 @@
    "downloads": 700,
    "likes": 67,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 51,
-   "rank_ub": 32,
+   "rank": 52,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1671,8 +1703,8 @@
    "downloads": 180605,
    "likes": 2533,
    "note": "",
-   "rank": 52,
-   "rank_ub": 32,
+   "rank": 53,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1703,8 +1735,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 53,
-   "rank_ub": 36,
+   "rank": 54,
+   "rank_ub": 37,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1735,8 +1767,8 @@
    "downloads": 1314,
    "likes": 94,
    "note": "",
-   "rank": 54,
-   "rank_ub": 35,
+   "rank": 55,
+   "rank_ub": 36,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1767,8 +1799,8 @@
    "downloads": 686,
    "likes": 100,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 55,
-   "rank_ub": 36,
+   "rank": 56,
+   "rank_ub": 37,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1799,8 +1831,8 @@
    "downloads": 125136,
    "likes": 1285,
    "note": "",
-   "rank": 56,
-   "rank_ub": 38,
+   "rank": 57,
+   "rank_ub": 39,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1831,8 +1863,8 @@
    "downloads": 956,
    "likes": 112,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 57,
-   "rank_ub": 37,
+   "rank": 58,
+   "rank_ub": 38,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1863,8 +1895,8 @@
    "downloads": 363513,
    "likes": 2069,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 58,
-   "rank_ub": 39,
+   "rank": 59,
+   "rank_ub": 40,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1895,8 +1927,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 59,
-   "rank_ub": 40,
+   "rank": 60,
+   "rank_ub": 41,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1927,8 +1959,8 @@
    "downloads": 133037,
    "likes": 1118,
    "note": "",
-   "rank": 60,
-   "rank_ub": 40,
+   "rank": 61,
+   "rank_ub": 41,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1959,8 +1991,8 @@
    "downloads": 14121,
    "likes": 227,
    "note": "",
-   "rank": 61,
-   "rank_ub": 40,
+   "rank": 62,
+   "rank_ub": 41,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1991,8 +2023,8 @@
    "downloads": 1491,
    "likes": 317,
    "note": "",
-   "rank": 62,
-   "rank_ub": 42,
+   "rank": 63,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2023,8 +2055,8 @@
    "downloads": 64246,
    "likes": 1372,
    "note": "",
-   "rank": 63,
-   "rank_ub": 42,
+   "rank": 64,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2055,8 +2087,8 @@
    "downloads": 68952,
    "likes": 98,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 64,
-   "rank_ub": 42,
+   "rank": 65,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2087,8 +2119,8 @@
    "downloads": 30931,
    "likes": 149,
    "note": "",
-   "rank": 65,
-   "rank_ub": 43,
+   "rank": 66,
+   "rank_ub": 44,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2119,8 +2151,8 @@
    "downloads": 37766,
    "likes": 228,
    "note": "",
-   "rank": 66,
-   "rank_ub": 43,
+   "rank": 67,
+   "rank_ub": 44,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2151,8 +2183,8 @@
    "downloads": 3569,
    "likes": 140,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 67,
-   "rank_ub": 45,
+   "rank": 68,
+   "rank_ub": 46,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2183,8 +2215,8 @@
    "downloads": 1966,
    "likes": 81,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 68,
-   "rank_ub": 47,
+   "rank": 69,
+   "rank_ub": 48,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2215,8 +2247,8 @@
    "downloads": 1584,
    "likes": 92,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 69,
-   "rank_ub": 47,
+   "rank": 70,
+   "rank_ub": 48,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2247,8 +2279,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 70,
-   "rank_ub": 49,
+   "rank": 71,
+   "rank_ub": 50,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2279,8 +2311,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 71,
-   "rank_ub": 53,
+   "rank": 72,
+   "rank_ub": 54,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -3798,100 +3830,51 @@
  },
  "watchlist": [
   {
-   "name": "Inkling 2 Mini",
-   "org": "Thinking Machines",
-   "hf_repo": "thinkingmachines/Inkling-2-Mini",
-   "date": "2026-11-20",
-   "params_b": 26.4,
-   "active_b": 5.4,
-   "note": "Looped mixture of experts: 3.4B active, about 5.4B effective with three passes over the middle layers. Ships in NVFP4/MXFP8 (about 20 GB); Apache 2.0.",
-   "country": "United States of America",
-   "region": "US",
+   "name": "Qwen4-35B-A3B",
+   "org": "Alibaba",
+   "hf_repo": "Qwen/Qwen4-35B-A3B",
+   "date": "2026-12-04",
+   "params_b": 35.0,
+   "active_b": 3.0,
+   "note": "Hybrid reasoning MoE (35B core, 3B active). Also ships a 20.5B n-gram embedding table (56.8B all-in, about 28 GB at 4-bit), so on a 32 GB card that table has to sit in CPU memory or be quantized further. Apache 2.0.",
+   "country": "China",
+   "region": "China",
    "aa_index": null,
    "fully_open": false,
    "estimate": {
-    "name": "Inkling 2 Mini",
-    "hf_repo": "thinkingmachines/Inkling-2-Mini",
-    "eci": 149.13,
-    "sd": 2.8,
-    "lo": 144.52,
-    "hi": 153.73,
+    "name": "Qwen4-35B-A3B",
+    "hf_repo": "Qwen/Qwen4-35B-A3B",
+    "eci": 151.19,
+    "sd": 3.81,
+    "lo": 144.92,
+    "hi": 157.46,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 147.16,
-      "sigma": 4.39,
-      "spread": 2.28,
-      "n": 3,
+      "estimate": 151.19,
+      "sigma": 3.81,
+      "spread": 0.69,
+      "n": 2,
       "rows": [
        {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "GPQA (Diamond)",
+        "claimed": 86.9,
         "reference": "Qwen 3.8 27B",
-        "reference_claimed": 90.5,
+        "reference_claimed": 89.2,
         "reference_eci": 152.56,
-        "estimate": 149.26
+        "estimate": 150.7
        },
        {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
-        "reference": "Gemma 4 31B IT",
-        "reference_claimed": 85.7,
-        "reference_eci": 144.09,
-        "estimate": 144.73
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
-        "reference": "Beam 1.0",
-        "reference_claimed": 90.5,
-        "reference_eci": 150.8,
-        "estimate": 147.5
-       }
-      ]
-     },
-     {
-      "benchmark": "Terminal Bench",
-      "estimate": 150.47,
-      "sigma": 3.63,
-      "spread": 2.21,
-      "n": 3,
-      "rows": [
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 73.0,
-        "reference_eci": 152.56,
-        "estimate": 152.14
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Gemma 4 31B IT",
-        "reference_claimed": 43.4,
-        "reference_eci": 144.09,
-        "estimate": 151.32
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Beam 1.0",
-        "reference_claimed": 80.1,
-        "reference_eci": 150.8,
-        "estimate": 147.96
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "GPQA (Diamond)",
+        "claimed": 86.9,
+        "reference": "Inkling 2 Mini",
+        "reference_claimed": 86.9,
+        "reference_eci": 151.67,
+        "estimate": 151.67
        }
       ]
      }
@@ -5841,94 +5824,6 @@
     ]
    },
    {
-    "name": "Inkling 2 Mini",
-    "hf_repo": "thinkingmachines/Inkling-2-Mini",
-    "eci": 149.13,
-    "sd": 2.8,
-    "lo": 144.52,
-    "hi": 153.73,
-    "benchmarks": [
-     {
-      "benchmark": "GPQA diamond",
-      "estimate": 147.16,
-      "sigma": 4.39,
-      "spread": 2.28,
-      "n": 3,
-      "rows": [
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 90.5,
-        "reference_eci": 152.56,
-        "estimate": 149.26
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
-        "reference": "Gemma 4 31B IT",
-        "reference_claimed": 85.7,
-        "reference_eci": 144.09,
-        "estimate": 144.73
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "GPQA Diamond",
-        "claimed": 86.6,
-        "reference": "Beam 1.0",
-        "reference_claimed": 90.5,
-        "reference_eci": 150.8,
-        "estimate": 147.5
-       }
-      ]
-     },
-     {
-      "benchmark": "Terminal Bench",
-      "estimate": 150.47,
-      "sigma": 3.63,
-      "spread": 2.21,
-      "n": 3,
-      "rows": [
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 73.0,
-        "reference_eci": 152.56,
-        "estimate": 152.14
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Gemma 4 31B IT",
-        "reference_claimed": 43.4,
-        "reference_eci": 144.09,
-        "estimate": 151.32
-       },
-       {
-        "table": "inkling2mini",
-        "source": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
-        "claimed_benchmark": "Terminal-Bench 2.1",
-        "claimed": 71.6,
-        "reference": "Beam 1.0",
-        "reference_claimed": 80.1,
-        "reference_eci": 150.8,
-        "estimate": 147.96
-       }
-      ]
-     }
-    ]
-   },
-   {
     "name": "Dory 1.0 4B",
     "hf_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
     "eci": 137.72,
@@ -6574,6 +6469,45 @@
       ]
      }
     ]
+   },
+   {
+    "name": "Qwen4-35B-A3B",
+    "hf_repo": "Qwen/Qwen4-35B-A3B",
+    "eci": 151.19,
+    "sd": 3.81,
+    "lo": 144.92,
+    "hi": 157.46,
+    "benchmarks": [
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 151.19,
+      "sigma": 3.81,
+      "spread": 0.69,
+      "n": 2,
+      "rows": [
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "GPQA (Diamond)",
+        "claimed": 86.9,
+        "reference": "Qwen 3.8 27B",
+        "reference_claimed": 89.2,
+        "reference_eci": 152.56,
+        "estimate": 150.7
+       },
+       {
+        "table": "qwen4_35b_a3b",
+        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "claimed_benchmark": "GPQA (Diamond)",
+        "claimed": 86.9,
+        "reference": "Inkling 2 Mini",
+        "reference_claimed": 86.9,
+        "reference_eci": 151.67,
+        "estimate": 151.67
+       }
+      ]
+     }
+    ]
    }
   ],
   "backtest": {
@@ -6607,13 +6541,19 @@
    }
   }
  },
- "unclassified": [
+ "unclassified": [],
+ "events": [
   {
-   "model": "Inkling 2 Mini",
-   "date": "2026-11-20",
-   "eci": 151.67,
-   "org": "Thinking Machines"
+   "type": "top3",
+   "title": "Inkling 2 Mini enters the top 3 (ECI 151.7)",
+   "detail": "Rank 2 of 72 single-GPU models.",
+   "key": "Inkling 2 Mini"
+  },
+  {
+   "type": "new_model",
+   "title": "New single-GPU model scored: Inkling 2 Mini (ECI 151.7, rank 2)",
+   "detail": "26.4B parameters, released 2026-11-20.",
+   "key": "Inkling 2 Mini"
   }
- ],
- "events": []
+ ]
 }

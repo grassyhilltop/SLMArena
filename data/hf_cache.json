@@ -511,5 +511,12 @@
  "cerebras/Cerebras-GPT-13B": {
   "missing": true,
   "fetched": "2026-11-29"
+ },
+ "thinkingmachines/Inkling-2-Mini": {
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "params_b": 26.39,
+  "downloads": 335645,
+  "likes": 3996,
+  "fetched": "2026-12-05"
  }
 }
