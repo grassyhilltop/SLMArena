@@ -1,0 +1,76 @@
+{
+ "source": "Artificial Analysis Intelligence Index (artificialanalysis.ai), current version, best variant of each model, read 2026-12-06",
+ "method": "ECI = intercept + slope x AA index, least squares over models with both scores; error = leave-one-out RMSE. Only the fit and the contenders' own AA values are stored here (AA asks to be consulted before its data is redistributed).",
+ "fit": {
+  "intercept": 141.389,
+  "slope": 0.4751,
+  "n": 31,
+  "r2": 0.972,
+  "loo_rmse": 1.67
+ },
+ "calibration_models": [
+  "gpt-oss-120b",
+  "Gemma 4 26B A4B",
+  "Gemma 4 31B IT",
+  "Mistral Medium 3.5",
+  "Gemini 3.5 Flash-Lite",
+  "Inkling",
+  "Beam 1.0",
+  "Inkling 2 Mini",
+  "DeepSeek V4 Pro 0813",
+  "Muse Spark Open",
+  "Mistral Large 4",
+  "GLM-5.3-Flash",
+  "GPT-6 Luna",
+  "DeepSeek V4.1 Flash 1017",
+  "Grok 4.7",
+  "Muse Ember",
+  "Claude Haiku 5.5",
+  "Qwen4-Max",
+  "Muse Wonder",
+  "Kimi K3.1 Pro",
+  "Gemini 4 Argon",
+  "GPT-6.1 Terra",
+  "Gemini 4 Hydrogen",
+  "Claude Sonnet 5.5",
+  "GPT-6.2 Sol",
+  "Claude Opus 5.5",
+  "Gemini 4 Carbon",
+  "Gemini 4 Neon",
+  "GPT-6.2 Astra",
+  "Claude Fable 5.2",
+  "Qwen 3.8 27B"
+ ],
+ "contenders": {
+  "Qwen4-35B-A3B": {
+   "index": 24.71,
+   "variant": "Xhigh",
+   "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b"
+  },
+  "Nanbeige4.3-33B": {
+   "index": 20.36,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/nanbeige4-3-33b"
+  },
+  "K2 Horizon 32B": {
+   "index": 13.88,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/k2-horizon-32b"
+  },
+  "K2 Horizon MoVA 36B A4B": {
+   "index": 13.85,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/k2-horizon-mova-36b-a4b"
+  },
+  "K2 Horizon 7B": {
+   "index": 10.56,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/k2-horizon-7b"
+  },
+  "Muse Glimmer": {
+   "index": 6.31,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/muse-glimmer"
+  }
+ }
+}

@@ -23,7 +23,9 @@
 * Never send the owner's name, email or GitHub handle to external services (User-Agent stays neutral).
 * Estimates for unscored models (`config/claims.csv`, `estimate_unscored()`) are display-only: they must never feed
   official ranks, trend fits, thresholds or alerts, and every claim needs a reference model with a known ECI from the
-  same table (or the same harness and settings, as on Ai2's Olmo cards), plus a source link. They are shown off by
+  same table (or the same harness and settings, as on Ai2's Olmo cards), plus a source link; the independent
+  Artificial Analysis index enters only through the calibrated fit in `config/aa_calibration.json` (store the fit and
+  the contenders' values, not AA's full table). They are shown off by
   default and always marked as estimates; the leaderboard's "Include estimates" switch shows them at a provisional ≈
   position without renumbering scored models (owner, 29 Nov 2026).
 * Nothing tracked may drop out silently (owner, 5 Dec 2026): the tracked list (watchlist plus the daily Hugging Face

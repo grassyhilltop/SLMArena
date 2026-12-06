@@ -85,8 +85,10 @@ python3 scripts/update_data.py && python3 scripts/build_page.py
   list by Hugging Face repo, by spelling-insensitive name, or by the optional `aliases` column (semicolon-separated),
   and their curated size is used when Epoch gives none. They drop off once Epoch scores them.
 * `config/claims.csv` holds developer-reported scores for those models, each with its source and the reference models
-  (known ECI) reported in the same table. Only ECI benchmarks are used (Terminal-Bench 2.x and GPQA Diamond, plus MMLU and BBH for tables such as
-  Olmo's, weighted by their back-tested error);
+  (known ECI) reported in the same table. Only ECI benchmarks are used (Terminal-Bench 2.x, GPQA Diamond and APEX-Agents, plus MMLU and BBH for tables such as
+  Olmo's, weighted by their back-tested error). Where Artificial Analysis has scored a contender, its Intelligence Index
+  is mapped onto the ECI with a line fitted on models that have both (`config/aa_calibration.json`, leave-one-out error
+  about 1.7 ECI) and carries most of the weight;
   the method and back-test are in `estimate_unscored()` in `scripts/update_data.py` and on the page.
 
 ## Credits

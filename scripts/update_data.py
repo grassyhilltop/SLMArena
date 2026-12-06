@@ -302,25 +302,13 @@ def estimate_unscored(eci_of, watch):
     # claims) and usually publishes within days of a release. Calibrated on models with both an AA index and an ECI
     # (config/aa_calibration.csv, one index version); its error is the leave-one-out RMSE of that fit.
     aa_fit, aa_of = None, {}
-    cal_path = os.path.join(CONFIG, "aa_calibration.csv")
-    if os.path.exists(cal_path):
-        cal = list(csv.DictReader(open(cal_path, encoding="utf-8")))
-        for r in cal:
-            v = to_float(r.get("aa_index"))
-            if v is not None:
-                aa_of[norm_name(r["model"])] = {"index": v, "variant": r.get("aa_variant", ""), "url": r.get("url", ""), "version": r.get("aa_version", "")}
-        pts = [(aa_of[norm_name(r["model"])]["index"], eci_of[r["model"]]) for r in cal
-               if r["model"] in eci_of and norm_name(r["model"]) in aa_of]
-        if len(pts) >= 12:
-            f = ols(pts)
-            loo = []
-            for i in range(len(pts)):
-                fi = ols(pts[:i] + pts[i + 1:])
-                loo.append(fi["a"] + fi["b"] * pts[i][0] - pts[i][1])
-            aa_fit = {"a": f["a"], "b": f["b"], "n": len(pts), "r2": f["r2"],
-                      "rmse": math.sqrt(sum(e * e for e in loo) / len(loo))}
-            backtest["AA Intelligence Index"] = {"rmse": round(aa_fit["rmse"], 2), "pairs": len(pts), "models": len(pts),
-                                                 "slope": round(f["b"], 3), "intercept": round(f["a"], 2), "r2": round(f["r2"], 3)}
+    cal = read_json(os.path.join(CONFIG, "aa_calibration.json"), {})
+    if cal.get("fit") and cal["fit"].get("n", 0) >= 12:
+        aa_fit = {"a": cal["fit"]["intercept"], "b": cal["fit"]["slope"], "n": cal["fit"]["n"], "rmse": cal["fit"]["loo_rmse"]}
+        backtest["AA Intelligence Index"] = {"rmse": cal["fit"]["loo_rmse"], "pairs": cal["fit"]["n"], "models": cal["fit"]["n"],
+                                             "slope": cal["fit"]["slope"], "intercept": cal["fit"]["intercept"], "r2": cal["fit"].get("r2")}
+        for name, v in (cal.get("contenders") or {}).items():
+            aa_of[norm_name(name)] = {"index": v["index"], "variant": v.get("variant", ""), "url": v.get("url", ""), "version": ""}
     targets = collections.OrderedDict()
     for c in claims:
         if c["role"] == "target":
