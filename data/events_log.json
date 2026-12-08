@@ -19,5 +19,12 @@
   "detail": "26.4B parameters, released 2026-11-20.",
   "key": "Inkling 2 Mini",
   "date": "2026-12-05"
+ },
+ {
+  "type": "release",
+  "title": "New single-GPU model released: Molmo3-8B (Allen Institute for AI, 8B)",
+  "detail": "Released on Hugging Face on 2026-12-02: https://huggingface.co/allenai/Molmo3-8B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+  "key": "release:allenai/Molmo3-8B",
+  "date": "2026-12-08"
  }
 ]

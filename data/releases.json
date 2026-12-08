@@ -9,8 +9,8 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 6465,
-  "downloads": 133411
+  "likes": 6929,
+  "downloads": 155467
  },
  {
   "hf_repo": "RecursiveSI/flint-v1.1",
@@ -22,8 +22,21 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 285,
-  "downloads": 3290
+  "likes": 300,
+  "downloads": 3856
+ },
+ {
+  "hf_repo": "allenai/Molmo3-8B",
+  "first_seen": "2026-12-08",
+  "name": "Molmo3-8B",
+  "org": "Allen Institute for AI",
+  "country": "United States of America",
+  "created": "2026-12-02",
+  "params_b": 8.0,
+  "active_b": null,
+  "params_all_in_b": 8.7,
+  "likes": 102,
+  "downloads": 4103
  },
  {
   "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",
@@ -35,8 +48,8 @@
   "params_b": 2.3,
   "active_b": null,
   "params_all_in_b": 2.3,
-  "likes": 172,
-  "downloads": 11706
+  "likes": 175,
+  "downloads": 11978
  },
  {
   "hf_repo": "thinkingmachines/Inkling-2-Mini",
@@ -48,8 +61,8 @@
   "params_b": 26.4,
   "active_b": null,
   "params_all_in_b": 26.4,
-  "likes": 4593,
-  "downloads": 368402
+  "likes": 4103,
+  "downloads": 382728
  },
  {
   "hf_repo": "sensenova/SenseNova-Loop-9B",
@@ -62,6 +75,6 @@
   "active_b": null,
   "params_all_in_b": 9.7,
   "likes": 660,
-  "downloads": 8191
+  "downloads": 8501
  }
 ]
