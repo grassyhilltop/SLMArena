@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-08T22:24:20+00:00",
- "today": "2026-12-08",
- "epoch_fetched": "2026-12-08",
+ "generated": "2026-12-10T01:30:43+00:00",
+ "today": "2026-12-10",
+ "epoch_fetched": "2026-12-10",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -2498,7 +2498,7 @@
    "value": 152.99,
    "ref_model": "Gemini 3 Pro",
    "ref_date": "2025-11-18",
-   "as_of": "2025-12-08",
+   "as_of": "2025-12-10",
    "ref_params_b": null
   }
  ],
@@ -2924,7 +2924,7 @@
    "sxx": 15.887510004330615,
    "s": 3.860563927902371,
    "t": 1.771,
-   "trend_today": 158.65,
+   "trend_today": 158.74,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -2964,7 +2964,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-12-08",
+   "start": "2024-12-10",
    "points": 9,
    "slope_per_year": 11.02,
    "r2": 0.925,
@@ -2975,7 +2975,7 @@
    "sxx": 2.8586447543798292,
    "s": 1.9998230492137132,
    "t": 1.895,
-   "trend_today": 153.38,
+   "trend_today": 153.44,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3026,7 +3026,7 @@
    "sxx": 16.55976494725082,
    "s": 3.771457033374496,
    "t": 1.761,
-   "trend_today": 159.0,
+   "trend_today": 159.1,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3066,7 +3066,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-12-08",
+   "start": "2024-12-10",
    "points": 8,
    "slope_per_year": 12.28,
    "r2": 0.904,
@@ -3077,7 +3077,7 @@
    "sxx": 2.480818122844923,
    "s": 2.574128172204805,
    "t": 1.943,
-   "trend_today": 153.66,
+   "trend_today": 153.73,
    "best": {
     "id": "qwen3-8-27b",
     "name": "Qwen3.8-27B",
@@ -3268,7 +3268,7 @@
     "eci": 152.56,
     "frontier_model": "Gemini 3 Pro",
     "frontier_date": "2025-11-18",
-    "months": 12.6
+    "months": 12.7
    }
   },
   "anthropic": {
@@ -3432,7 +3432,7 @@
     "eci": 152.56,
     "frontier_model": "Gemini 3 Pro",
     "frontier_date": "2025-11-18",
-    "months": 12.6
+    "months": 12.7
    }
   }
  },
@@ -3720,7 +3720,7 @@
    "anthropic": 152.56
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-10",
    "frontier": 172.87,
    "fit32": 152.56,
    "anthropic": 152.56
@@ -3829,6 +3829,21 @@
   ]
  },
  "watchlist": [
+  {
+   "name": "Nanbeige4.3-3B",
+   "org": "Nanbeige",
+   "hf_repo": "Nanbeige/Nanbeige4.3-3B",
+   "date": "2026-12-08",
+   "params_b": 3.0,
+   "active_b": null,
+   "country": "China",
+   "region": "China",
+   "aa_index": null,
+   "auto": true,
+   "note": "New on Hugging Face 2026-12-08; found by the daily release scan. No benchmark claims added yet, so no estimate.",
+   "fully_open": false,
+   "estimate": null
+  },
   {
    "name": "Qwen4-35B-A3B",
    "org": "Alibaba",
@@ -6879,9 +6894,9 @@
  "events": [
   {
    "type": "release",
-   "title": "New single-GPU model released: Molmo3-8B (Allen Institute for AI, 8B)",
-   "detail": "Released on Hugging Face on 2026-12-02: https://huggingface.co/allenai/Molmo3-8B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
-   "key": "release:allenai/Molmo3-8B"
+   "title": "New single-GPU model released: Nanbeige4.3-3B (Nanbeige, 3B)",
+   "detail": "Released on Hugging Face on 2026-12-08: https://huggingface.co/Nanbeige/Nanbeige4.3-3B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+   "key": "release:Nanbeige/Nanbeige4.3-3B"
   }
  ]
 }

@@ -1,5 +1,18 @@
 [
  {
+  "hf_repo": "Nanbeige/Nanbeige4.3-3B",
+  "first_seen": "2026-12-10",
+  "name": "Nanbeige4.3-3B",
+  "org": "Nanbeige",
+  "country": "China",
+  "created": "2026-12-08",
+  "params_b": 3.0,
+  "active_b": null,
+  "params_all_in_b": 4.2,
+  "likes": 462,
+  "downloads": 8
+ },
+ {
   "hf_repo": "Qwen/Qwen4-35B-A3B",
   "first_seen": "2026-12-05",
   "name": "Qwen4-35B-A3B",
@@ -9,8 +22,8 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 6929,
-  "downloads": 155467
+  "likes": 7542,
+  "downloads": 185717
  },
  {
   "hf_repo": "RecursiveSI/flint-v1.1",
@@ -22,8 +35,8 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 300,
-  "downloads": 3856
+  "likes": 432,
+  "downloads": 4380
  },
  {
   "hf_repo": "allenai/Molmo3-8B",
@@ -35,8 +48,8 @@
   "params_b": 8.0,
   "active_b": null,
   "params_all_in_b": 8.7,
-  "likes": 102,
-  "downloads": 4103
+  "likes": 173,
+  "downloads": 5248
  },
  {
   "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",

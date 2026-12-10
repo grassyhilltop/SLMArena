@@ -89,7 +89,8 @@
   "release:microsoft/Aion-1.0-Instruct-2.3B",
   "release:thinkingmachines/Inkling-2-Mini",
   "release:sensenova/SenseNova-Loop-9B",
-  "release:allenai/Molmo3-8B"
+  "release:allenai/Molmo3-8B",
+  "release:Nanbeige/Nanbeige4.3-3B"
  ],
  "attention": []
 }
