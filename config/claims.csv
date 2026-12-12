@@ -113,3 +113,17 @@ qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Inkling 2 Mi
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,target,Qwen4-35B-A3B,Qwen/Qwen4-35B-A3B,,APEX-Agents,APEX Agents v1.1 (Mercor),59.0
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Qwen 3.8 27B,APEX-Agents,APEX Agents v1.1 (Mercor),47.5
 qwen4_35b_a3b,https://huggingface.co/Qwen/Qwen4-35B-A3B,reference,,,Inkling 2 Mini,APEX-Agents,APEX Agents v1.1 (Mercor),50.9
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,target,Nemotron 3.5 Lightning 30B-A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,,GPQA diamond,GPQA Diamond (no tools),75.44
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,target,Nemotron 3.5 Lightning 30B-A3B,nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,,Terminal Bench,Terminal-Bench 2.1,24.58
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,Qwen 3.6 35B-A3B,GPQA diamond,GPQA Diamond (no tools),83.4
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,Qwen 3.6 35B-A3B,Terminal Bench,Terminal-Bench 2.1,44.38
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,Gemma 4 26B A4B,GPQA diamond,GPQA Diamond (no tools),79.61
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,Gemma 4 26B A4B,Terminal Bench,Terminal-Bench 2.1,37.22
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,gpt-oss-20b,GPQA diamond,GPQA Diamond (no tools),71.46
+nemotron35_lightning,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16,reference,,,gpt-oss-20b,Terminal Bench,Terminal-Bench 2.1,15.17
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,target,Nemotron 3.5 Bolt 74B-A9B 24GB,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,,GPQA diamond,GPQA Diamond (no tools),86.43
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,target,Nemotron 3.5 Bolt 74B-A9B 24GB,nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,,Terminal Bench,Terminal-Bench 2.1,50.98
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,reference,,,Qwen 3.6 35B-A3B,GPQA diamond,GPQA Diamond (no tools),83.4
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,reference,,,Qwen 3.6 35B-A3B,Terminal Bench,Terminal-Bench 2.1,44.38
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,reference,,,Gemma 4 26B A4B,GPQA diamond,GPQA Diamond (no tools),79.61
+nemotron35_bolt74,https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB,reference,,,Gemma 4 26B A4B,Terminal Bench,Terminal-Bench 2.1,37.22

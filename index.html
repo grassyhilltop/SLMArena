@@ -1550,7 +1550,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
     var estRows = !state.lbEst ? [] : ((D.estimates && D.estimates.models) || []).map(function (e) {
       var w = D.watchlist.filter(function (x) { return (x.hf_repo || "").toLowerCase() === e.hf_repo.toLowerCase(); })[0];
       if (!w || !w.params_b) return null;
-      var vram = Math.round(w.params_b * D.rule.bytes_per_param_4bit * 10) / 10, gpu = GPU.filter(function (g) { return w.params_b <= g * D.rule.max_params_b / D.rule.vram_gb; })[0];
+      var vram = w.weights_gb || Math.round(w.params_b * D.rule.bytes_per_param_4bit * 10) / 10, gpu = GPU.filter(function (g) { return vram <= g * D.rule.weights_share; })[0];
       return { est: true, id: "est-" + e.hf_repo, name: e.name, org: w.org || "", eci: e.eci, lo: e.lo, hi: e.hi, params_b: w.params_b, active_b: w.active_b, vram4_gb: vram, min_gpu_gb: gpu || null,
         date: w.date, region: w.region || "Other", country: w.country || "", hf_repo: e.hf_repo, downloads: null, fully_open: !!w.fully_open,
         _rank: 1 + base.filter(function (o) { return o.eci > e.eci; }).length, _ub: null };
@@ -1627,7 +1627,7 @@ footer h4 { font: 500 11px/1 var(--mono); letter-spacing: 0.08em; text-transform
         h("span", { cls: "eyebrow" }, (w.date ? fDate(w.date) : "") + (w.org ? " · " + w.org : "")),
         h("div", { cls: "wn" }, w.hf_repo ? h("a", { href: "https://huggingface.co/" + w.hf_repo, target: "_blank", rel: "noopener", style: "text-decoration:none" }, w.name) : w.name,
           w.fully_open ? h("span", { cls: "pill open", style: "margin-left:8px;vertical-align:2px", title: (SITE.fully_open && SITE.fully_open.note) || "" }, "fully open") : null),
-        h("div", { cls: "wm num" }, (w.params_b ? w.params_b + "B" + (w.active_b ? " (" + w.active_b + "B active)" : "") + " · " + f1(w.params_b * D.rule.bytes_per_param_4bit) + " GB at 4-bit" : "")),
+        h("div", { cls: "wm num" }, (w.params_b ? w.params_b + "B" + (w.active_b ? " (" + w.active_b + "B active)" : "") + " · " + (w.weights_gb ? f1(w.weights_gb) + " GB build" : f1(w.params_b * D.rule.bytes_per_param_4bit) + " GB at 4-bit") : "")),
         w.estimate ? h("div", { cls: "est-line num" }, "Estimated ECI ", h("b", null, "≈ " + f1(w.estimate.eci)), " (90% range " + f1(w.estimate.lo) + "–" + f1(w.estimate.hi) + ")") : null,
         w.estimate && th("selfrep") ? h("div", { cls: "wm" }, (function () { var g = w.estimate.eci - th("selfrep").value; return Math.abs(g) < 0.05 ? "At the self-replication floor, on its claims" : f1(Math.abs(g)) + (g < 0 ? " below" : " above") + " the self-replication floor (" + th("selfrep").ref_model + "), on its claims"; })()) : null,
         w.aa_index != null ? h("div", { cls: "wm" }, "AA Intelligence Index " + f1(w.aa_index)) : h("div", { cls: "wm muted" }, "No independent score yet"),

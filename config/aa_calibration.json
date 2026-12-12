@@ -1,12 +1,13 @@
 {
  "source": "Artificial Analysis Intelligence Index (artificialanalysis.ai), current version, best variant of each model, read 2026-12-06",
- "method": "ECI = intercept + slope x AA index, least squares over models with both scores; error = leave-one-out RMSE. Only the fit and the contenders' own AA values are stored here (AA asks to be consulted before its data is redistributed).",
+ "method": "ECI = intercept + slope x AA index, least squares over models with both scores; error = leave-one-out RMSE. Only the fit and the contenders' own AA values are stored here (AA asks to be consulted before its data is redistributed). AA values below the lowest calibration point (min_index) are not used: the index bunches up near zero for weaker models.",
  "fit": {
   "intercept": 141.389,
   "slope": 0.4751,
   "n": 31,
   "r2": 0.972,
-  "loo_rmse": 1.67
+  "loo_rmse": 1.67,
+  "min_index": 3.82
  },
  "calibration_models": [
   "gpt-oss-120b",
@@ -71,6 +72,11 @@
    "index": 6.31,
    "variant": "",
    "url": "https://artificialanalysis.ai/models/muse-glimmer"
+  },
+  "Nemotron 3.5 Lightning 30B-A3B": {
+   "index": 5.53,
+   "variant": "",
+   "url": "https://artificialanalysis.ai/models/nemotron-3-5-lightning"
   }
  }
 }

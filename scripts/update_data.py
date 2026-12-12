@@ -211,7 +211,7 @@ RELEASE_PIPES = {"text-generation", "image-text-to-text", "any-to-any"}
 
 def size_from_name(name):
     """Total and active parameters (billions) written in a model name, e.g. '35B-A3B' -> (35, 3)."""
-    m = re.search(r"(?<![A-Za-z0-9.])(\d+(?:\.\d+)?)[Bb](?![a-zA-Z])", name)
+    m = re.search(r"(?<![A-Za-z0-9.])(\d+(?:\.\d+)?)[Bb](?![a-zA-Z])", name) or re.search(r"[-_]E(\d+(?:\.\d+)?)B(?![a-zA-Z])", name)
     a = re.search(r"[-_]A(\d+(?:\.\d+)?)B(?![a-zA-Z])", name)
     return (float(m.group(1)) if m else None), (float(a.group(1)) if a else None)
 
@@ -227,7 +227,7 @@ def scan_releases(cfg, today, known):
         if time.monotonic() > deadline or fails >= 3:
             print("::warning::Release scan stopped early (time or errors); the next run continues", file=sys.stderr)
             break
-        url = ("https://huggingface.co/api/models?author=" + urllib.parse.quote(org) + "&sort=createdAt&direction=-1&limit=25"
+        url = ("https://huggingface.co/api/models?author=" + urllib.parse.quote(org) + "&sort=createdAt&direction=-1&limit=60"
                "&expand%5B%5D=createdAt&expand%5B%5D=safetensors&expand%5B%5D=pipeline_tag&expand%5B%5D=likes"
                "&expand%5B%5D=downloads&expand%5B%5D=tags")
         try:
@@ -242,18 +242,23 @@ def scan_releases(cfg, today, known):
                 continue
             name = repo.split("/", 1)[1]
             tags = it.get("tags") or []
+            # a first-party packed build sized for one GPU ("-24GB", "-4GB") counts even when the full model is larger
+            pk = re.search(r"[-_](\d+)GB\b", name)
+            packed = float(pk.group(1)) if pk else None
             if (it.get("pipeline_tag") not in RELEASE_PIPES or RELEASE_SKIP.search(name)
-                    or any(t.startswith(("base_model:quantized:", "base_model:adapter:", "base_model:merge:")) for t in tags)):
+                    or any(t.startswith(("base_model:adapter:", "base_model:merge:")) for t in tags)
+                    or (any(t.startswith("base_model:quantized:") for t in tags) and not packed)):
                 continue
             total, active = size_from_name(name)
             st = (it.get("safetensors") or {}).get("total")
             if total is None and st:
                 total = round(st / 1e9, 1)
-            if total is None or total > cap or (it.get("likes") or 0) < min_likes:
+            fits = total is not None and (total <= cap or (packed is not None and packed <= cap / 2))
+            if not fits or (it.get("likes") or 0) < min_likes:
                 continue
             rec = by_repo.get(repo.lower(), {"hf_repo": repo, "first_seen": today.isoformat()})
             rec.update({"name": name, "org": org_name, "country": country, "created": created, "params_b": total,
-                        "active_b": active, "params_all_in_b": round(st / 1e9, 1) if st else None,
+                        "active_b": active, "params_all_in_b": round(st / 1e9, 1) if st else None, "weights_gb": packed,
                         "likes": it.get("likes"), "downloads": it.get("downloads")})
             by_repo[repo.lower()] = rec
     return sorted([r for r in by_repo.values() if (today - parse_date(r["created"])).days <= 120],
@@ -304,7 +309,8 @@ def estimate_unscored(eci_of, watch):
     aa_fit, aa_of = None, {}
     cal = read_json(os.path.join(CONFIG, "aa_calibration.json"), {})
     if cal.get("fit") and cal["fit"].get("n", 0) >= 12:
-        aa_fit = {"a": cal["fit"]["intercept"], "b": cal["fit"]["slope"], "n": cal["fit"]["n"], "rmse": cal["fit"]["loo_rmse"]}
+        aa_fit = {"a": cal["fit"]["intercept"], "b": cal["fit"]["slope"], "n": cal["fit"]["n"], "rmse": cal["fit"]["loo_rmse"],
+                  "min": cal["fit"].get("min_index", 0)}
         backtest["AA Intelligence Index"] = {"rmse": cal["fit"]["loo_rmse"], "pairs": cal["fit"]["n"], "models": cal["fit"]["n"],
                                              "slope": cal["fit"]["slope"], "intercept": cal["fit"]["intercept"], "r2": cal["fit"].get("r2")}
         for name, v in (cal.get("contenders") or {}).items():
@@ -344,7 +350,7 @@ def estimate_unscored(eci_of, watch):
             per_b.append({"benchmark": b, "estimate": round(mean, 2), "sigma": round(sigma, 2),
                           "spread": round(spread, 2), "n": len(vals), "rows": rows})
         aa = aa_of.get(norm_name(name))
-        if aa_fit and aa:
+        if aa_fit and aa and aa["index"] >= aa_fit["min"]:
             v = aa_fit["a"] + aa_fit["b"] * aa["index"]
             per_b.append({"benchmark": "AA Intelligence Index", "kind": "index", "estimate": round(v, 2), "sigma": round(aa_fit["rmse"], 2),
                           "spread": 0.0, "n": aa_fit["n"],
@@ -686,6 +692,7 @@ def main():
             continue  # it has an ECI score now
         watch.append({"name": w["name"], "org": w["org"], "hf_repo": w["hf_repo"], "date": w["release_date"],
                       "params_b": to_float(w["params_b"]), "active_b": to_float(w["active_b"]), "note": w["note"],
+                      "weights_gb": to_float(w.get("weights_gb")),
                       "country": w.get("country", ""), "region": region_of(w.get("country", "")), "aa_index": None})
     for r in releases:
         if r["hf_repo"].lower() in slm_repos or norm_name(r["name"]) in slm_names:
