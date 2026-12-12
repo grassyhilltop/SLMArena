@@ -9,8 +9,9 @@
   "params_b": 3.0,
   "active_b": null,
   "params_all_in_b": 4.2,
-  "likes": 1134,
-  "downloads": 5992
+  "likes": 1190,
+  "downloads": 8899,
+  "weights_gb": null
  },
  {
   "hf_repo": "Qwen/Qwen4-35B-A3B",
@@ -22,8 +23,9 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 8617,
-  "downloads": 244580
+  "likes": 8860,
+  "downloads": 269386,
+  "weights_gb": null
  },
  {
   "hf_repo": "RecursiveSI/flint-v1.1",
@@ -35,8 +37,9 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 442,
-  "downloads": 5797
+  "likes": 443,
+  "downloads": 6271,
+  "weights_gb": null
  },
  {
   "hf_repo": "allenai/Molmo3-8B",
@@ -48,8 +51,9 @@
   "params_b": 8.0,
   "active_b": null,
   "params_all_in_b": 8.7,
-  "likes": 228,
-  "downloads": 7121
+  "likes": 229,
+  "downloads": 7685,
+  "weights_gb": null
  },
  {
   "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:11:40+00:00",
+ "generated": "2026-12-12T21:46:43+00:00",
  "today": "2026-12-12",
  "epoch_fetched": "2026-12-12",
  "rule": {
@@ -3868,6 +3868,7 @@
    "params_b": 35.0,
    "active_b": 3.0,
    "note": "Hybrid reasoning MoE (35B core, 3B active). Also ships a 20.5B n-gram embedding table (56.8B all-in, about 28 GB at 4-bit), so on a 32 GB card that table has to sit in CPU memory or be quantized further. Apache 2.0.",
+   "weights_gb": null,
    "country": "China",
    "region": "China",
    "aa_index": null,
@@ -3990,6 +3991,21 @@
    "estimate": null
   },
   {
+   "name": "Nemotron 3.5 Bolt E2B",
+   "org": "NVIDIA",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "date": "2026-11-18",
+   "params_b": 5.0,
+   "active_b": 2.0,
+   "note": "Edge model (5B, 2B effective; 2 GB build). Its card reports no benchmark that the ECI uses, so no estimate yet.",
+   "weights_gb": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": false,
+   "estimate": null
+  },
+  {
    "name": "Aion-1.0-Instruct-2.3B",
    "org": "Microsoft",
    "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",
@@ -4012,6 +4028,7 @@
    "params_b": 9.4,
    "active_b": null,
    "note": "Looped: layers 4-27 run twice (about 14.6B inference-equivalent). Apache 2.0. Scores from the comparison table in Thinking Machines' Inkling 2 Mini model card.",
+   "weights_gb": null,
    "country": "China",
    "region": "China",
    "aa_index": null,
@@ -4113,6 +4130,7 @@
    "params_b": 33.0,
    "active_b": null,
    "note": "",
+   "weights_gb": null,
    "country": "China",
    "region": "China",
    "aa_index": 20.4,
@@ -4205,6 +4223,21 @@
    }
   },
   {
+   "name": "Nemotron 3.5 Bolt E4B",
+   "org": "NVIDIA",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16",
+   "date": "2026-10-23",
+   "params_b": 8.0,
+   "active_b": 4.0,
+   "note": "Edge model (8B, 4B effective; 4 GB build). Its card reports no benchmark that the ECI uses, so no estimate yet.",
+   "weights_gb": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": false,
+   "estimate": null
+  },
+  {
    "name": "Flint",
    "org": "Recursive",
    "hf_repo": "RecursiveSI/flint",
@@ -4212,6 +4245,7 @@
    "params_b": 39.8,
    "active_b": 2.5,
    "note": "Coding model. The official int4 build is about 23 GB, so it fits a 32 GB card.",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
@@ -4284,6 +4318,7 @@
    "params_b": 4.0,
    "active_b": null,
    "note": "Looped: a shared 20-layer block runs 1, 2 or 4 times (the estimate uses 4 loops, NVIDIA recommends 2). OpenMDW-1.1 license.",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
@@ -4378,6 +4413,88 @@
    }
   },
   {
+   "name": "Nemotron 3.5 Bolt 74B-A9B 24GB",
+   "org": "NVIDIA",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+   "date": "2026-10-15",
+   "params_b": 74.0,
+   "active_b": 9.0,
+   "note": "A 74B mixture of experts (9B active) that NVIDIA ships natively as a 2-bit build trained for it (24 GB), so it fits one 32 GB GPU, as Flint does through its int4 build. Agent-focused vision-language model.",
+   "weights_gb": 24.0,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": false,
+   "estimate": {
+    "name": "Nemotron 3.5 Bolt 74B-A9B 24GB",
+    "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+    "eci": 145.72,
+    "sd": 2.34,
+    "lo": 141.88,
+    "hi": 149.56,
+    "benchmarks": [
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 146.07,
+      "sigma": 3.76,
+      "spread": 0.21,
+      "n": 2,
+      "rows": [
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 86.43,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 83.4,
+        "reference_eci": 144.21,
+        "estimate": 146.22
+       },
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 86.43,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 79.61,
+        "reference_eci": 141.77,
+        "estimate": 145.92
+       }
+      ]
+     },
+     {
+      "benchmark": "Terminal Bench",
+      "estimate": 145.5,
+      "sigma": 2.98,
+      "spread": 0.45,
+      "n": 2,
+      "rows": [
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 50.98,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 44.38,
+        "reference_eci": 144.21,
+        "estimate": 145.82
+       },
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 50.98,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 37.22,
+        "reference_eci": 141.77,
+        "estimate": 145.19
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "name": "K2 Horizon 32B",
    "org": "Institute of Foundation Models",
    "hf_repo": "IFM/K2-Horizon-32B",
@@ -4385,6 +4502,7 @@
    "params_b": 32.0,
    "active_b": null,
    "note": "",
+   "weights_gb": null,
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 13.9,
@@ -4464,6 +4582,7 @@
    "params_b": 36.0,
    "active_b": 4.0,
    "note": "",
+   "weights_gb": null,
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 13.8,
@@ -4583,6 +4702,7 @@
    "params_b": 7.0,
    "active_b": null,
    "note": "",
+   "weights_gb": null,
    "country": "United Arab Emirates",
    "region": "Other",
    "aa_index": 10.6,
@@ -4643,6 +4763,7 @@
    "params_b": 39.0,
    "active_b": 5.0,
    "note": "",
+   "weights_gb": null,
    "country": "",
    "region": "Other",
    "aa_index": null,
@@ -4737,6 +4858,126 @@
    }
   },
   {
+   "name": "Nemotron 3.5 Lightning 30B-A3B",
+   "org": "NVIDIA",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+   "date": "2026-08-11",
+   "params_b": 30.0,
+   "active_b": 3.0,
+   "note": "Hybrid Mamba-2 and mixture of experts (30B, 3B active). NVIDIA Open Model License.",
+   "weights_gb": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "fully_open": false,
+   "estimate": {
+    "name": "Nemotron 3.5 Lightning 30B-A3B",
+    "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "eci": 142.28,
+    "sd": 1.37,
+    "lo": 140.02,
+    "hi": 144.54,
+    "benchmarks": [
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 138.85,
+      "sigma": 4.15,
+      "spread": 1.78,
+      "n": 3,
+      "rows": [
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 83.4,
+        "reference_eci": 144.21,
+        "estimate": 140.03
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 79.61,
+        "reference_eci": 141.77,
+        "estimate": 139.73
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "gpt-oss-20b",
+        "reference_claimed": 71.46,
+        "reference_eci": 135.06,
+        "estimate": 136.8
+       }
+      ]
+     },
+     {
+      "benchmark": "Terminal Bench",
+      "estimate": 138.54,
+      "sigma": 2.97,
+      "spread": 0.35,
+      "n": 3,
+      "rows": [
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 44.38,
+        "reference_eci": 144.21,
+        "estimate": 138.76
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 37.22,
+        "reference_eci": 141.77,
+        "estimate": 138.13
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "gpt-oss-20b",
+        "reference_claimed": 15.17,
+        "reference_eci": 135.06,
+        "estimate": 138.72
+       }
+      ]
+     },
+     {
+      "benchmark": "AA Intelligence Index",
+      "kind": "index",
+      "estimate": 144.02,
+      "sigma": 1.67,
+      "spread": 0.0,
+      "n": 31,
+      "rows": [
+       {
+        "claimed_benchmark": "Artificial Analysis Intelligence Index",
+        "claimed": 5.53,
+        "variant": "",
+        "source": "https://artificialanalysis.ai/models/nemotron-3-5-lightning",
+        "estimate": 144.02,
+        "reference": "calibration on 31 Epoch-scored models"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "name": "Muse Glimmer",
    "org": "Meta AI",
    "hf_repo": "meta-models/Muse-Glimmer-30B",
@@ -4744,6 +4985,7 @@
    "params_b": 30.0,
    "active_b": null,
    "note": "",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": 6.3,
@@ -4963,6 +5205,7 @@
    "params_b": 32.2,
    "active_b": null,
    "note": "Fully open (weights, data, code). The best Olmo checkpoint: the Olmo 3 32B Think RL run continued to 2,300 steps. Scores from Ai2's own harness; Ai2 labels GPQA without the Diamond subset.",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
@@ -5133,6 +5376,7 @@
    "params_b": 7.3,
    "active_b": null,
    "note": "Fully open. Reasoning model (SFT, DPO, then RLVR). Scores from Ai2's own harness.",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
@@ -5303,6 +5547,7 @@
    "params_b": 7.3,
    "active_b": null,
    "note": "Fully open. Chat model without long reasoning (SFT, DPO, RLVR). Scores from Ai2's own harness.",
+   "weights_gb": null,
    "country": "United States of America",
    "region": "US",
    "aa_index": null,
@@ -6858,6 +7103,180 @@
       ]
      }
     ]
+   },
+   {
+    "name": "Nemotron 3.5 Lightning 30B-A3B",
+    "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+    "eci": 142.28,
+    "sd": 1.37,
+    "lo": 140.02,
+    "hi": 144.54,
+    "benchmarks": [
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 138.85,
+      "sigma": 4.15,
+      "spread": 1.78,
+      "n": 3,
+      "rows": [
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 83.4,
+        "reference_eci": 144.21,
+        "estimate": 140.03
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 79.61,
+        "reference_eci": 141.77,
+        "estimate": 139.73
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 75.44,
+        "reference": "gpt-oss-20b",
+        "reference_claimed": 71.46,
+        "reference_eci": 135.06,
+        "estimate": 136.8
+       }
+      ]
+     },
+     {
+      "benchmark": "Terminal Bench",
+      "estimate": 138.54,
+      "sigma": 2.97,
+      "spread": 0.35,
+      "n": 3,
+      "rows": [
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 44.38,
+        "reference_eci": 144.21,
+        "estimate": 138.76
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 37.22,
+        "reference_eci": 141.77,
+        "estimate": 138.13
+       },
+       {
+        "table": "nemotron35_lightning",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 24.58,
+        "reference": "gpt-oss-20b",
+        "reference_claimed": 15.17,
+        "reference_eci": 135.06,
+        "estimate": 138.72
+       }
+      ]
+     },
+     {
+      "benchmark": "AA Intelligence Index",
+      "kind": "index",
+      "estimate": 144.02,
+      "sigma": 1.67,
+      "spread": 0.0,
+      "n": 31,
+      "rows": [
+       {
+        "claimed_benchmark": "Artificial Analysis Intelligence Index",
+        "claimed": 5.53,
+        "variant": "",
+        "source": "https://artificialanalysis.ai/models/nemotron-3-5-lightning",
+        "estimate": 144.02,
+        "reference": "calibration on 31 Epoch-scored models"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Nemotron 3.5 Bolt 74B-A9B 24GB",
+    "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+    "eci": 145.72,
+    "sd": 2.34,
+    "lo": 141.88,
+    "hi": 149.56,
+    "benchmarks": [
+     {
+      "benchmark": "GPQA diamond",
+      "estimate": 146.07,
+      "sigma": 3.76,
+      "spread": 0.21,
+      "n": 2,
+      "rows": [
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 86.43,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 83.4,
+        "reference_eci": 144.21,
+        "estimate": 146.22
+       },
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "GPQA Diamond (no tools)",
+        "claimed": 86.43,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 79.61,
+        "reference_eci": 141.77,
+        "estimate": 145.92
+       }
+      ]
+     },
+     {
+      "benchmark": "Terminal Bench",
+      "estimate": 145.5,
+      "sigma": 2.98,
+      "spread": 0.45,
+      "n": 2,
+      "rows": [
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 50.98,
+        "reference": "Qwen 3.6 35B-A3B",
+        "reference_claimed": 44.38,
+        "reference_eci": 144.21,
+        "estimate": 145.82
+       },
+       {
+        "table": "nemotron35_bolt74",
+        "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+        "claimed_benchmark": "Terminal-Bench 2.1",
+        "claimed": 50.98,
+        "reference": "Gemma 4 26B A4B",
+        "reference_claimed": 37.22,
+        "reference_eci": 141.77,
+        "estimate": 145.19
+       }
+      ]
+     }
+    ]
    }
   ],
   "backtest": {
@@ -6915,18 +7334,5 @@
    "hf_repo": ""
   }
  ],
- "events": [
-  {
-   "type": "new_leader",
-   "title": "New No. 1 single-GPU model: Inkling 2 Mini (ECI 151.6)",
-   "detail": "Inkling 2 Mini (Thinking Machines, 26.4B) now tops the leaderboard.",
-   "key": "Inkling 2 Mini"
-  },
-  {
-   "type": "top3",
-   "title": "Qwen3.8-27B enters the top 3 (ECI 151.3)",
-   "detail": "Rank 2 of 72 single-GPU models.",
-   "key": "Qwen 3.8 27B"
-  }
- ]
+ "events": []
 }
