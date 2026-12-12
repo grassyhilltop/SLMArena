@@ -33,5 +33,19 @@
   "detail": "Released on Hugging Face on 2026-12-08: https://huggingface.co/Nanbeige/Nanbeige4.3-3B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
   "key": "release:Nanbeige/Nanbeige4.3-3B",
   "date": "2026-12-10"
+ },
+ {
+  "type": "new_leader",
+  "title": "New No. 1 single-GPU model: Inkling 2 Mini (ECI 151.6)",
+  "detail": "Inkling 2 Mini (Thinking Machines, 26.4B) now tops the leaderboard.",
+  "key": "Inkling 2 Mini",
+  "date": "2026-12-12"
+ },
+ {
+  "type": "top3",
+  "title": "Qwen3.8-27B enters the top 3 (ECI 151.3)",
+  "detail": "Rank 2 of 72 single-GPU models.",
+  "key": "Qwen 3.8 27B",
+  "date": "2026-12-12"
  }
 ]

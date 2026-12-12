@@ -1,12 +1,14 @@
 {
  "leaders": [
-  "Qwen 3.8 27B"
+  "Qwen 3.8 27B",
+  "Inkling 2 Mini"
  ],
  "top3": [
   "Qwen3.6 27B",
   "Gemma 4 31B IT",
   "Qwen 3.6 35B-A3B",
-  "Inkling 2 Mini"
+  "Inkling 2 Mini",
+  "Qwen 3.8 27B"
  ],
  "scored": [
   "Qwen 3.8 27B",
@@ -92,5 +94,7 @@
   "release:allenai/Molmo3-8B",
   "release:Nanbeige/Nanbeige4.3-3B"
  ],
- "attention": []
+ "attention": [
+  "Amazon Ergo"
+ ]
 }
