@@ -92,7 +92,8 @@
   "release:thinkingmachines/Inkling-2-Mini",
   "release:sensenova/SenseNova-Loop-9B",
   "release:allenai/Molmo3-8B",
-  "release:Nanbeige/Nanbeige4.3-3B"
+  "release:Nanbeige/Nanbeige4.3-3B",
+  "release:allenai/Molmo3-4B"
  ],
  "attention": [
   "Amazon Ergo"

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T02:54:08+00:00",
- "today": "2026-12-13",
- "epoch_fetched": "2026-12-13",
+ "generated": "2026-12-14T02:29:30+00:00",
+ "today": "2026-12-14",
+ "epoch_fetched": "2026-12-14",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -2498,7 +2498,7 @@
    "value": 157.34,
    "ref_model": "GPT-5.2 Pro",
    "ref_date": "2025-12-11",
-   "as_of": "2025-12-13",
+   "as_of": "2025-12-14",
    "ref_params_b": null
   }
  ],
@@ -2931,7 +2931,7 @@
    "sxx": 17.649762927727384,
    "s": 4.04941535585573,
    "t": 1.771,
-   "trend_today": 158.06,
+   "trend_today": 158.1,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
@@ -2971,7 +2971,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-12-13",
+   "start": "2024-12-14",
    "points": 8,
    "slope_per_year": 9.7,
    "r2": 0.973,
@@ -2982,7 +2982,7 @@
    "sxx": 2.653105648339101,
    "s": 1.069041559112682,
    "t": 1.943,
-   "trend_today": 152.78,
+   "trend_today": 152.8,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
@@ -3033,7 +3033,7 @@
    "sxx": 20.26230681107554,
    "s": 3.9188705908611405,
    "t": 1.753,
-   "trend_today": 157.72,
+   "trend_today": 157.77,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
@@ -3073,7 +3073,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-12-13",
+   "start": "2024-12-14",
    "points": 8,
    "slope_per_year": 11.54,
    "r2": 0.905,
@@ -3084,7 +3084,7 @@
    "sxx": 2.4173053105644837,
    "s": 2.3737552097374324,
    "t": 1.943,
-   "trend_today": 153.06,
+   "trend_today": 153.09,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
@@ -3736,7 +3736,7 @@
    "anthropic": 151.58
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "frontier": 172.35,
    "fit32": 151.58,
    "anthropic": 151.58
@@ -3987,6 +3987,21 @@
    "aa_index": null,
    "auto": true,
    "note": "New on Hugging Face 2026-12-02; found by the daily release scan. No benchmark claims added yet, so no estimate.",
+   "fully_open": false,
+   "estimate": null
+  },
+  {
+   "name": "Molmo3-4B",
+   "org": "Allen Institute for AI",
+   "hf_repo": "allenai/Molmo3-4B",
+   "date": "2026-11-24",
+   "params_b": 4.0,
+   "active_b": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "auto": true,
+   "note": "New on Hugging Face 2026-11-24; found by the daily release scan. No benchmark claims added yet, so no estimate.",
    "fully_open": false,
    "estimate": null
   },
@@ -7334,5 +7349,12 @@
    "hf_repo": ""
   }
  ],
- "events": []
+ "events": [
+  {
+   "type": "release",
+   "title": "New single-GPU model released: Molmo3-4B (Allen Institute for AI, 4B)",
+   "detail": "Released on Hugging Face on 2026-11-24: https://huggingface.co/allenai/Molmo3-4B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+   "key": "release:allenai/Molmo3-4B"
+  }
+ ]
 }

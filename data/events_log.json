@@ -47,5 +47,12 @@
   "detail": "Rank 2 of 72 single-GPU models.",
   "key": "Qwen 3.8 27B",
   "date": "2026-12-12"
+ },
+ {
+  "type": "release",
+  "title": "New single-GPU model released: Molmo3-4B (Allen Institute for AI, 4B)",
+  "detail": "Released on Hugging Face on 2026-11-24: https://huggingface.co/allenai/Molmo3-4B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+  "key": "release:allenai/Molmo3-4B",
+  "date": "2026-12-14"
  }
 ]

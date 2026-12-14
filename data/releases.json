@@ -9,8 +9,8 @@
   "params_b": 3.0,
   "active_b": null,
   "params_all_in_b": 4.2,
-  "likes": 1197,
-  "downloads": 8899,
+  "likes": 1387,
+  "downloads": 10420,
   "weights_gb": null
  },
  {
@@ -23,8 +23,8 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 8920,
-  "downloads": 269386,
+  "likes": 9310,
+  "downloads": 290818,
   "weights_gb": null
  },
  {
@@ -37,8 +37,8 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 443,
-  "downloads": 6271,
+  "likes": 444,
+  "downloads": 6690,
   "weights_gb": null
  },
  {
@@ -52,8 +52,22 @@
   "active_b": null,
   "params_all_in_b": 8.7,
   "likes": 229,
-  "downloads": 7685,
+  "downloads": 8150,
   "weights_gb": null
+ },
+ {
+  "hf_repo": "allenai/Molmo3-4B",
+  "first_seen": "2026-12-14",
+  "name": "Molmo3-4B",
+  "org": "Allen Institute for AI",
+  "country": "United States of America",
+  "created": "2026-11-24",
+  "params_b": 4.0,
+  "active_b": null,
+  "params_all_in_b": 4.9,
+  "weights_gb": null,
+  "likes": 101,
+  "downloads": 11799
  },
  {
   "hf_repo": "microsoft/Aion-1.0-Instruct-2.3B",
