@@ -216,6 +216,36 @@ def size_from_name(name):
     return (float(m.group(1)) if m else None), (float(a.group(1)) if a else None)
 
 
+def hf_search_size(name, cache, today):
+    """Last resort for an open model Epoch gives no size or repo for: search Hugging Face by name and take the most-liked
+    repo whose name matches exactly (spelling-insensitive, with or without the lab's name in front), e.g. Epoch's
+    'Amazon Ergo' -> Amazon-FMR/Ergo. Cached for a week; quantized and community copies rank below the original."""
+    key = "search:" + name
+    old = cache.get(key)
+    if old and (today - parse_date(old["fetched"])).days < 7:
+        return old.get("hit")
+    hit = None
+    try:
+        words = name.split()
+        queries = [name] + ([" ".join(words[1:])] if len(words) > 1 else [])
+        for q in queries:
+            url = ("https://huggingface.co/api/models?search=" + urllib.parse.quote(q) +
+                   "&sort=likes&direction=-1&limit=20&expand%5B%5D=safetensors&expand%5B%5D=likes")
+            for it in json.loads(fetch(url, timeout=15, tries=2)):
+                repo_name = it.get("id", "").split("/")[-1]
+                st = (it.get("safetensors") or {}).get("total")
+                if st and norm_name(repo_name) in (norm_name(name), norm_name(" ".join(words[1:]))):
+                    hit = {"repo": it["id"], "params_b": round(st / 1e9, 2), "likes": it.get("likes")}
+                    break
+            if hit:
+                break
+    except Exception as e:
+        print(f"  HF search failed for {name}: {e}", file=sys.stderr)
+        return old.get("hit") if old else None
+    cache[key] = {"hit": hit, "fetched": today.isoformat()}
+    return hit
+
+
 def scan_releases(cfg, today, known):
     """New first-party models from the watched Hugging Face accounts, at most max_params_b, created in the last
     lookback_days. Returns the updated list (entries persist for 120 days)."""
@@ -519,6 +549,11 @@ def main():
             info = hf_info(hf_repo)
         if params is None and info.get("params_b"):
             params, psrc = info["params_b"], "Hugging Face safetensors"
+        if params is None and not args.offline:
+            hit = hf_search_size(name, hf_cache, today)
+            if hit:
+                params, psrc = hit["params_b"], "Hugging Face search (" + hit["repo"] + ")"
+                hf_repo = hf_repo or hit["repo"]
         if params is None:
             unclassified.append({"model": name, "date": rec["date"], "eci": eci, "org": rec["org"], "hf_repo": hf_repo})
             continue
