@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:29:30+00:00",
+ "generated": "2026-12-14T04:32:06+00:00",
  "today": "2026-12-14",
  "epoch_fetched": "2026-12-14",
  "rule": {
@@ -2914,6 +2914,13 @@
    "eci": 158.85,
    "date": "2026-11-05",
    "org": "Thinking Machines"
+  },
+  {
+   "model": "Amazon Ergo",
+   "params_b": 1105.6,
+   "eci": 157.76,
+   "date": "2026-12-01",
+   "org": "Amazon"
   }
  ],
  "fits": {
@@ -7340,21 +7347,6 @@
    }
   }
  },
- "unclassified": [
-  {
-   "model": "Amazon Ergo",
-   "date": "2026-12-01",
-   "eci": 157.76,
-   "org": "Amazon",
-   "hf_repo": ""
-  }
- ],
- "events": [
-  {
-   "type": "release",
-   "title": "New single-GPU model released: Molmo3-4B (Allen Institute for AI, 4B)",
-   "detail": "Released on Hugging Face on 2026-11-24: https://huggingface.co/allenai/Molmo3-4B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
-   "key": "release:allenai/Molmo3-4B"
-  }
- ]
+ "unclassified": [],
+ "events": []
 }
