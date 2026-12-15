@@ -5,6 +5,26 @@ Live site: https://slmarena.org/ (also slm.tools, slmarena.cc and slm-arena.com)
 
 By Joel Sadler, University of Virginia, School of Data Science. The earlier name, tiny-LMArena, redirects here.
 
+[![Fig. 1 on slmarena.org: capability score (ECI) of single-GPU models over time, with their trend, the state of the art (black) and Anthropic's self-replication floor (green)](docs/img/hero-forecast.png)](https://slmarena.org/#sota)
+
+*Fig. 1 with the state of the art switched on. Blue: the best open models that fit one 32 GB GPU and their trend.
+Black: the best model of any size. The gap between them is about 21 ECI points today, roughly 13 months of progress.
+Snapshot of 15 December 2026; [the live chart](https://slmarena.org/) updates daily.*
+
+### The leaderboard today
+
+Official ranks: only models with an Epoch Capabilities Index (ECI) score.
+
+[![Top 12 single-GPU models by ECI](docs/img/leaderboard.png)](https://slmarena.org/#leaderboard)
+
+### What's coming: the same table with estimates switched on
+
+New models Epoch has not scored yet appear in italics at an estimated position (≈), from their developers' benchmark
+claims and Artificial Analysis's independent index. Here Qwen4-35B-A3B would take #1, and NVIDIA's Nemotron 3.5 Bolt
+74B-A9B (24 GB build) would sit at about #4. Official ranks do not change until Epoch publishes a score.
+
+[![Top of the leaderboard with estimated contenders included](docs/img/leaderboard-with-estimates.png)](https://slmarena.org/#lbest)
+
 ## What it shows
 
 * **Top 3 and full leaderboard** of single-GPU models, ranked by their capability score on the
