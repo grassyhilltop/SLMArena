@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:13:09+00:00",
+ "generated": "2026-12-17T18:56:51+00:00",
  "today": "2026-12-17",
  "epoch_fetched": "2026-12-17",
  "rule": {
@@ -155,18 +155,18 @@
    "country": "United States of America",
    "region": "US",
    "params_b": 31.0,
-   "id": "gemma-4-31b-it-qat",
-   "name": "Gemma 4 31B IT QAT",
-   "params_source": "Epoch AI",
+   "id": "gemma-4-31b-qat",
+   "name": "Gemma 4 31B (QAT)",
+   "params_source": "curated",
    "active_b": null,
    "vram4_gb": 15.5,
    "min_gpu_gb": 24,
    "anthropic_class": true,
-   "hf_repo": null,
+   "hf_repo": "google/gemma-4-31B-it-qat-w4a16-ct",
    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/",
-   "downloads": null,
-   "likes": null,
-   "note": "",
+   "downloads": 251779,
+   "likes": 98,
+   "note": "Quantization-aware-trained 4-bit release of Gemma 4 31B IT (June 2026); Epoch scored the w4a16 build.",
    "rank": 5,
    "rank_ub": 3,
    "record": {
@@ -2752,7 +2752,7 @@
   },
   {
    "model": "DeepSeek-V3.2",
-   "params_b": 685.36,
+   "params_b": 671.0,
    "eci": 146.25,
    "date": "2025-12-01",
    "org": "DeepSeek"
@@ -7402,12 +7402,5 @@
   }
  },
  "unclassified": [],
- "events": [
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Gemma 4 31B IT QAT (ECI 146.3, rank 5)",
-   "detail": "31.0B parameters, released 2026-06-05.",
-   "key": "Gemma 4 31B IT QAT"
-  }
- ]
+ "events": []
 }

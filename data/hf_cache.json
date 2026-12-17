@@ -518,5 +518,12 @@
   "downloads": 432732,
   "likes": 4274,
   "fetched": "2026-12-12"
+ },
+ "google/gemma-4-31B-it-qat-w4a16-ct": {
+  "id": "google/gemma-4-31B-it-qat-w4a16-ct",
+  "params_b": 32.68,
+  "downloads": 251779,
+  "likes": 98,
+  "fetched": "2026-12-17"
  }
 }
