@@ -82,7 +82,8 @@
   "RedPajama-INCITE-7B-Base",
   "Dolly 2.0-12b",
   "Cerebras-GPT-13B",
-  "Inkling 2 Mini"
+  "Inkling 2 Mini",
+  "Gemma 4 31B IT QAT"
  ],
  "crossed": [],
  "released": [
