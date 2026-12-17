@@ -82,3 +82,4 @@ Mistral Large 2 (Jul 2024),,mistralai/Mistral-Large-Instruct-2407,,,,,,
 "DeepSeek-V2 (MoE-236B, May 2024)",,deepseek-ai/DeepSeek-V2,,,,,,
 Inkling 2 Mini,Inkling 2 Mini,thinkingmachines/Inkling-2-Mini,26.4,5.4,yes,Thinking Machines,United States of America,"Size from the model card (Epoch lists none). Looped mixture of experts: 3.4B active, about 5.4B effective."
 Amazon Ergo,Amazon Ergo,Amazon-FMR/Ergo,1105.6,,yes,Amazon,United States of America,"About 1.1T parameters (Hugging Face safetensors); far too large for one GPU, listed so it is classified."
+Gemma 4 31B IT QAT,Gemma 4 31B (QAT),google/gemma-4-31B-it-qat-w4a16-ct,31,,yes,Google DeepMind,United States of America,"Quantization-aware-trained 4-bit release of Gemma 4 31B IT (June 2026); Epoch scored the w4a16 build."

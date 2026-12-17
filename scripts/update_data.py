@@ -815,17 +815,25 @@ def main():
         if not seeding:
             events.append(dict(event, key=key))
 
+    def card(m):
+        """Where a reader can look the model up: its Hugging Face model card, else the announcement Epoch cites."""
+        if m.get("hf_repo"):
+            return {"url": "https://huggingface.co/" + m["hf_repo"], "url_label": "Model card"}
+        if m.get("source_url"):
+            return {"url": m["source_url"], "url_label": "Announcement"}
+        return {}
+
     lead = slms[0]
     note("leaders", lead["model"], {"type": "new_leader", "title": f"New No. 1 single-GPU model: {lead['name']} (ECI {lead['eci']:.1f})",
-                                    "detail": f"{lead['name']} ({lead['org']}, {lead['params_b']}B) now tops the leaderboard."})
+                                    "detail": f"{lead['name']} ({lead['org']}, {lead['params_b']}B) now tops the leaderboard.", **card(lead)})
     for m in slms[1:3]:
         note("top3", m["model"], {"type": "top3", "title": f"{m['name']} enters the top 3 (ECI {m['eci']:.1f})",
-                                  "detail": f"Rank {m['rank']} of {len(slms)} single-GPU models."})
+                                  "detail": f"Rank {m['rank']} of {len(slms)} single-GPU models.", **card(m)})
     for m in slms:
         pe = prev_est.get((m.get("hf_repo") or "").lower()) or prev_est.get(norm_name(m["name"])) or prev_est.get(norm_name(m["model"]))
         note("scored", m["model"], {"type": "new_model", "title": f"New single-GPU model scored: {m['name']} (ECI {m['eci']:.1f}, rank {m['rank']})",
                                     "detail": f"{m['params_b']}B parameters, released {m['date']}."
-                                              + (f" Our estimate from its developer's claims was {pe['eci']:.1f} ({pe['lo']:.1f}-{pe['hi']:.1f})." if pe else "")})
+                                              + (f" Our estimate from its developer's claims was {pe['eci']:.1f} ({pe['lo']:.1f}-{pe['hi']:.1f})." if pe else ""), **card(m)})
     for r in releases:
         key = "release:" + r["hf_repo"]
         if seed_releases:
@@ -837,7 +845,8 @@ def main():
         size = f"{r['params_b']:g}B" + (f", {r['active_b']:g}B active" if r.get("active_b") else "")
         note("released", key, {"type": "release", "title": f"New single-GPU model released: {r['name']} ({r['org']}, {size})",
                                "detail": f"Released on Hugging Face on {r['created']}: https://huggingface.co/{r['hf_repo']} . "
-                                         f"Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives."})
+                                         f"Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+                               "url": "https://huggingface.co/" + r["hf_repo"], "url_label": "Model card"})
     # Open models Epoch scored but we could not size: tell the owner (a GitHub issue), never the list.
     for u in unclassified:
         if u["model"] not in ast["attention"]:
@@ -861,7 +870,7 @@ def main():
                 ev = {"type": "threshold",
                       "title": f"Threshold crossed: a single-GPU model reached {'' if th['key'] == 'frontier' else 'the '}{th['short']} ({th['value']:.1f} ECI)",
                       "detail": f"{hit['name']} scores {hit['eci']:.1f} on the ECI, at or above {th.get('ref_model', '')}."}
-            note("crossed", f"{th['key']}:{th.get('ref_model')}", ev)
+            note("crossed", f"{th['key']}:{th.get('ref_model')}", dict(ev, **card(hit)))
     write_json(state_path, ast)
     out["events"] = events
 

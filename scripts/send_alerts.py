@@ -34,7 +34,10 @@ def body_text(events, site, test):
         lines += ["This is a test of the alert pipeline. Nothing has changed on the leaderboard.", ""]
     for e in events:
         # GitHub turns "#<digits>" into issue links, so never write it.
-        lines += ["## " + re.sub(r"#(?=\d)", "No. ", e["title"]), re.sub(r"#(?=\d)", "No. ", e.get("detail", "")), ""]
+        lines += ["## " + re.sub(r"#(?=\d)", "No. ", e["title"]), re.sub(r"#(?=\d)", "No. ", e.get("detail", ""))]
+        if e.get("url"):
+            lines += [f"{e.get('url_label', 'Model card')}: {e['url']}"]
+        lines += [""]
     lines += [f"Live leaderboard and forecast: {site['site_url']}",
               "Scores: Epoch Capabilities Index (Epoch AI, CC BY 4.0)."]
     return "\n".join(lines)
