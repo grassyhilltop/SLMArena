@@ -61,5 +61,23 @@
   "detail": "31.0B parameters, released 2026-06-05.",
   "key": "Gemma 4 31B IT QAT",
   "date": "2026-12-17"
+ },
+ {
+  "type": "top3",
+  "title": "Qwen4-35B-A3B enters the top 3 (ECI 151.3)",
+  "detail": "Rank 3 of 74 single-GPU models.",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "url_label": "Model card",
+  "key": "Qwen4-35B-A3B",
+  "date": "2026-12-18"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Qwen4-35B-A3B (ECI 151.3, rank 3)",
+  "detail": "35.0B parameters, released 2026-12-04. Our estimate from its developer's claims was 152.9 (150.5-155.4).",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "url_label": "Model card",
+  "key": "Qwen4-35B-A3B",
+  "date": "2026-12-18"
  }
 ]

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T18:56:51+00:00",
- "today": "2026-12-17",
- "epoch_fetched": "2026-12-17",
+ "generated": "2026-12-18T16:46:30+00:00",
+ "today": "2026-12-18",
+ "epoch_fetched": "2026-12-18",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -10,17 +10,17 @@
   "weights_share": 0.75
  },
  "counts": {
-  "eci_models": 272,
-  "open_models": 132,
-  "slms": 73
+  "eci_models": 273,
+  "open_models": 134,
+  "slms": 74
  },
  "slms": [
   {
    "model": "Inkling 2 Mini",
    "date": "2026-11-20",
-   "eci": 151.55,
+   "eci": 151.51,
    "lo": 149.8,
-   "hi": 153.36,
+   "hi": 153.35,
    "org": "Thinking Machines",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -50,9 +50,9 @@
   {
    "model": "Qwen 3.8 27B",
    "date": "2026-08-14",
-   "eci": 151.49,
-   "lo": 149.84,
-   "hi": 153.21,
+   "eci": 151.43,
+   "lo": 149.66,
+   "hi": 153.24,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -80,11 +80,43 @@
    "fully_open": false
   },
   {
+   "model": "Qwen4-35B-A3B",
+   "date": "2026-12-04",
+   "eci": 151.28,
+   "lo": 149.29,
+   "hi": 153.35,
+   "org": "Alibaba",
+   "open": true,
+   "access": "Open weights (unrestricted)",
+   "country": "China",
+   "region": "China",
+   "params_b": 35.0,
+   "id": "qwen4-35b-a3b",
+   "name": "Qwen4-35B-A3B",
+   "params_source": "tracked list (watchlist)",
+   "active_b": 3.0,
+   "vram4_gb": 17.5,
+   "min_gpu_gb": 24,
+   "anthropic_class": false,
+   "hf_repo": "Qwen/Qwen4-35B-A3B",
+   "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "downloads": 403520,
+   "likes": 10491,
+   "note": "",
+   "rank": 3,
+   "rank_ub": 1,
+   "record": {
+    "fit32": false,
+    "anthropic": false
+   },
+   "fully_open": false
+  },
+  {
    "model": "Qwen3.6 27B",
    "date": "2026-04-22",
-   "eci": 146.85,
-   "lo": 144.85,
-   "hi": 148.9,
+   "eci": 146.89,
+   "lo": 144.88,
+   "hi": 149.0,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -103,8 +135,8 @@
    "downloads": 1643524,
    "likes": 2348,
    "note": "",
-   "rank": 3,
-   "rank_ub": 3,
+   "rank": 4,
+   "rank_ub": 4,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -114,9 +146,9 @@
   {
    "model": "Gemma 4 31B IT",
    "date": "2026-04-02",
-   "eci": 146.47,
-   "lo": 144.74,
-   "hi": 148.24,
+   "eci": 146.48,
+   "lo": 144.71,
+   "hi": 148.26,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -135,8 +167,8 @@
    "downloads": 5185867,
    "likes": 4474,
    "note": "",
-   "rank": 4,
-   "rank_ub": 3,
+   "rank": 5,
+   "rank_ub": 4,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -146,9 +178,9 @@
   {
    "model": "Gemma 4 31B IT QAT",
    "date": "2026-06-05",
-   "eci": 146.34,
-   "lo": 144.23,
-   "hi": 148.51,
+   "eci": 146.37,
+   "lo": 144.21,
+   "hi": 148.53,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -167,8 +199,8 @@
    "downloads": 251779,
    "likes": 98,
    "note": "Quantization-aware-trained 4-bit release of Gemma 4 31B IT (June 2026); Epoch scored the w4a16 build.",
-   "rank": 5,
-   "rank_ub": 3,
+   "rank": 6,
+   "rank_ub": 4,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -178,9 +210,9 @@
   {
    "model": "Qwen 3.6 35B-A3B",
    "date": "2026-04-14",
-   "eci": 144.23,
-   "lo": 142.42,
-   "hi": 146.01,
+   "eci": 144.24,
+   "lo": 142.43,
+   "hi": 146.06,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -199,8 +231,8 @@
    "downloads": 3172998,
    "likes": 3243,
    "note": "",
-   "rank": 6,
-   "rank_ub": 3,
+   "rank": 7,
+   "rank_ub": 4,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -210,9 +242,9 @@
   {
    "model": "Qwen3.5-35B-A3B",
    "date": "2026-02-24",
-   "eci": 144.06,
-   "lo": 141.58,
-   "hi": 146.69,
+   "eci": 144.13,
+   "lo": 141.57,
+   "hi": 146.72,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -231,8 +263,8 @@
    "downloads": 756283,
    "likes": 1566,
    "note": "",
-   "rank": 7,
-   "rank_ub": 3,
+   "rank": 8,
+   "rank_ub": 4,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -242,9 +274,9 @@
   {
    "model": "Gemma 4 26B A4B",
    "date": "2026-04-02",
-   "eci": 141.77,
-   "lo": 139.53,
-   "hi": 144.03,
+   "eci": 141.83,
+   "lo": 139.62,
+   "hi": 144.08,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -263,8 +295,8 @@
    "downloads": 3377702,
    "likes": 1907,
    "note": "",
-   "rank": 8,
-   "rank_ub": 6,
+   "rank": 9,
+   "rank_ub": 7,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -274,9 +306,9 @@
   {
    "model": "Qwen3.5-9B",
    "date": "2026-02-24",
-   "eci": 139.63,
-   "lo": 137.47,
-   "hi": 141.7,
+   "eci": 139.66,
+   "lo": 137.44,
+   "hi": 141.77,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -295,8 +327,8 @@
    "downloads": 4399921,
    "likes": 2478,
    "note": "",
-   "rank": 9,
-   "rank_ub": 7,
+   "rank": 10,
+   "rank_ub": 8,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -306,9 +338,9 @@
   {
    "model": "Qwen3-30B-A3B-Thinking (Jul 2025)",
    "date": "2025-07-30",
-   "eci": 138.53,
-   "lo": 136.09,
-   "hi": 141.01,
+   "eci": 138.59,
+   "lo": 136.06,
+   "hi": 141.02,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -327,8 +359,8 @@
    "downloads": 45428,
    "likes": 383,
    "note": "",
-   "rank": 10,
-   "rank_ub": 8,
+   "rank": 11,
+   "rank_ub": 9,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -338,9 +370,9 @@
   {
    "model": "Qwen3-32B",
    "date": "2025-04-29",
-   "eci": 137.02,
-   "lo": 134.74,
-   "hi": 139.2,
+   "eci": 137.08,
+   "lo": 134.75,
+   "hi": 139.31,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -359,8 +391,8 @@
    "downloads": 4472519,
    "likes": 767,
    "note": "",
-   "rank": 11,
-   "rank_ub": 9,
+   "rank": 12,
+   "rank_ub": 10,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -370,9 +402,9 @@
   {
    "model": "QwQ-32B",
    "date": "2025-03-05",
-   "eci": 136.64,
-   "lo": 134.1,
-   "hi": 139.18,
+   "eci": 136.68,
+   "lo": 134.12,
+   "hi": 139.17,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -391,8 +423,8 @@
    "downloads": 31268,
    "likes": 2925,
    "note": "",
-   "rank": 12,
-   "rank_ub": 9,
+   "rank": 13,
+   "rank_ub": 10,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -402,9 +434,9 @@
   {
    "model": "Qwen3-14B",
    "date": "2025-04-29",
-   "eci": 136.28,
-   "lo": 133.73,
-   "hi": 138.66,
+   "eci": 136.31,
+   "lo": 133.72,
+   "hi": 138.76,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -423,8 +455,8 @@
    "downloads": 12840215,
    "likes": 571,
    "note": "",
-   "rank": 13,
-   "rank_ub": 9,
+   "rank": 14,
+   "rank_ub": 10,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -434,9 +466,9 @@
   {
    "model": "gpt-oss-20b",
    "date": "2025-08-05",
-   "eci": 135.13,
-   "lo": 132.61,
-   "hi": 137.47,
+   "eci": 135.15,
+   "lo": 132.64,
+   "hi": 137.52,
    "org": "OpenAI",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -455,8 +487,8 @@
    "downloads": 5514326,
    "likes": 5318,
    "note": "",
-   "rank": 14,
-   "rank_ub": 9,
+   "rank": 15,
+   "rank_ub": 10,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -466,9 +498,9 @@
   {
    "model": "Qwen3-30B-A3B-Instruct (Jul 2025)",
    "date": "2025-07-29",
-   "eci": 135.0,
-   "lo": 132.26,
-   "hi": 137.66,
+   "eci": 135.01,
+   "lo": 132.23,
+   "hi": 137.58,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -487,8 +519,8 @@
    "downloads": 708253,
    "likes": 847,
    "note": "",
-   "rank": 15,
-   "rank_ub": 9,
+   "rank": 16,
+   "rank_ub": 10,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -498,9 +530,9 @@
   {
    "model": "Qwen3-30B-A3B",
    "date": "2025-04-29",
-   "eci": 134.45,
-   "lo": 131.8,
-   "hi": 136.98,
+   "eci": 134.46,
+   "lo": 131.78,
+   "hi": 136.97,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -519,8 +551,8 @@
    "downloads": 1029393,
    "likes": 976,
    "note": "",
-   "rank": 16,
-   "rank_ub": 10,
+   "rank": 17,
+   "rank_ub": 11,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -530,9 +562,9 @@
   {
    "model": "Qwen3-8B",
    "date": "2025-04-28",
-   "eci": 132.38,
-   "lo": 129.49,
-   "hi": 134.96,
+   "eci": 132.44,
+   "lo": 129.54,
+   "hi": 135.07,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -551,8 +583,8 @@
    "downloads": 5301566,
    "likes": 1568,
    "note": "",
-   "rank": 17,
-   "rank_ub": 11,
+   "rank": 18,
+   "rank_ub": 12,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -562,9 +594,9 @@
   {
    "model": "Phi-4",
    "date": "2024-12-12",
-   "eci": 129.36,
-   "lo": 126.39,
-   "hi": 132.04,
+   "eci": 129.4,
+   "lo": 126.4,
+   "hi": 132.2,
    "org": "Microsoft Research",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -583,8 +615,8 @@
    "downloads": 219438,
    "likes": 2335,
    "note": "",
-   "rank": 18,
-   "rank_ub": 16,
+   "rank": 19,
+   "rank_ub": 17,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -594,9 +626,9 @@
   {
    "model": "Gemma 3 27B",
    "date": "2025-03-12",
-   "eci": 127.76,
-   "lo": 124.8,
-   "hi": 130.42,
+   "eci": 127.78,
+   "lo": 124.84,
+   "hi": 130.49,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -615,8 +647,8 @@
    "downloads": 197861,
    "likes": 2087,
    "note": "",
-   "rank": 19,
-   "rank_ub": 17,
+   "rank": 20,
+   "rank_ub": 18,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -624,43 +656,11 @@
    "fully_open": false
   },
   {
-   "model": "Qwen2.5-Coder-32B",
-   "date": "2024-09-18",
-   "eci": 118.99,
-   "lo": 110.32,
-   "hi": 127.56,
-   "org": "Alibaba",
-   "open": true,
-   "access": "Open weights (unrestricted)",
-   "country": "China",
-   "region": "China",
-   "params_b": 32.8,
-   "id": "qwen2-5-coder-32b",
-   "name": "Qwen2.5-Coder-32B",
-   "params_source": "Hugging Face safetensors",
-   "active_b": null,
-   "vram4_gb": 16.4,
-   "min_gpu_gb": 24,
-   "anthropic_class": false,
-   "hf_repo": "Qwen/Qwen2.5-Coder-32B-Instruct",
-   "source_url": null,
-   "downloads": 418212,
-   "likes": 2218,
-   "note": "",
-   "rank": 20,
-   "rank_ub": 18,
-   "record": {
-    "fit32": true,
-    "anthropic": false
-   },
-   "fully_open": false
-  },
-  {
    "model": "Gemma 2 27B",
    "date": "2024-06-24",
-   "eci": 118.84,
-   "lo": 114.74,
-   "hi": 122.47,
+   "eci": 118.83,
+   "lo": 114.7,
+   "hi": 122.53,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -680,7 +680,7 @@
    "likes": 575,
    "note": "",
    "rank": 21,
-   "rank_ub": 20,
+   "rank_ub": 21,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -688,11 +688,43 @@
    "fully_open": false
   },
   {
+   "model": "Qwen2.5-Coder-32B",
+   "date": "2024-09-18",
+   "eci": 118.73,
+   "lo": 110.11,
+   "hi": 127.26,
+   "org": "Alibaba",
+   "open": true,
+   "access": "Open weights (unrestricted)",
+   "country": "China",
+   "region": "China",
+   "params_b": 32.8,
+   "id": "qwen2-5-coder-32b",
+   "name": "Qwen2.5-Coder-32B",
+   "params_source": "Hugging Face safetensors",
+   "active_b": null,
+   "vram4_gb": 16.4,
+   "min_gpu_gb": 24,
+   "anthropic_class": false,
+   "hf_repo": "Qwen/Qwen2.5-Coder-32B-Instruct",
+   "source_url": null,
+   "downloads": 418212,
+   "likes": 2218,
+   "note": "",
+   "rank": 22,
+   "rank_ub": 19,
+   "record": {
+    "fit32": false,
+    "anthropic": false
+   },
+   "fully_open": false
+  },
+  {
    "model": "phi-3-small 7.4B",
    "date": "2024-04-23",
-   "eci": 116.39,
-   "lo": 110.89,
-   "hi": 121.69,
+   "eci": 116.34,
+   "lo": 110.52,
+   "hi": 121.9,
    "org": "Microsoft",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -711,8 +743,8 @@
    "downloads": 6710,
    "likes": 175,
    "note": "",
-   "rank": 22,
-   "rank_ub": 20,
+   "rank": 23,
+   "rank_ub": 21,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -722,9 +754,9 @@
   {
    "model": "phi-3-medium 14B",
    "date": "2024-04-23",
-   "eci": 114.24,
-   "lo": 109.56,
-   "hi": 118.45,
+   "eci": 114.16,
+   "lo": 109.27,
+   "hi": 118.4,
    "org": "Microsoft",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -743,40 +775,8 @@
    "downloads": 15786,
    "likes": 225,
    "note": "",
-   "rank": 23,
-   "rank_ub": 20,
-   "record": {
-    "fit32": false,
-    "anthropic": false
-   },
-   "fully_open": false
-  },
-  {
-   "model": "Qwen2.5-Coder-14B",
-   "date": "2024-09-18",
-   "eci": 114.05,
-   "lo": 105.52,
-   "hi": 122.36,
-   "org": "Alibaba",
-   "open": true,
-   "access": "Unknown",
-   "country": "China",
-   "region": "China",
-   "params_b": 14.8,
-   "id": "qwen2-5-coder-14b",
-   "name": "Qwen2.5-Coder-14B",
-   "params_source": "Hugging Face safetensors",
-   "active_b": null,
-   "vram4_gb": 7.4,
-   "min_gpu_gb": 12,
-   "anthropic_class": true,
-   "hf_repo": "Qwen/Qwen2.5-Coder-14B-Instruct",
-   "source_url": null,
-   "downloads": 1238808,
-   "likes": 217,
-   "note": "Epoch lists access as Unknown; weights are on Hugging Face",
    "rank": 24,
-   "rank_ub": 20,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -786,9 +786,9 @@
   {
    "model": "Mistral NeMo",
    "date": "2024-07-18",
-   "eci": 113.98,
-   "lo": 108.97,
-   "hi": 118.37,
+   "eci": 114.01,
+   "lo": 109.04,
+   "hi": 118.4,
    "org": "Mistral AI",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -808,7 +808,39 @@
    "likes": 1714,
    "note": "",
    "rank": 25,
-   "rank_ub": 20,
+   "rank_ub": 21,
+   "record": {
+    "fit32": false,
+    "anthropic": false
+   },
+   "fully_open": false
+  },
+  {
+   "model": "Qwen2.5-Coder-14B",
+   "date": "2024-09-18",
+   "eci": 113.82,
+   "lo": 105.06,
+   "hi": 122.02,
+   "org": "Alibaba",
+   "open": true,
+   "access": "Unknown",
+   "country": "China",
+   "region": "China",
+   "params_b": 14.8,
+   "id": "qwen2-5-coder-14b",
+   "name": "Qwen2.5-Coder-14B",
+   "params_source": "Hugging Face safetensors",
+   "active_b": null,
+   "vram4_gb": 7.4,
+   "min_gpu_gb": 12,
+   "anthropic_class": true,
+   "hf_repo": "Qwen/Qwen2.5-Coder-14B-Instruct",
+   "source_url": null,
+   "downloads": 1238808,
+   "likes": 217,
+   "note": "Epoch lists access as Unknown; weights are on Hugging Face",
+   "rank": 26,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -818,9 +850,9 @@
   {
    "model": "Mixtral 8x7B",
    "date": "2023-12-11",
-   "eci": 113.41,
-   "lo": 108.85,
-   "hi": 117.57,
+   "eci": 113.33,
+   "lo": 108.52,
+   "hi": 117.5,
    "org": "Mistral AI",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -839,8 +871,8 @@
    "downloads": 29703,
    "likes": 1837,
    "note": "",
-   "rank": 26,
-   "rank_ub": 20,
+   "rank": 27,
+   "rank_ub": 21,
    "record": {
     "fit32": true,
     "anthropic": false
@@ -850,9 +882,9 @@
   {
    "model": "Gemma 2 9B",
    "date": "2024-06-24",
-   "eci": 112.56,
-   "lo": 107.23,
-   "hi": 117.15,
+   "eci": 112.48,
+   "lo": 107.06,
+   "hi": 117.3,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -871,8 +903,8 @@
    "downloads": 471435,
    "likes": 951,
    "note": "",
-   "rank": 27,
-   "rank_ub": 20,
+   "rank": 28,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -882,9 +914,9 @@
   {
    "model": "Llama 3.1-8B",
    "date": "2024-07-23",
-   "eci": 111.07,
-   "lo": 105.65,
-   "hi": 115.73,
+   "eci": 111.0,
+   "lo": 105.47,
+   "hi": 115.87,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -903,8 +935,8 @@
    "downloads": 3517310,
    "likes": 8360,
    "note": "",
-   "rank": 28,
-   "rank_ub": 20,
+   "rank": 29,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -914,9 +946,9 @@
   {
    "model": "phi-3-mini 3.8B",
    "date": "2024-04-23",
-   "eci": 110.82,
-   "lo": 104.82,
-   "hi": 116.44,
+   "eci": 110.63,
+   "lo": 104.28,
+   "hi": 116.26,
    "org": "Microsoft",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -935,8 +967,8 @@
    "downloads": 289560,
    "likes": 1482,
    "note": "",
-   "rank": 29,
-   "rank_ub": 20,
+   "rank": 30,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -946,9 +978,9 @@
   {
    "model": "Llama 3-8B",
    "date": "2024-04-18",
-   "eci": 109.33,
-   "lo": 104.18,
-   "hi": 113.94,
+   "eci": 109.2,
+   "lo": 103.56,
+   "hi": 113.9,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -967,8 +999,8 @@
    "downloads": 111803,
    "likes": 6751,
    "note": "",
-   "rank": 30,
-   "rank_ub": 21,
+   "rank": 31,
+   "rank_ub": 22,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -978,9 +1010,9 @@
   {
    "model": "Qwen2.5-Coder (7B)",
    "date": "2024-09-18",
-   "eci": 107.71,
-   "lo": 98.42,
-   "hi": 116.06,
+   "eci": 107.72,
+   "lo": 98.21,
+   "hi": 116.13,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -999,8 +1031,8 @@
    "downloads": 1252827,
    "likes": 874,
    "note": "",
-   "rank": 31,
-   "rank_ub": 20,
+   "rank": 32,
+   "rank_ub": 21,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1010,9 +1042,9 @@
   {
    "model": "Gemma 7B",
    "date": "2024-02-21",
-   "eci": 103.68,
-   "lo": 96.24,
-   "hi": 110.2,
+   "eci": 103.4,
+   "lo": 95.64,
+   "hi": 109.98,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1031,8 +1063,8 @@
    "downloads": 38203,
    "likes": 3421,
    "note": "",
-   "rank": 32,
-   "rank_ub": 23,
+   "rank": 33,
+   "rank_ub": 24,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -1042,9 +1074,9 @@
   {
    "model": "Mistral 7B v0.1",
    "date": "2023-09-27",
-   "eci": 103.29,
-   "lo": 96.07,
-   "hi": 109.83,
+   "eci": 102.94,
+   "lo": 95.13,
+   "hi": 109.46,
    "org": "Mistral AI",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1063,8 +1095,8 @@
    "downloads": 211862,
    "likes": 4151,
    "note": "",
-   "rank": 33,
-   "rank_ub": 23,
+   "rank": 34,
+   "rank_ub": 24,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1074,9 +1106,9 @@
   {
    "model": "Yi-9B",
    "date": "2024-03-01",
-   "eci": 102.56,
-   "lo": 91.99,
-   "hi": 112.15,
+   "eci": 102.43,
+   "lo": 91.46,
+   "hi": 111.95,
    "org": "01.AI",
    "open": true,
    "access": "Unknown",
@@ -1095,8 +1127,8 @@
    "downloads": 10147,
    "likes": 188,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 34,
-   "rank_ub": 21,
+   "rank": 35,
+   "rank_ub": 22,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1106,9 +1138,9 @@
   {
    "model": "Qwen-14B",
    "date": "2023-09-24",
-   "eci": 102.25,
-   "lo": 94.07,
-   "hi": 109.68,
+   "eci": 102.04,
+   "lo": 93.31,
+   "hi": 109.47,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1127,8 +1159,8 @@
    "downloads": 4274,
    "likes": 214,
    "note": "",
-   "rank": 35,
-   "rank_ub": 23,
+   "rank": 36,
+   "rank_ub": 24,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1138,9 +1170,9 @@
   {
    "model": "DeepSeek-Coder-V2-Lite-Base",
    "date": "2024-06-13",
-   "eci": 100.01,
-   "lo": 90.05,
-   "hi": 109.16,
+   "eci": 99.87,
+   "lo": 89.62,
+   "hi": 109.26,
    "org": "DeepSeek",
    "open": true,
    "access": "Unknown",
@@ -1159,8 +1191,8 @@
    "downloads": 5149,
    "likes": 126,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 36,
-   "rank_ub": 24,
+   "rank": 37,
+   "rank_ub": 25,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1170,9 +1202,9 @@
   {
    "model": "Falcon 2 11B",
    "date": "2024-05-09",
-   "eci": 99.91,
-   "lo": 89.37,
-   "hi": 109.24,
+   "eci": 99.43,
+   "lo": 88.53,
+   "hi": 108.84,
    "org": "Technology Innovation Institute",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1191,8 +1223,8 @@
    "downloads": 5849,
    "likes": 219,
    "note": "",
-   "rank": 37,
-   "rank_ub": 24,
+   "rank": 38,
+   "rank_ub": 26,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1202,9 +1234,9 @@
   {
    "model": "internlm-20b",
    "date": "2023-09-18",
-   "eci": 99.42,
-   "lo": 90.11,
-   "hi": 107.55,
+   "eci": 99.28,
+   "lo": 89.6,
+   "hi": 107.31,
    "org": "Shanghai AI Laboratory",
    "open": true,
    "access": "Unknown",
@@ -1223,8 +1255,8 @@
    "downloads": 418,
    "likes": 77,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 38,
-   "rank_ub": 26,
+   "rank": 39,
+   "rank_ub": 27,
    "record": {
     "fit32": true,
     "anthropic": true
@@ -1234,9 +1266,9 @@
   {
    "model": "Qwen2.5-Coder-3B",
    "date": "2024-09-18",
-   "eci": 97.5,
-   "lo": 84.04,
-   "hi": 109.29,
+   "eci": 97.31,
+   "lo": 83.88,
+   "hi": 108.98,
    "org": "Alibaba",
    "open": true,
    "access": "Unknown",
@@ -1255,8 +1287,8 @@
    "downloads": 342716,
    "likes": 156,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 39,
-   "rank_ub": 24,
+   "rank": 40,
+   "rank_ub": 26,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1264,43 +1296,11 @@
    "fully_open": false
   },
   {
-   "model": "LLaMA-33B",
-   "date": "2023-02-24",
-   "eci": 97.07,
-   "lo": 87.78,
-   "hi": 105.0,
-   "org": "Meta AI",
-   "open": true,
-   "access": "Open weights (non-commercial)",
-   "country": "United States of America",
-   "region": "US",
-   "params_b": 32.5,
-   "id": "llama-33b",
-   "name": "LLaMA-33B",
-   "params_source": "Epoch AI",
-   "active_b": null,
-   "vram4_gb": 16.2,
-   "min_gpu_gb": 24,
-   "anthropic_class": false,
-   "hf_repo": null,
-   "source_url": "https://arxiv.org/abs/2302.13971",
-   "downloads": null,
-   "likes": null,
-   "note": "Original LLaMA weights were released by request only; no official Hugging Face repo",
-   "rank": 40,
-   "rank_ub": 29,
-   "record": {
-    "fit32": true,
-    "anthropic": false
-   },
-   "fully_open": false
-  },
-  {
    "model": "Llama 2-13B",
    "date": "2023-07-18",
-   "eci": 97.02,
-   "lo": 88.18,
-   "hi": 104.81,
+   "eci": 96.82,
+   "lo": 87.81,
+   "hi": 104.46,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1322,17 +1322,49 @@
    "rank": 41,
    "rank_ub": 30,
    "record": {
-    "fit32": false,
+    "fit32": true,
     "anthropic": true
+   },
+   "fully_open": false
+  },
+  {
+   "model": "LLaMA-33B",
+   "date": "2023-02-24",
+   "eci": 96.81,
+   "lo": 87.4,
+   "hi": 104.82,
+   "org": "Meta AI",
+   "open": true,
+   "access": "Open weights (non-commercial)",
+   "country": "United States of America",
+   "region": "US",
+   "params_b": 32.5,
+   "id": "llama-33b",
+   "name": "LLaMA-33B",
+   "params_source": "Epoch AI",
+   "active_b": null,
+   "vram4_gb": 16.2,
+   "min_gpu_gb": 24,
+   "anthropic_class": false,
+   "hf_repo": null,
+   "source_url": "https://arxiv.org/abs/2302.13971",
+   "downloads": null,
+   "likes": null,
+   "note": "Original LLaMA weights were released by request only; no official Hugging Face repo",
+   "rank": 42,
+   "rank_ub": 30,
+   "record": {
+    "fit32": true,
+    "anthropic": false
    },
    "fully_open": false
   },
   {
    "model": "Phi-2",
    "date": "2023-12-12",
-   "eci": 96.78,
-   "lo": 87.5,
-   "hi": 104.77,
+   "eci": 96.58,
+   "lo": 86.85,
+   "hi": 104.63,
    "org": "Microsoft",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1351,7 +1383,7 @@
    "downloads": 174568,
    "likes": 3483,
    "note": "",
-   "rank": 42,
+   "rank": 43,
    "rank_ub": 30,
    "record": {
     "fit32": false,
@@ -1362,9 +1394,9 @@
   {
    "model": "StarCoder 2 15B",
    "date": "2024-02-20",
-   "eci": 96.6,
-   "lo": 85.82,
-   "hi": 106.03,
+   "eci": 96.32,
+   "lo": 84.77,
+   "hi": 106.16,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1383,8 +1415,8 @@
    "downloads": 4786,
    "likes": 685,
    "note": "",
-   "rank": 43,
-   "rank_ub": 27,
+   "rank": 44,
+   "rank_ub": 28,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1394,9 +1426,9 @@
   {
    "model": "Yi 6B",
    "date": "2023-11-22",
-   "eci": 94.93,
-   "lo": 85.0,
-   "hi": 103.65,
+   "eci": 94.74,
+   "lo": 84.86,
+   "hi": 103.19,
    "org": "01.AI",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1415,8 +1447,8 @@
    "downloads": 18091,
    "likes": 377,
    "note": "",
-   "rank": 44,
-   "rank_ub": 31,
+   "rank": 45,
+   "rank_ub": 32,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1426,9 +1458,9 @@
   {
    "model": "Baichuan2-13B",
    "date": "2023-09-06",
-   "eci": 92.53,
-   "lo": 82.14,
-   "hi": 101.46,
+   "eci": 92.18,
+   "lo": 80.9,
+   "hi": 101.44,
    "org": "Baichuan",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1447,8 +1479,8 @@
    "downloads": 902,
    "likes": 82,
    "note": "",
-   "rank": 45,
-   "rank_ub": 31,
+   "rank": 46,
+   "rank_ub": 32,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1458,9 +1490,9 @@
   {
    "model": "Falcon-40B",
    "date": "2023-05-25",
-   "eci": 91.56,
-   "lo": 81.52,
-   "hi": 100.71,
+   "eci": 91.19,
+   "lo": 80.56,
+   "hi": 100.26,
    "org": "Technology Innovation Institute",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1479,8 +1511,8 @@
    "downloads": 13672,
    "likes": 2438,
    "note": "",
-   "rank": 46,
-   "rank_ub": 31,
+   "rank": 47,
+   "rank_ub": 32,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1490,9 +1522,9 @@
   {
    "model": "Qwen-7B",
    "date": "2023-09-28",
-   "eci": 89.87,
-   "lo": 79.0,
-   "hi": 99.32,
+   "eci": 89.61,
+   "lo": 78.41,
+   "hi": 98.98,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1511,8 +1543,8 @@
    "downloads": 28560,
    "likes": 399,
    "note": "",
-   "rank": 47,
-   "rank_ub": 31,
+   "rank": 48,
+   "rank_ub": 32,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1522,9 +1554,9 @@
   {
    "model": "Qwen2.5-Coder (1.5B)",
    "date": "2024-09-18",
-   "eci": 89.86,
-   "lo": 77.07,
-   "hi": 100.29,
+   "eci": 89.53,
+   "lo": 76.46,
+   "hi": 100.34,
    "org": "Alibaba",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1543,8 +1575,8 @@
    "downloads": 153345,
    "likes": 167,
    "note": "",
-   "rank": 48,
-   "rank_ub": 31,
+   "rank": 49,
+   "rank_ub": 32,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1554,9 +1586,9 @@
   {
    "model": "LLaMA-13B",
    "date": "2023-02-24",
-   "eci": 86.12,
-   "lo": 74.86,
-   "hi": 95.98,
+   "eci": 85.82,
+   "lo": 74.28,
+   "hi": 96.05,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (non-commercial)",
@@ -1575,8 +1607,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 49,
-   "rank_ub": 34,
+   "rank": 50,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": true
@@ -1586,9 +1618,9 @@
   {
    "model": "MPT-30B",
    "date": "2023-06-22",
-   "eci": 86.06,
-   "lo": 74.24,
-   "hi": 95.88,
+   "eci": 85.82,
+   "lo": 74.27,
+   "hi": 95.78,
    "org": "MosaicML",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1607,8 +1639,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 50,
-   "rank_ub": 34,
+   "rank": 51,
+   "rank_ub": 33,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1618,9 +1650,9 @@
   {
    "model": "internlm-7b",
    "date": "2023-07-05",
-   "eci": 85.54,
-   "lo": 73.62,
-   "hi": 95.68,
+   "eci": 85.19,
+   "lo": 72.75,
+   "hi": 95.31,
    "org": "Shanghai AI Laboratory",
    "open": true,
    "access": "Unknown",
@@ -1639,7 +1671,7 @@
    "downloads": 1175,
    "likes": 96,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 51,
+   "rank": 52,
    "rank_ub": 34,
    "record": {
     "fit32": false,
@@ -1650,9 +1682,9 @@
   {
    "model": "Baichuan 2-7B",
    "date": "2023-09-20",
-   "eci": 84.34,
-   "lo": 71.9,
-   "hi": 95.0,
+   "eci": 84.05,
+   "lo": 71.01,
+   "hi": 94.74,
    "org": "Baichuan",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1671,8 +1703,8 @@
    "downloads": 1642,
    "likes": 85,
    "note": "",
-   "rank": 52,
-   "rank_ub": 34,
+   "rank": 53,
+   "rank_ub": 35,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1682,9 +1714,9 @@
   {
    "model": "INTELLECT-1",
    "date": "2024-11-29",
-   "eci": 84.28,
-   "lo": 72.3,
-   "hi": 94.93,
+   "eci": 83.79,
+   "lo": 70.96,
+   "hi": 94.73,
    "org": "Prime Intellect",
    "open": true,
    "access": "Unknown",
@@ -1703,8 +1735,8 @@
    "downloads": 661,
    "likes": 66,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 53,
-   "rank_ub": 34,
+   "rank": 54,
+   "rank_ub": 35,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1714,9 +1746,9 @@
   {
    "model": "Llama 2-7B",
    "date": "2023-07-18",
-   "eci": 84.13,
-   "lo": 72.37,
-   "hi": 94.52,
+   "eci": 83.78,
+   "lo": 71.38,
+   "hi": 94.04,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1735,8 +1767,8 @@
    "downloads": 150357,
    "likes": 2540,
    "note": "",
-   "rank": 54,
-   "rank_ub": 34,
+   "rank": 55,
+   "rank_ub": 35,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1746,9 +1778,9 @@
   {
    "model": "LLaMA-7B",
    "date": "2023-02-24",
-   "eci": 78.4,
-   "lo": 65.48,
-   "hi": 89.69,
+   "eci": 77.94,
+   "lo": 64.23,
+   "hi": 89.42,
    "org": "Meta AI",
    "open": true,
    "access": "Open weights (non-commercial)",
@@ -1767,8 +1799,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 55,
-   "rank_ub": 38,
+   "rank": 56,
+   "rank_ub": 39,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1778,9 +1810,9 @@
   {
    "model": "DeepSeek Coder 33B",
    "date": "2023-11-02",
-   "eci": 77.45,
-   "lo": 62.35,
-   "hi": 90.48,
+   "eci": 76.95,
+   "lo": 60.84,
+   "hi": 89.84,
    "org": "DeepSeek,Peking University",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1799,8 +1831,8 @@
    "downloads": 1275,
    "likes": 79,
    "note": "",
-   "rank": 56,
-   "rank_ub": 36,
+   "rank": 57,
+   "rank_ub": 37,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1810,9 +1842,9 @@
   {
    "model": "vicuna-13b-v1.1",
    "date": "2023-04-12",
-   "eci": 77.06,
-   "lo": 62.86,
-   "hi": 89.66,
+   "eci": 76.69,
+   "lo": 61.51,
+   "hi": 89.45,
    "org": "LMSYS",
    "open": true,
    "access": "Unknown",
@@ -1831,8 +1863,8 @@
    "downloads": 538,
    "likes": 100,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 57,
-   "rank_ub": 38,
+   "rank": 58,
+   "rank_ub": 39,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1842,9 +1874,9 @@
   {
    "model": "Gemma 2B",
    "date": "2024-02-21",
-   "eci": 76.76,
-   "lo": 63.11,
-   "hi": 88.83,
+   "eci": 76.19,
+   "lo": 61.91,
+   "hi": 88.4,
    "org": "Google DeepMind",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -1863,8 +1895,8 @@
    "downloads": 112911,
    "likes": 1291,
    "note": "",
-   "rank": 58,
-   "rank_ub": 39,
+   "rank": 59,
+   "rank_ub": 40,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1874,9 +1906,9 @@
   {
    "model": "CodeQwen1.5-7B",
    "date": "2024-04-15",
-   "eci": 76.06,
-   "lo": 60.25,
-   "hi": 89.16,
+   "eci": 75.6,
+   "lo": 59.01,
+   "hi": 88.86,
    "org": "Alibaba",
    "open": true,
    "access": "Unknown",
@@ -1895,7 +1927,7 @@
    "downloads": 1015,
    "likes": 105,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 59,
+   "rank": 60,
    "rank_ub": 39,
    "record": {
     "fit32": false,
@@ -1906,9 +1938,9 @@
   {
    "model": "chatglm2-6b",
    "date": "2023-06-24",
-   "eci": 74.85,
-   "lo": 59.84,
-   "hi": 87.67,
+   "eci": 74.36,
+   "lo": 58.26,
+   "hi": 87.51,
    "org": "Zhipu AI",
    "open": true,
    "access": "Unknown",
@@ -1927,7 +1959,7 @@
    "downloads": 253855,
    "likes": 2059,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 60,
+   "rank": 61,
    "rank_ub": 41,
    "record": {
     "fit32": false,
@@ -1938,8 +1970,8 @@
   {
    "model": "MPT-7B",
    "date": "2023-05-05",
-   "eci": 74.62,
-   "lo": 60.5,
+   "eci": 74.13,
+   "lo": 59.61,
    "hi": 86.75,
    "org": "MosaicML",
    "open": true,
@@ -1959,8 +1991,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 61,
-   "rank_ub": 42,
+   "rank": 62,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -1970,9 +2002,9 @@
   {
    "model": "Falcon-7B",
    "date": "2023-04-24",
-   "eci": 74.37,
-   "lo": 60.46,
-   "hi": 86.53,
+   "eci": 73.77,
+   "lo": 58.87,
+   "hi": 86.45,
    "org": "Technology Innovation Institute",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -1991,8 +2023,8 @@
    "downloads": 131154,
    "likes": 1108,
    "note": "",
-   "rank": 62,
-   "rank_ub": 42,
+   "rank": 63,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2002,9 +2034,9 @@
   {
    "model": "StarCoder 2 7B",
    "date": "2024-02-20",
-   "eci": 73.62,
-   "lo": 56.69,
-   "hi": 87.7,
+   "eci": 73.16,
+   "lo": 56.34,
+   "hi": 86.87,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -2023,8 +2055,8 @@
    "downloads": 13298,
    "likes": 227,
    "note": "",
-   "rank": 63,
-   "rank_ub": 41,
+   "rank": 64,
+   "rank_ub": 42,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2034,9 +2066,9 @@
   {
    "model": "XGen-7B",
    "date": "2023-06-27",
-   "eci": 71.48,
-   "lo": 56.02,
-   "hi": 84.77,
+   "eci": 71.0,
+   "lo": 53.49,
+   "hi": 84.92,
    "org": "Salesforce",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -2055,8 +2087,8 @@
    "downloads": 1310,
    "likes": 317,
    "note": "",
-   "rank": 64,
-   "rank_ub": 44,
+   "rank": 65,
+   "rank_ub": 43,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2066,9 +2098,9 @@
   {
    "model": "Phi-1.5",
    "date": "2023-09-11",
-   "eci": 69.67,
-   "lo": 53.0,
-   "hi": 84.23,
+   "eci": 69.15,
+   "lo": 50.68,
+   "hi": 83.78,
    "org": "Microsoft",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -2087,8 +2119,8 @@
    "downloads": 74760,
    "likes": 1365,
    "note": "",
-   "rank": 65,
-   "rank_ub": 44,
+   "rank": 66,
+   "rank_ub": 46,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2098,9 +2130,9 @@
   {
    "model": "Qwen2.5-Coder-0.5B",
    "date": "2024-09-18",
-   "eci": 69.17,
-   "lo": 50.98,
-   "hi": 84.42,
+   "eci": 68.75,
+   "lo": 49.37,
+   "hi": 84.44,
    "org": "Alibaba",
    "open": true,
    "access": "Unknown",
@@ -2119,8 +2151,8 @@
    "downloads": 59455,
    "likes": 92,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 66,
-   "rank_ub": 44,
+   "rank": 67,
+   "rank_ub": 45,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2130,9 +2162,9 @@
   {
    "model": "DeepSeek Coder 6.7B",
    "date": "2023-11-02",
-   "eci": 68.74,
-   "lo": 50.78,
-   "hi": 83.92,
+   "eci": 68.25,
+   "lo": 49.87,
+   "hi": 83.26,
    "org": "DeepSeek,Peking University",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -2151,8 +2183,8 @@
    "downloads": 34012,
    "likes": 129,
    "note": "",
-   "rank": 67,
-   "rank_ub": 45,
+   "rank": 68,
+   "rank_ub": 46,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2162,9 +2194,9 @@
   {
    "model": "StarCoder 2 3B",
    "date": "2024-02-22",
-   "eci": 67.82,
-   "lo": 50.37,
-   "hi": 83.06,
+   "eci": 67.46,
+   "lo": 49.1,
+   "hi": 82.68,
    "org": "Hugging Face,ServiceNow,Nvidia,BigCode",
    "open": true,
    "access": "Open weights (restricted use)",
@@ -2183,8 +2215,8 @@
    "downloads": 30185,
    "likes": 230,
    "note": "",
-   "rank": 68,
-   "rank_ub": 45,
+   "rank": 69,
+   "rank_ub": 46,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2194,9 +2226,9 @@
   {
    "model": "open_llama_7b",
    "date": "2023-06-07",
-   "eci": 65.74,
-   "lo": 48.62,
-   "hi": 80.56,
+   "eci": 65.05,
+   "lo": 46.48,
+   "hi": 79.92,
    "org": "OpenLM Research",
    "open": true,
    "access": "Unknown",
@@ -2215,8 +2247,8 @@
    "downloads": 3287,
    "likes": 139,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 69,
-   "rank_ub": 47,
+   "rank": 70,
+   "rank_ub": 48,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2226,9 +2258,9 @@
   {
    "model": "Qwen-1_8B",
    "date": "2023-11-30",
-   "eci": 61.22,
-   "lo": 42.51,
-   "hi": 76.85,
+   "eci": 60.55,
+   "lo": 40.69,
+   "hi": 76.79,
    "org": "Alibaba",
    "open": true,
    "access": "Unknown",
@@ -2247,7 +2279,7 @@
    "downloads": 1726,
    "likes": 76,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 70,
+   "rank": 71,
    "rank_ub": 49,
    "record": {
     "fit32": false,
@@ -2258,9 +2290,9 @@
   {
    "model": "RedPajama-INCITE-7B-Base",
    "date": "2023-05-04",
-   "eci": 59.22,
-   "lo": 40.4,
-   "hi": 75.53,
+   "eci": 58.72,
+   "lo": 38.54,
+   "hi": 75.16,
    "org": "Together AI",
    "open": true,
    "access": "Unknown",
@@ -2279,8 +2311,8 @@
    "downloads": 1555,
    "likes": 93,
    "note": "Epoch lists access as Unknown; weights are on Hugging Face",
-   "rank": 71,
-   "rank_ub": 49,
+   "rank": 72,
+   "rank_ub": 50,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2290,9 +2322,9 @@
   {
    "model": "Dolly 2.0-12b",
    "date": "2023-04-11",
-   "eci": 57.09,
-   "lo": 37.17,
-   "hi": 74.28,
+   "eci": 56.64,
+   "lo": 36.48,
+   "hi": 73.84,
    "org": "Databricks",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -2311,8 +2343,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 72,
-   "rank_ub": 50,
+   "rank": 73,
+   "rank_ub": 52,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2322,9 +2354,9 @@
   {
    "model": "Cerebras-GPT-13B",
    "date": "2023-03-20",
-   "eci": 50.63,
-   "lo": 29.26,
-   "hi": 69.35,
+   "eci": 49.95,
+   "lo": 27.16,
+   "hi": 68.66,
    "org": "Cerebras Systems",
    "open": true,
    "access": "Open weights (unrestricted)",
@@ -2343,8 +2375,8 @@
    "downloads": null,
    "likes": null,
    "note": "",
-   "rank": 73,
-   "rank_ub": 55,
+   "rank": 74,
+   "rank_ub": 56,
    "record": {
     "fit32": false,
     "anthropic": false
@@ -2355,37 +2387,37 @@
  "frontier_steps": [
   {
    "date": "2023-02-24",
-   "eci": 101.98,
+   "eci": 101.83,
    "model": "LLaMA-65B",
    "org": "Meta AI"
   },
   {
    "date": "2023-03-14",
-   "eci": 121.6,
+   "eci": 121.57,
    "model": "GPT-4 (Mar 2023)",
    "org": "OpenAI"
   },
   {
    "date": "2024-01-25",
-   "eci": 124.87,
+   "eci": 124.84,
    "model": "GPT-4 Turbo (Nov 2023)",
    "org": "OpenAI"
   },
   {
    "date": "2024-02-29",
-   "eci": 125.71,
+   "eci": 125.68,
    "model": "Claude 3 Opus",
    "org": "Anthropic"
   },
   {
    "date": "2024-04-09",
-   "eci": 125.95,
+   "eci": 125.9,
    "model": "GPT-4 Turbo (Apr 2024)",
    "org": "OpenAI"
   },
   {
    "date": "2024-05-13",
-   "eci": 128.14,
+   "eci": 128.13,
    "model": "GPT-4o (May 2024)",
    "org": "OpenAI"
   },
@@ -2397,31 +2429,31 @@
   },
   {
    "date": "2024-09-12",
-   "eci": 135.34,
+   "eci": 135.43,
    "model": "o1-mini",
    "org": "OpenAI"
   },
   {
    "date": "2024-12-17",
-   "eci": 141.24,
+   "eci": 141.27,
    "model": "o1",
    "org": "OpenAI"
   },
   {
    "date": "2025-03-31",
-   "eci": 144.07,
+   "eci": 144.09,
    "model": "Gemini 2.5 Pro (Mar 2025)",
    "org": "Google DeepMind"
   },
   {
    "date": "2025-04-16",
-   "eci": 147.04,
+   "eci": 147.01,
    "model": "o3",
    "org": "OpenAI"
   },
   {
    "date": "2025-06-10",
-   "eci": 147.42,
+   "eci": 147.38,
    "model": "o3-pro",
    "org": "OpenAI"
   },
@@ -2433,7 +2465,7 @@
   },
   {
    "date": "2025-10-07",
-   "eci": 151.38,
+   "eci": 151.34,
    "model": "GPT-5 Pro",
    "org": "OpenAI"
   },
@@ -2445,64 +2477,64 @@
   },
   {
    "date": "2025-12-11",
-   "eci": 157.27,
+   "eci": 157.36,
    "model": "GPT-5.2 Pro",
    "org": "OpenAI"
   },
   {
    "date": "2026-03-05",
-   "eci": 160.15,
+   "eci": 160.32,
    "model": "GPT-5.4 Pro",
    "org": "OpenAI"
   },
   {
    "date": "2026-04-23",
-   "eci": 162.59,
+   "eci": 162.83,
    "model": "GPT-5.5 Pro",
    "org": "OpenAI"
   },
   {
    "date": "2026-06-09",
-   "eci": 163.68,
+   "eci": 164.02,
    "model": "Claude Fable 5",
    "org": "Anthropic"
   },
   {
    "date": "2026-07-24",
-   "eci": 164.11,
+   "eci": 164.4,
    "model": "Claude Opus 5",
    "org": "Anthropic"
   },
   {
    "date": "2026-09-01",
-   "eci": 166.05,
+   "eci": 166.36,
    "model": "Claude Fable 5.1",
    "org": "Anthropic"
   },
   {
    "date": "2026-09-03",
-   "eci": 168.71,
+   "eci": 169.14,
    "model": "GPT-6 Astra",
    "org": "OpenAI"
   },
   {
    "date": "2026-11-09",
-   "eci": 172.06,
+   "eci": 172.51,
    "model": "Claude Fable 5.2",
    "org": "Anthropic"
   },
   {
    "date": "2026-12-11",
-   "eci": 175.08,
+   "eci": 174.7,
    "model": "GPT-6.3 Astra",
    "org": "OpenAI"
   }
  ],
  "frontier_fit": {
-  "slope_per_year": 16.97,
-  "r2": 0.993,
-  "a": -34227.99517187342,
-  "b": 16.971794029555337
+  "slope_per_year": 17.07,
+  "r2": 0.994,
+  "a": -34423.29314531974,
+  "b": 17.06825140424504
  },
  "thresholds": [
   {
@@ -2514,7 +2546,7 @@
    "source": "https://www.anthropic.com/research/self-replicating-ai",
    "value": 153.1,
    "lo": 151.49,
-   "hi": 154.88,
+   "hi": 154.82,
    "ref_model": "GLM-5.2",
    "ref_date": "2026-06-16",
    "ref_params_b": 744.0
@@ -2523,7 +2555,7 @@
    "key": "frontier",
    "label": "Today's SOTA",
    "short": "today's SOTA",
-   "value": 175.08,
+   "value": 174.7,
    "ref_model": "GPT-6.3 Astra",
    "ref_date": "2026-12-11",
    "ref_params_b": null
@@ -2533,10 +2565,10 @@
    "days": 365,
    "label": "SOTA one year ago",
    "short": "SOTA of a year ago",
-   "value": 157.27,
+   "value": 157.36,
    "ref_model": "GPT-5.2 Pro",
    "ref_date": "2025-12-11",
-   "as_of": "2025-12-17",
+   "as_of": "2025-12-18",
    "ref_params_b": null
   }
  ],
@@ -2557,28 +2589,28 @@
   {
    "model": "LLaMA-65B",
    "params_b": 65.2,
-   "eci": 101.98,
+   "eci": 101.83,
    "date": "2023-02-24",
    "org": "Meta AI"
   },
   {
    "model": "Llama 2-70B",
    "params_b": 70.0,
-   "eci": 106.07,
+   "eci": 105.96,
    "date": "2023-07-18",
    "org": "Meta AI"
   },
   {
    "model": "Stable Beluga 2",
    "params_b": 70.0,
-   "eci": 109.86,
+   "eci": 109.61,
    "date": "2023-07-20",
    "org": "Stability AI"
   },
   {
    "model": "Falcon-180B",
    "params_b": 180.0,
-   "eci": 107.36,
+   "eci": 107.18,
    "date": "2023-09-06",
    "org": "Technology Innovation Institute"
   },
@@ -2592,252 +2624,252 @@
   {
    "model": "Llama 3-70B",
    "params_b": 70.0,
-   "eci": 121.56,
+   "eci": 121.51,
    "date": "2024-04-18",
    "org": "Meta AI"
   },
   {
    "model": "DeepSeek-V2 (MoE-236B, May 2024)",
    "params_b": 235.74,
-   "eci": 120.96,
+   "eci": 120.85,
    "date": "2024-05-07",
    "org": "DeepSeek"
   },
   {
    "model": "Qwen2-72B",
    "params_b": 72.71,
-   "eci": 122.51,
+   "eci": 122.5,
    "date": "2024-06-07",
    "org": "Alibaba"
   },
   {
    "model": "Llama 3.1-405B",
    "params_b": 405.0,
-   "eci": 127.97,
+   "eci": 127.92,
    "date": "2024-07-23",
    "org": "Meta AI"
   },
   {
    "model": "Llama 3.1-70B",
    "params_b": 70.0,
-   "eci": 124.81,
+   "eci": 124.76,
    "date": "2024-07-23",
    "org": "Meta AI"
   },
   {
    "model": "Mistral Large 2 (Jul 2024)",
    "params_b": 122.61,
-   "eci": 126.54,
+   "eci": 126.53,
    "date": "2024-07-24",
    "org": "Mistral AI"
   },
   {
    "model": "Qwen2.5-72B",
    "params_b": 72.7,
-   "eci": 127.33,
+   "eci": 127.32,
    "date": "2024-09-19",
    "org": "Alibaba"
   },
   {
    "model": "Llama 3.2 90B",
    "params_b": 88.6,
-   "eci": 123.0,
+   "eci": 123.03,
    "date": "2024-09-24",
    "org": "Meta AI"
   },
   {
    "model": "Llama 3.3 70B",
    "params_b": 70.0,
-   "eci": 126.27,
+   "eci": 126.28,
    "date": "2024-12-06",
    "org": "Meta AI"
   },
   {
    "model": "DeepSeek-V3",
    "params_b": 671.0,
-   "eci": 131.67,
+   "eci": 131.69,
    "date": "2024-12-26",
    "org": "DeepSeek"
   },
   {
    "model": "DeepSeek-R1",
    "params_b": 671.0,
-   "eci": 138.63,
+   "eci": 138.72,
    "date": "2025-01-20",
    "org": "DeepSeek"
   },
   {
    "model": "DeepSeek-V3 (Mar 2025)",
    "params_b": 671.0,
-   "eci": 135.34,
+   "eci": 135.33,
    "date": "2025-03-24",
    "org": "DeepSeek"
   },
   {
    "model": "Llama 4 Scout",
    "params_b": 109.0,
-   "eci": 127.82,
+   "eci": 127.99,
    "date": "2025-04-05",
    "org": "Meta AI"
   },
   {
    "model": "Llama 4 Maverick",
    "params_b": 400.0,
-   "eci": 132.33,
+   "eci": 132.44,
    "date": "2025-04-06",
    "org": "Meta AI"
   },
   {
    "model": "Qwen3-235B-A22B",
    "params_b": 235.0,
-   "eci": 138.45,
+   "eci": 138.44,
    "date": "2025-04-28",
    "org": "Alibaba"
   },
   {
    "model": "DeepSeek-R1 (May 2025)",
    "params_b": 671.0,
-   "eci": 140.75,
+   "eci": 140.84,
    "date": "2025-05-28",
    "org": "DeepSeek"
   },
   {
    "model": "Kimi K2 (Jul 2025)",
    "params_b": 1026.41,
-   "eci": 141.19,
+   "eci": 141.24,
    "date": "2025-07-12",
    "org": "Moonshot"
   },
   {
    "model": "Qwen3-235B-A22B-Thinking (Jul 2025)",
    "params_b": 235.09,
-   "eci": 143.35,
+   "eci": 143.37,
    "date": "2025-07-25",
    "org": "Alibaba"
   },
   {
    "model": "Qwen3-235B-A22B-Instruct (Jul 2025)",
    "params_b": 235.09,
-   "eci": 138.05,
+   "eci": 138.2,
    "date": "2025-07-25",
    "org": "Alibaba"
   },
   {
    "model": "gpt-oss-120b",
    "params_b": 116.83,
-   "eci": 140.29,
+   "eci": 140.32,
    "date": "2025-08-05",
    "org": "OpenAI"
   },
   {
    "model": "DeepSeek-V3.1",
    "params_b": 671.0,
-   "eci": 140.9,
+   "eci": 140.86,
    "date": "2025-08-21",
    "org": "DeepSeek"
   },
   {
    "model": "DeepSeek-V3.2-Exp",
    "params_b": 671.0,
-   "eci": 144.43,
+   "eci": 144.47,
    "date": "2025-09-29",
    "org": "DeepSeek"
   },
   {
    "model": "Kimi K2 Thinking",
    "params_b": 1000.0,
-   "eci": 145.52,
+   "eci": 145.54,
    "date": "2025-11-06",
    "org": "Moonshot"
   },
   {
    "model": "DeepSeek-V3.2",
    "params_b": 671.0,
-   "eci": 146.25,
+   "eci": 146.23,
    "date": "2025-12-01",
    "org": "DeepSeek"
   },
   {
    "model": "GLM-4.7",
    "params_b": 358.0,
-   "eci": 143.42,
+   "eci": 143.44,
    "date": "2025-12-22",
    "org": "Z.ai (Zhipu AI)"
   },
   {
    "model": "Kimi K2.5",
    "params_b": 1040.0,
-   "eci": 148.8,
+   "eci": 148.77,
    "date": "2026-01-27",
    "org": "Moonshot"
   },
   {
    "model": "GLM-5",
    "params_b": 744.0,
-   "eci": 146.48,
+   "eci": 146.5,
    "date": "2026-02-11",
    "org": "Z.ai (Zhipu AI)"
   },
   {
    "model": "Qwen3.5 397B-A17B",
    "params_b": 397.0,
-   "eci": 147.89,
+   "eci": 147.9,
    "date": "2026-02-13",
    "org": "Alibaba"
   },
   {
    "model": "GLM-5.1",
    "params_b": 754.0,
-   "eci": 150.67,
+   "eci": 150.7,
    "date": "2026-04-07",
    "org": "Z.ai (Zhipu AI)"
   },
   {
    "model": "Kimi K2.6",
    "params_b": 1040.0,
-   "eci": 151.85,
+   "eci": 151.91,
    "date": "2026-04-20",
    "org": "Moonshot"
   },
   {
    "model": "DeepSeek-V4-Pro",
    "params_b": 1600.0,
-   "eci": 150.2,
+   "eci": 150.22,
    "date": "2026-04-24",
    "org": "DeepSeek"
   },
   {
    "model": "DeepSeek-V4-Flash",
    "params_b": 284.0,
-   "eci": 146.79,
+   "eci": 146.89,
    "date": "2026-04-24",
    "org": "DeepSeek"
   },
   {
    "model": "Mistral Medium 3.5",
    "params_b": 128.0,
-   "eci": 140.27,
+   "eci": 140.23,
    "date": "2026-04-28",
    "org": "Mistral AI"
   },
   {
    "model": "MiniMax-M3",
    "params_b": 428.0,
-   "eci": 148.82,
+   "eci": 148.87,
    "date": "2026-06-01",
    "org": "MiniMax"
   },
   {
    "model": "Nemotron 3 Ultra",
    "params_b": 550.0,
-   "eci": 147.32,
+   "eci": 147.31,
    "date": "2026-06-04",
    "org": "Nvidia"
   },
   {
    "model": "Kimi K2.7 Code",
    "params_b": 1040.0,
-   "eci": 151.18,
+   "eci": 151.2,
    "date": "2026-06-12",
    "org": "Moonshot"
   },
@@ -2851,121 +2883,128 @@
   {
    "model": "Inkling-Small",
    "params_b": 276.0,
-   "eci": 150.73,
+   "eci": 150.68,
    "date": "2026-07-15",
    "org": "Thinking Machines"
   },
   {
    "model": "Inkling",
    "params_b": 975.0,
-   "eci": 148.46,
+   "eci": 148.41,
    "date": "2026-07-15",
    "org": "Thinking Machines"
   },
   {
    "model": "Kimi K3",
    "params_b": 2800.0,
-   "eci": 158.38,
+   "eci": 158.48,
    "date": "2026-07-16",
    "org": "Moonshot"
   },
   {
    "model": "DeepSeek V4 Flash 0731",
    "params_b": 284.0,
-   "eci": 154.32,
+   "eci": 154.34,
    "date": "2026-07-31",
    "org": "DeepSeek"
   },
   {
    "model": "DeepSeek V4 Pro 0813",
    "params_b": 1600.0,
-   "eci": 155.84,
+   "eci": 155.89,
    "date": "2026-08-13",
    "org": "DeepSeek"
   },
   {
    "model": "GLM-5.3",
    "params_b": 744.0,
-   "eci": 156.97,
+   "eci": 157.06,
    "date": "2026-08-14",
    "org": "Z.ai (Zhipu AI)"
   },
   {
    "model": "GLM-5.3-Flash",
    "params_b": 320.0,
-   "eci": 153.64,
+   "eci": 153.66,
    "date": "2026-08-20",
    "org": "Z.ai (Zhipu AI)"
   },
   {
    "model": "DeepSeek V4.1 Flash",
    "params_b": 552.0,
-   "eci": 156.82,
+   "eci": 156.9,
    "date": "2026-09-09",
    "org": "DeepSeek"
   },
   {
    "model": "Beam 1.0",
    "params_b": 501.0,
-   "eci": 151.15,
+   "eci": 151.0,
    "date": "2026-10-05",
    "org": "Reflection"
   },
   {
    "model": "Mistral Large 4 Preview",
    "params_b": 1000.0,
-   "eci": 152.98,
+   "eci": 153.01,
    "date": "2026-10-06",
    "org": "Mistral AI"
   },
   {
    "model": "Muse Spark Open",
    "params_b": 816.0,
-   "eci": 155.56,
+   "eci": 155.57,
    "date": "2026-10-15",
    "org": "Meta AI"
   },
   {
    "model": "DeepSeek V4.1 Flash 1017",
    "params_b": 552.0,
-   "eci": 158.89,
+   "eci": 159.03,
    "date": "2026-10-17",
    "org": "DeepSeek"
   },
   {
    "model": "Kimi K3.1 Pro",
    "params_b": 2800.0,
-   "eci": 160.9,
+   "eci": 161.1,
    "date": "2026-10-23",
    "org": "Moonshot"
   },
   {
    "model": "Mistral Large 4",
    "params_b": 1050.0,
-   "eci": 154.91,
+   "eci": 154.98,
    "date": "2026-10-29",
    "org": "Mistral AI"
   },
   {
    "model": "Tencent Hy4",
    "params_b": 771.23,
-   "eci": 160.57,
+   "eci": 160.77,
    "date": "2026-11-04",
    "org": "Tencent"
   },
   {
    "model": "Inkling 2 Small",
    "params_b": 594.0,
-   "eci": 158.87,
+   "eci": 159.02,
    "date": "2026-11-05",
    "org": "Thinking Machines"
   },
   {
    "model": "Amazon Ergo",
    "params_b": 1105.6,
-   "eci": 157.71,
+   "eci": 157.17,
    "date": "2026-12-01",
    "org": "Amazon"
+  },
+  {
+   "model": "Mistral 5 Flash Preview",
+   "params_b": 422.1,
+   "eci": 160.37,
+   "date": "2026-12-17",
+   "org": "Mistral AI,Nvidia"
   }
  ],
  "fits": {
@@ -2974,47 +3013,47 @@
    "window": "since2023",
    "start": "2023-07-01",
    "points": 16,
-   "slope_per_year": 16.25,
-   "r2": 0.955,
-   "a": -32785.10323401835,
-   "b": 16.252663853776905,
+   "slope_per_year": 16.71,
+   "r2": 0.957,
+   "a": -33711.20013000673,
+   "b": 16.709870042848074,
    "n": 16,
-   "xm": 2025.1149922337001,
-   "sxx": 17.822035470245865,
-   "s": 3.9852861972388474,
+   "xm": 2025.041826671158,
+   "sxx": 20.04771830012849,
+   "s": 4.24372111488954,
    "t": 1.761,
-   "trend_today": 158.38,
+   "trend_today": 159.07,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
-    "eci": 151.55,
+    "eci": 151.51,
     "date": "2026-11-20"
    },
    "thresholds": {
     "selfrep": {
-     "gap": 1.55,
+     "gap": 1.59,
      "trend": {
-      "date": "2026-08-20",
-      "early": "2026-03-06",
-      "late": "2027-02-15"
+      "date": "2026-08-10",
+      "early": "2026-02-18",
+      "late": "2027-02-10"
      },
      "crossed_by": null
     },
     "frontier": {
-     "gap": 23.53,
+     "gap": 23.19,
      "trend": {
-      "date": "2027-12-27",
-      "early": "2027-06-25",
-      "late": "2028-07-22"
+      "date": "2027-11-25",
+      "early": "2027-05-20",
+      "late": "2028-06-22"
      },
      "crossed_by": null
     },
     "frontier1y": {
-     "gap": 5.72,
+     "gap": 5.85,
      "trend": {
-      "date": "2026-11-22",
-      "early": "2026-06-05",
-      "late": "2027-05-24"
+      "date": "2026-11-11",
+      "early": "2026-05-20",
+      "late": "2027-05-18"
      },
      "crossed_by": null
     }
@@ -3023,49 +3062,49 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-12-17",
+   "start": "2024-12-18",
    "points": 8,
-   "slope_per_year": 9.76,
-   "r2": 0.972,
-   "a": -19638.054983131562,
-   "b": 9.763966856221607,
+   "slope_per_year": 9.71,
+   "r2": 0.973,
+   "a": -19521.41428206209,
+   "b": 9.706407019182036,
    "n": 8,
    "xm": 2026.0342465753424,
    "sxx": 2.653105648339101,
-   "s": 1.0924003482578024,
+   "s": 1.066356511813185,
    "t": 1.943,
    "trend_today": 153.1,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
-    "eci": 151.55,
+    "eci": 151.51,
     "date": "2026-11-20"
    },
    "thresholds": {
     "selfrep": {
-     "gap": 1.55,
+     "gap": 1.59,
      "trend": {
-      "date": "2026-12-17",
-      "early": "2026-09-17",
+      "date": "2026-12-18",
+      "early": "2026-09-20",
       "late": "2027-03-29"
      },
      "crossed_by": null
     },
     "frontier": {
-     "gap": 23.53,
+     "gap": 23.19,
      "trend": {
-      "date": "2029-03-18",
-      "early": "2028-10-11",
-      "late": "2029-10-04"
+      "date": "2029-03-10",
+      "early": "2028-10-06",
+      "late": "2029-09-21"
      },
      "crossed_by": null
     },
     "frontier1y": {
-     "gap": 5.72,
+     "gap": 5.85,
      "trend": {
-      "date": "2027-05-22",
-      "early": "2027-02-11",
-      "late": "2027-09-16"
+      "date": "2027-05-27",
+      "early": "2027-02-18",
+      "late": "2027-09-20"
      },
      "crossed_by": null
     }
@@ -3076,47 +3115,47 @@
    "window": "since2023",
    "start": "2023-07-01",
    "points": 17,
-   "slope_per_year": 17.14,
-   "r2": 0.963,
-   "a": -34574.178454053574,
-   "b": 17.135177826577213,
+   "slope_per_year": 17.21,
+   "r2": 0.962,
+   "a": -34730.45537195655,
+   "b": 17.212316062115953,
    "n": 17,
    "xm": 2025.0181842600055,
    "sxx": 20.26230681107554,
-   "s": 3.928443528492935,
+   "s": 3.9928002076241467,
    "t": 1.753,
-   "trend_today": 158.12,
+   "trend_today": 158.25,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
-    "eci": 151.55,
+    "eci": 151.51,
     "date": "2026-11-20"
    },
    "thresholds": {
     "selfrep": {
-     "gap": 1.55,
+     "gap": 1.59,
      "trend": {
-      "date": "2026-09-01",
-      "early": "2026-03-29",
-      "late": "2027-02-14"
+      "date": "2026-08-31",
+      "early": "2026-03-26",
+      "late": "2027-02-15"
      },
      "crossed_by": null
     },
     "frontier": {
-     "gap": 23.53,
+     "gap": 23.19,
      "trend": {
-      "date": "2027-12-13",
-      "early": "2027-06-25",
-      "late": "2028-06-19"
+      "date": "2027-12-02",
+      "early": "2027-06-12",
+      "late": "2028-06-09"
      },
      "crossed_by": null
     },
     "frontier1y": {
-     "gap": 5.72,
+     "gap": 5.85,
      "trend": {
       "date": "2026-11-29",
-      "early": "2026-06-24",
-      "late": "2027-05-17"
+      "early": "2026-06-22",
+      "late": "2027-05-20"
      },
      "crossed_by": null
     }
@@ -3125,49 +3164,49 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-12-17",
+   "start": "2024-12-18",
    "points": 8,
-   "slope_per_year": 11.6,
+   "slope_per_year": 11.54,
    "r2": 0.9,
-   "a": -23360.242704704957,
-   "b": 11.600458242702588,
+   "a": -23237.277448995716,
+   "b": 11.539774232213372,
    "n": 8,
    "xm": 2026.0527397260273,
    "sxx": 2.4173053105644837,
-   "s": 2.4475922853696805,
+   "s": 2.4371283437264863,
    "t": 1.943,
-   "trend_today": 153.41,
+   "trend_today": 153.4,
    "best": {
     "id": "inkling-2-mini",
     "name": "Inkling 2 Mini",
-    "eci": 151.55,
+    "eci": 151.51,
     "date": "2026-11-20"
    },
    "thresholds": {
     "selfrep": {
-     "gap": 1.55,
+     "gap": 1.59,
      "trend": {
-      "date": "2026-12-07",
-      "early": "2026-06-26",
-      "late": "2027-07-07"
+      "date": "2026-12-08",
+      "early": "2026-06-27",
+      "late": "2027-07-09"
      },
      "crossed_by": null
     },
     "frontier": {
-     "gap": 23.53,
+     "gap": 23.19,
      "trend": {
-      "date": "2028-10-30",
-      "early": "2028-02-17",
-      "late": "2029-12-10"
+      "date": "2028-10-22",
+      "early": "2028-02-11",
+      "late": "2029-12-01"
      },
      "crossed_by": null
     },
     "frontier1y": {
-     "gap": 5.72,
+     "gap": 5.85,
      "trend": {
-      "date": "2027-04-17",
-      "early": "2026-10-25",
-      "late": "2027-12-16"
+      "date": "2027-04-22",
+      "early": "2026-10-29",
+      "late": "2027-12-22"
      },
      "crossed_by": null
     }
@@ -3181,171 +3220,7 @@
      "id": "llama-33b",
      "name": "LLaMA-33B",
      "date": "2023-02-24",
-     "eci": 97.07,
-     "frontier_model": "LLaMA-65B",
-     "frontier_date": "2023-02-24",
-     "lag_months": 0.0
-    },
-    {
-     "id": "internlm-20b",
-     "name": "InternLM-20B",
-     "date": "2023-09-18",
-     "eci": 99.42,
-     "frontier_model": "LLaMA-65B",
-     "frontier_date": "2023-02-24",
-     "lag_months": 6.8
-    },
-    {
-     "id": "qwen-14b",
-     "name": "Qwen-14B",
-     "date": "2023-09-24",
-     "eci": 102.25,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 6.4
-    },
-    {
-     "id": "mistral-7b",
-     "name": "Mistral 7B",
-     "date": "2023-09-27",
-     "eci": 103.29,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 6.5
-    },
-    {
-     "id": "mixtral-8x7b",
-     "name": "Mixtral 8x7B",
-     "date": "2023-12-11",
-     "eci": 113.41,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 8.9
-    },
-    {
-     "id": "phi-3-small",
-     "name": "Phi-3-small",
-     "date": "2024-04-23",
-     "eci": 116.39,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 13.3
-    },
-    {
-     "id": "gemma-2-27b",
-     "name": "Gemma 2 27B",
-     "date": "2024-06-24",
-     "eci": 118.84,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 15.4
-    },
-    {
-     "id": "qwen2-5-coder-32b",
-     "name": "Qwen2.5-Coder-32B",
-     "date": "2024-09-18",
-     "eci": 118.99,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 18.2
-    },
-    {
-     "id": "phi-4",
-     "name": "Phi-4",
-     "date": "2024-12-12",
-     "eci": 129.36,
-     "frontier_model": "Claude 3.5 Sonnet",
-     "frontier_date": "2024-06-20",
-     "lag_months": 5.7
-    },
-    {
-     "id": "qwq-32b",
-     "name": "QwQ-32B",
-     "date": "2025-03-05",
-     "eci": 136.64,
-     "frontier_model": "o1",
-     "frontier_date": "2024-12-17",
-     "lag_months": 2.6
-    },
-    {
-     "id": "qwen3-32b",
-     "name": "Qwen3-32B",
-     "date": "2025-04-29",
-     "eci": 137.02,
-     "frontier_model": "o1",
-     "frontier_date": "2024-12-17",
-     "lag_months": 4.4
-    },
-    {
-     "id": "qwen3-30b-a3b-thinking-2507",
-     "name": "Qwen3-30B-A3B-Thinking-2507",
-     "date": "2025-07-30",
-     "eci": 138.53,
-     "frontier_model": "o1",
-     "frontier_date": "2024-12-17",
-     "lag_months": 7.4
-    },
-    {
-     "id": "qwen3-5-35b-a3b",
-     "name": "Qwen3.5-35B-A3B",
-     "date": "2026-02-24",
-     "eci": 144.06,
-     "frontier_model": "Gemini 2.5 Pro (Mar 2025)",
-     "frontier_date": "2025-03-31",
-     "lag_months": 10.8
-    },
-    {
-     "id": "gemma-4-31b",
-     "name": "Gemma 4 31B",
-     "date": "2026-04-02",
-     "eci": 146.47,
-     "frontier_model": "o3",
-     "frontier_date": "2025-04-16",
-     "lag_months": 11.5
-    },
-    {
-     "id": "qwen3-6-27b",
-     "name": "Qwen3.6-27B",
-     "date": "2026-04-22",
-     "eci": 146.85,
-     "frontier_model": "o3",
-     "frontier_date": "2025-04-16",
-     "lag_months": 12.2
-    },
-    {
-     "id": "qwen3-8-27b",
-     "name": "Qwen3.8-27B",
-     "date": "2026-08-14",
-     "eci": 151.49,
-     "frontier_model": "Gemini 3 Pro",
-     "frontier_date": "2025-11-18",
-     "lag_months": 8.8
-    },
-    {
-     "id": "inkling-2-mini",
-     "name": "Inkling 2 Mini",
-     "date": "2026-11-20",
-     "eci": 151.55,
-     "frontier_model": "Gemini 3 Pro",
-     "frontier_date": "2025-11-18",
-     "lag_months": 12.1
-    }
-   ],
-   "now": {
-    "name": "Inkling 2 Mini",
-    "eci": 151.55,
-    "frontier_model": "Gemini 3 Pro",
-    "frontier_date": "2025-11-18",
-    "months": 12.9
-   }
-  },
-  "anthropic": {
-   "records": [
-    {
-     "id": "llama-13b",
-     "name": "LLaMA-13B",
-     "date": "2023-02-24",
-     "eci": 86.12,
+     "eci": 96.81,
      "frontier_model": "LLaMA-65B",
      "frontier_date": "2023-02-24",
      "lag_months": 0.0
@@ -3354,7 +3229,7 @@
      "id": "llama-2-13b",
      "name": "Llama 2 13B",
      "date": "2023-07-18",
-     "eci": 97.02,
+     "eci": 96.82,
      "frontier_model": "LLaMA-65B",
      "frontier_date": "2023-02-24",
      "lag_months": 4.7
@@ -3363,7 +3238,7 @@
      "id": "internlm-20b",
      "name": "InternLM-20B",
      "date": "2023-09-18",
-     "eci": 99.42,
+     "eci": 99.28,
      "frontier_model": "LLaMA-65B",
      "frontier_date": "2023-02-24",
      "lag_months": 6.8
@@ -3372,7 +3247,7 @@
      "id": "qwen-14b",
      "name": "Qwen-14B",
      "date": "2023-09-24",
-     "eci": 102.25,
+     "eci": 102.04,
      "frontier_model": "GPT-4 (Mar 2023)",
      "frontier_date": "2023-03-14",
      "lag_months": 6.4
@@ -3381,34 +3256,25 @@
      "id": "mistral-7b",
      "name": "Mistral 7B",
      "date": "2023-09-27",
-     "eci": 103.29,
+     "eci": 102.94,
      "frontier_model": "GPT-4 (Mar 2023)",
      "frontier_date": "2023-03-14",
      "lag_months": 6.5
     },
     {
-     "id": "gemma-7b",
-     "name": "Gemma 7B",
-     "date": "2024-02-21",
-     "eci": 103.68,
+     "id": "mixtral-8x7b",
+     "name": "Mixtral 8x7B",
+     "date": "2023-12-11",
+     "eci": 113.33,
      "frontier_model": "GPT-4 (Mar 2023)",
      "frontier_date": "2023-03-14",
-     "lag_months": 11.3
-    },
-    {
-     "id": "llama-3-8b",
-     "name": "Llama 3 8B",
-     "date": "2024-04-18",
-     "eci": 109.33,
-     "frontier_model": "GPT-4 (Mar 2023)",
-     "frontier_date": "2023-03-14",
-     "lag_months": 13.2
+     "lag_months": 8.9
     },
     {
      "id": "phi-3-small",
      "name": "Phi-3-small",
      "date": "2024-04-23",
-     "eci": 116.39,
+     "eci": 116.34,
      "frontier_model": "GPT-4 (Mar 2023)",
      "frontier_date": "2023-03-14",
      "lag_months": 13.3
@@ -3417,7 +3283,7 @@
      "id": "gemma-2-27b",
      "name": "Gemma 2 27B",
      "date": "2024-06-24",
-     "eci": 118.84,
+     "eci": 118.83,
      "frontier_model": "GPT-4 (Mar 2023)",
      "frontier_date": "2023-03-14",
      "lag_months": 15.4
@@ -3426,25 +3292,25 @@
      "id": "phi-4",
      "name": "Phi-4",
      "date": "2024-12-12",
-     "eci": 129.36,
+     "eci": 129.4,
      "frontier_model": "Claude 3.5 Sonnet",
      "frontier_date": "2024-06-20",
      "lag_months": 5.7
     },
     {
-     "id": "qwen3-8b",
-     "name": "Qwen3-8B",
-     "date": "2025-04-28",
-     "eci": 132.38,
-     "frontier_model": "o1-mini",
-     "frontier_date": "2024-09-12",
-     "lag_months": 7.5
+     "id": "qwq-32b",
+     "name": "QwQ-32B",
+     "date": "2025-03-05",
+     "eci": 136.68,
+     "frontier_model": "o1",
+     "frontier_date": "2024-12-17",
+     "lag_months": 2.6
     },
     {
-     "id": "qwen3-14b",
-     "name": "Qwen3-14B",
+     "id": "qwen3-32b",
+     "name": "Qwen3-32B",
      "date": "2025-04-29",
-     "eci": 136.28,
+     "eci": 137.08,
      "frontier_model": "o1",
      "frontier_date": "2024-12-17",
      "lag_months": 4.4
@@ -3453,25 +3319,25 @@
      "id": "qwen3-30b-a3b-thinking-2507",
      "name": "Qwen3-30B-A3B-Thinking-2507",
      "date": "2025-07-30",
-     "eci": 138.53,
+     "eci": 138.59,
      "frontier_model": "o1",
      "frontier_date": "2024-12-17",
      "lag_months": 7.4
     },
     {
-     "id": "qwen3-5-9b",
-     "name": "Qwen3.5-9B",
+     "id": "qwen3-5-35b-a3b",
+     "name": "Qwen3.5-35B-A3B",
      "date": "2026-02-24",
-     "eci": 139.63,
-     "frontier_model": "o1",
-     "frontier_date": "2024-12-17",
-     "lag_months": 14.3
+     "eci": 144.13,
+     "frontier_model": "o3",
+     "frontier_date": "2025-04-16",
+     "lag_months": 10.3
     },
     {
      "id": "gemma-4-31b",
      "name": "Gemma 4 31B",
      "date": "2026-04-02",
-     "eci": 146.47,
+     "eci": 146.48,
      "frontier_model": "o3",
      "frontier_date": "2025-04-16",
      "lag_months": 11.5
@@ -3480,7 +3346,7 @@
      "id": "qwen3-6-27b",
      "name": "Qwen3.6-27B",
      "date": "2026-04-22",
-     "eci": 146.85,
+     "eci": 146.89,
      "frontier_model": "o3",
      "frontier_date": "2025-04-16",
      "lag_months": 12.2
@@ -3489,7 +3355,7 @@
      "id": "qwen3-8-27b",
      "name": "Qwen3.8-27B",
      "date": "2026-08-14",
-     "eci": 151.49,
+     "eci": 151.43,
      "frontier_model": "Gemini 3 Pro",
      "frontier_date": "2025-11-18",
      "lag_months": 8.8
@@ -3498,7 +3364,7 @@
      "id": "inkling-2-mini",
      "name": "Inkling 2 Mini",
      "date": "2026-11-20",
-     "eci": 151.55,
+     "eci": 151.51,
      "frontier_model": "Gemini 3 Pro",
      "frontier_date": "2025-11-18",
      "lag_months": 12.1
@@ -3506,10 +3372,183 @@
    ],
    "now": {
     "name": "Inkling 2 Mini",
-    "eci": 151.55,
+    "eci": 151.51,
     "frontier_model": "Gemini 3 Pro",
     "frontier_date": "2025-11-18",
-    "months": 12.9
+    "months": 13.0
+   }
+  },
+  "anthropic": {
+   "records": [
+    {
+     "id": "llama-13b",
+     "name": "LLaMA-13B",
+     "date": "2023-02-24",
+     "eci": 85.82,
+     "frontier_model": "LLaMA-65B",
+     "frontier_date": "2023-02-24",
+     "lag_months": 0.0
+    },
+    {
+     "id": "llama-2-13b",
+     "name": "Llama 2 13B",
+     "date": "2023-07-18",
+     "eci": 96.82,
+     "frontier_model": "LLaMA-65B",
+     "frontier_date": "2023-02-24",
+     "lag_months": 4.7
+    },
+    {
+     "id": "internlm-20b",
+     "name": "InternLM-20B",
+     "date": "2023-09-18",
+     "eci": 99.28,
+     "frontier_model": "LLaMA-65B",
+     "frontier_date": "2023-02-24",
+     "lag_months": 6.8
+    },
+    {
+     "id": "qwen-14b",
+     "name": "Qwen-14B",
+     "date": "2023-09-24",
+     "eci": 102.04,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 6.4
+    },
+    {
+     "id": "mistral-7b",
+     "name": "Mistral 7B",
+     "date": "2023-09-27",
+     "eci": 102.94,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 6.5
+    },
+    {
+     "id": "gemma-7b",
+     "name": "Gemma 7B",
+     "date": "2024-02-21",
+     "eci": 103.4,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 11.3
+    },
+    {
+     "id": "llama-3-8b",
+     "name": "Llama 3 8B",
+     "date": "2024-04-18",
+     "eci": 109.2,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 13.2
+    },
+    {
+     "id": "phi-3-small",
+     "name": "Phi-3-small",
+     "date": "2024-04-23",
+     "eci": 116.34,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 13.3
+    },
+    {
+     "id": "gemma-2-27b",
+     "name": "Gemma 2 27B",
+     "date": "2024-06-24",
+     "eci": 118.83,
+     "frontier_model": "GPT-4 (Mar 2023)",
+     "frontier_date": "2023-03-14",
+     "lag_months": 15.4
+    },
+    {
+     "id": "phi-4",
+     "name": "Phi-4",
+     "date": "2024-12-12",
+     "eci": 129.4,
+     "frontier_model": "Claude 3.5 Sonnet",
+     "frontier_date": "2024-06-20",
+     "lag_months": 5.7
+    },
+    {
+     "id": "qwen3-8b",
+     "name": "Qwen3-8B",
+     "date": "2025-04-28",
+     "eci": 132.44,
+     "frontier_model": "o1-mini",
+     "frontier_date": "2024-09-12",
+     "lag_months": 7.5
+    },
+    {
+     "id": "qwen3-14b",
+     "name": "Qwen3-14B",
+     "date": "2025-04-29",
+     "eci": 136.31,
+     "frontier_model": "o1",
+     "frontier_date": "2024-12-17",
+     "lag_months": 4.4
+    },
+    {
+     "id": "qwen3-30b-a3b-thinking-2507",
+     "name": "Qwen3-30B-A3B-Thinking-2507",
+     "date": "2025-07-30",
+     "eci": 138.59,
+     "frontier_model": "o1",
+     "frontier_date": "2024-12-17",
+     "lag_months": 7.4
+    },
+    {
+     "id": "qwen3-5-9b",
+     "name": "Qwen3.5-9B",
+     "date": "2026-02-24",
+     "eci": 139.66,
+     "frontier_model": "o1",
+     "frontier_date": "2024-12-17",
+     "lag_months": 14.3
+    },
+    {
+     "id": "gemma-4-31b",
+     "name": "Gemma 4 31B",
+     "date": "2026-04-02",
+     "eci": 146.48,
+     "frontier_model": "o3",
+     "frontier_date": "2025-04-16",
+     "lag_months": 11.5
+    },
+    {
+     "id": "qwen3-6-27b",
+     "name": "Qwen3.6-27B",
+     "date": "2026-04-22",
+     "eci": 146.89,
+     "frontier_model": "o3",
+     "frontier_date": "2025-04-16",
+     "lag_months": 12.2
+    },
+    {
+     "id": "qwen3-8-27b",
+     "name": "Qwen3.8-27B",
+     "date": "2026-08-14",
+     "eci": 151.43,
+     "frontier_model": "Gemini 3 Pro",
+     "frontier_date": "2025-11-18",
+     "lag_months": 8.8
+    },
+    {
+     "id": "inkling-2-mini",
+     "name": "Inkling 2 Mini",
+     "date": "2026-11-20",
+     "eci": 151.51,
+     "frontier_model": "Gemini 3 Pro",
+     "frontier_date": "2025-11-18",
+     "lag_months": 12.1
+    }
+   ],
+   "now": {
+    "name": "Inkling 2 Mini",
+    "eci": 151.51,
+    "frontier_model": "Gemini 3 Pro",
+    "frontier_date": "2025-11-18",
+    "months": 13.0
    }
   }
  },
@@ -3522,285 +3561,285 @@
   },
   {
    "date": "2023-02-28",
-   "frontier": 101.98,
-   "fit32": 97.07,
-   "anthropic": 86.12
+   "frontier": 101.83,
+   "fit32": 96.81,
+   "anthropic": 85.82
   },
   {
    "date": "2023-03-31",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 86.12
+   "frontier": 121.57,
+   "fit32": 96.81,
+   "anthropic": 85.82
   },
   {
    "date": "2023-04-30",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 86.12
+   "frontier": 121.57,
+   "fit32": 96.81,
+   "anthropic": 85.82
   },
   {
    "date": "2023-05-31",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 86.12
+   "frontier": 121.57,
+   "fit32": 96.81,
+   "anthropic": 85.82
   },
   {
    "date": "2023-06-30",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 86.12
+   "frontier": 121.57,
+   "fit32": 96.81,
+   "anthropic": 85.82
   },
   {
    "date": "2023-07-31",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 97.02
+   "frontier": 121.57,
+   "fit32": 96.82,
+   "anthropic": 96.82
   },
   {
    "date": "2023-08-31",
-   "frontier": 121.6,
-   "fit32": 97.07,
-   "anthropic": 97.02
+   "frontier": 121.57,
+   "fit32": 96.82,
+   "anthropic": 96.82
   },
   {
    "date": "2023-09-30",
-   "frontier": 121.6,
-   "fit32": 103.29,
-   "anthropic": 103.29
+   "frontier": 121.57,
+   "fit32": 102.94,
+   "anthropic": 102.94
   },
   {
    "date": "2023-10-31",
-   "frontier": 121.6,
-   "fit32": 103.29,
-   "anthropic": 103.29
+   "frontier": 121.57,
+   "fit32": 102.94,
+   "anthropic": 102.94
   },
   {
    "date": "2023-11-30",
-   "frontier": 121.6,
-   "fit32": 103.29,
-   "anthropic": 103.29
+   "frontier": 121.57,
+   "fit32": 102.94,
+   "anthropic": 102.94
   },
   {
    "date": "2023-12-31",
-   "frontier": 121.6,
-   "fit32": 113.41,
-   "anthropic": 103.29
+   "frontier": 121.57,
+   "fit32": 113.33,
+   "anthropic": 102.94
   },
   {
    "date": "2024-01-31",
-   "frontier": 124.87,
-   "fit32": 113.41,
-   "anthropic": 103.29
+   "frontier": 124.84,
+   "fit32": 113.33,
+   "anthropic": 102.94
   },
   {
    "date": "2024-02-29",
-   "frontier": 125.71,
-   "fit32": 113.41,
-   "anthropic": 103.68
+   "frontier": 125.68,
+   "fit32": 113.33,
+   "anthropic": 103.4
   },
   {
    "date": "2024-03-31",
-   "frontier": 125.71,
-   "fit32": 113.41,
-   "anthropic": 103.68
+   "frontier": 125.68,
+   "fit32": 113.33,
+   "anthropic": 103.4
   },
   {
    "date": "2024-04-30",
-   "frontier": 125.95,
-   "fit32": 116.39,
-   "anthropic": 116.39
+   "frontier": 125.9,
+   "fit32": 116.34,
+   "anthropic": 116.34
   },
   {
    "date": "2024-05-31",
-   "frontier": 128.14,
-   "fit32": 116.39,
-   "anthropic": 116.39
+   "frontier": 128.13,
+   "fit32": 116.34,
+   "anthropic": 116.34
   },
   {
    "date": "2024-06-30",
    "frontier": 130.0,
-   "fit32": 118.84,
-   "anthropic": 118.84
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-07-31",
    "frontier": 130.0,
-   "fit32": 118.84,
-   "anthropic": 118.84
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-08-31",
    "frontier": 130.0,
-   "fit32": 118.84,
-   "anthropic": 118.84
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-09-30",
-   "frontier": 135.34,
-   "fit32": 118.99,
-   "anthropic": 118.84
+   "frontier": 135.43,
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-10-31",
-   "frontier": 135.34,
-   "fit32": 118.99,
-   "anthropic": 118.84
+   "frontier": 135.43,
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-11-30",
-   "frontier": 135.34,
-   "fit32": 118.99,
-   "anthropic": 118.84
+   "frontier": 135.43,
+   "fit32": 118.83,
+   "anthropic": 118.83
   },
   {
    "date": "2024-12-31",
-   "frontier": 141.24,
-   "fit32": 129.36,
-   "anthropic": 129.36
+   "frontier": 141.27,
+   "fit32": 129.4,
+   "anthropic": 129.4
   },
   {
    "date": "2025-01-31",
-   "frontier": 141.24,
-   "fit32": 129.36,
-   "anthropic": 129.36
+   "frontier": 141.27,
+   "fit32": 129.4,
+   "anthropic": 129.4
   },
   {
    "date": "2025-02-28",
-   "frontier": 141.24,
-   "fit32": 129.36,
-   "anthropic": 129.36
+   "frontier": 141.27,
+   "fit32": 129.4,
+   "anthropic": 129.4
   },
   {
    "date": "2025-03-31",
-   "frontier": 144.07,
-   "fit32": 136.64,
-   "anthropic": 129.36
+   "frontier": 144.09,
+   "fit32": 136.68,
+   "anthropic": 129.4
   },
   {
    "date": "2025-04-30",
-   "frontier": 147.04,
-   "fit32": 137.02,
-   "anthropic": 136.28
+   "frontier": 147.01,
+   "fit32": 137.08,
+   "anthropic": 136.31
   },
   {
    "date": "2025-05-31",
-   "frontier": 147.04,
-   "fit32": 137.02,
-   "anthropic": 136.28
+   "frontier": 147.01,
+   "fit32": 137.08,
+   "anthropic": 136.31
   },
   {
    "date": "2025-06-30",
-   "frontier": 147.42,
-   "fit32": 137.02,
-   "anthropic": 136.28
+   "frontier": 147.38,
+   "fit32": 137.08,
+   "anthropic": 136.31
   },
   {
    "date": "2025-07-31",
-   "frontier": 147.42,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "frontier": 147.38,
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2025-08-31",
    "frontier": 150.0,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2025-09-30",
    "frontier": 150.0,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2025-10-31",
-   "frontier": 151.38,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "frontier": 151.34,
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2025-11-30",
    "frontier": 152.98,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2025-12-31",
-   "frontier": 157.27,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "frontier": 157.36,
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2026-01-31",
-   "frontier": 157.27,
-   "fit32": 138.53,
-   "anthropic": 138.53
+   "frontier": 157.36,
+   "fit32": 138.59,
+   "anthropic": 138.59
   },
   {
    "date": "2026-02-28",
-   "frontier": 157.27,
-   "fit32": 144.06,
-   "anthropic": 139.63
+   "frontier": 157.36,
+   "fit32": 144.13,
+   "anthropic": 139.66
   },
   {
    "date": "2026-03-31",
-   "frontier": 160.15,
-   "fit32": 144.06,
-   "anthropic": 139.63
+   "frontier": 160.32,
+   "fit32": 144.13,
+   "anthropic": 139.66
   },
   {
    "date": "2026-04-30",
-   "frontier": 162.59,
-   "fit32": 146.85,
-   "anthropic": 146.85
+   "frontier": 162.83,
+   "fit32": 146.89,
+   "anthropic": 146.89
   },
   {
    "date": "2026-05-31",
-   "frontier": 162.59,
-   "fit32": 146.85,
-   "anthropic": 146.85
+   "frontier": 162.83,
+   "fit32": 146.89,
+   "anthropic": 146.89
   },
   {
    "date": "2026-06-30",
-   "frontier": 163.68,
-   "fit32": 146.85,
-   "anthropic": 146.85
+   "frontier": 164.02,
+   "fit32": 146.89,
+   "anthropic": 146.89
   },
   {
    "date": "2026-07-31",
-   "frontier": 164.11,
-   "fit32": 146.85,
-   "anthropic": 146.85
+   "frontier": 164.4,
+   "fit32": 146.89,
+   "anthropic": 146.89
   },
   {
    "date": "2026-08-31",
-   "frontier": 164.11,
-   "fit32": 151.49,
-   "anthropic": 151.49
+   "frontier": 164.4,
+   "fit32": 151.43,
+   "anthropic": 151.43
   },
   {
    "date": "2026-09-30",
-   "frontier": 168.71,
-   "fit32": 151.49,
-   "anthropic": 151.49
+   "frontier": 169.14,
+   "fit32": 151.43,
+   "anthropic": 151.43
   },
   {
    "date": "2026-10-31",
-   "frontier": 168.71,
-   "fit32": 151.49,
-   "anthropic": 151.49
+   "frontier": 169.14,
+   "fit32": 151.43,
+   "anthropic": 151.43
   },
   {
    "date": "2026-11-30",
-   "frontier": 172.06,
-   "fit32": 151.55,
-   "anthropic": 151.55
+   "frontier": 172.51,
+   "fit32": 151.51,
+   "anthropic": 151.51
   },
   {
-   "date": "2026-12-17",
-   "frontier": 175.08,
-   "fit32": 151.55,
-   "anthropic": 151.55
+   "date": "2026-12-18",
+   "frontier": 174.7,
+   "fit32": 151.51,
+   "anthropic": 151.51
   }
  ],
  "aa": {
@@ -3836,7 +3875,7 @@
     "hf_repo": "Qwen/Qwen3.8-27B",
     "url": "https://artificialanalysis.ai/models/qwen3-8-27b",
     "slm_id": "qwen3-8-27b",
-    "eci": 151.49
+    "eci": 151.43
    },
    {
     "name": "K2 Horizon 32B",
@@ -3901,7 +3940,7 @@
     "hf_repo": "google/gemma-4-31B-it",
     "url": "https://artificialanalysis.ai/models/gemma-4-31b",
     "slm_id": "gemma-4-31b",
-    "eci": 146.47
+    "eci": 146.48
    }
   ]
  },
@@ -3920,106 +3959,6 @@
    "note": "New on Hugging Face 2026-12-08; found by the daily release scan. No benchmark claims added yet, so no estimate.",
    "fully_open": false,
    "estimate": null
-  },
-  {
-   "name": "Qwen4-35B-A3B",
-   "org": "Alibaba",
-   "hf_repo": "Qwen/Qwen4-35B-A3B",
-   "date": "2026-12-04",
-   "params_b": 35.0,
-   "active_b": 3.0,
-   "note": "Hybrid reasoning MoE (35B core, 3B active). Also ships a 20.5B n-gram embedding table (56.8B all-in, about 28 GB at 4-bit), so on a 32 GB card that table has to sit in CPU memory or be quantized further. Apache 2.0.",
-   "weights_gb": null,
-   "country": "China",
-   "region": "China",
-   "aa_index": null,
-   "fully_open": false,
-   "estimate": {
-    "name": "Qwen4-35B-A3B",
-    "hf_repo": "Qwen/Qwen4-35B-A3B",
-    "eci": 152.94,
-    "sd": 1.5,
-    "lo": 150.48,
-    "hi": 155.4,
-    "benchmarks": [
-     {
-      "benchmark": "APEX-Agents",
-      "estimate": 155.8,
-      "sigma": 6.13,
-      "spread": 1.0,
-      "n": 2,
-      "rows": [
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
-        "claimed": 59.0,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 47.5,
-        "reference_eci": 151.49,
-        "estimate": 156.5
-       },
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
-        "claimed": 59.0,
-        "reference": "Inkling 2 Mini",
-        "reference_claimed": 50.9,
-        "reference_eci": 151.55,
-        "estimate": 155.09
-       }
-      ]
-     },
-     {
-      "benchmark": "GPQA diamond",
-      "estimate": 150.59,
-      "sigma": 4.01,
-      "spread": 1.36,
-      "n": 2,
-      "rows": [
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "GPQA (Diamond)",
-        "claimed": 86.9,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 149.63
-       },
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "GPQA (Diamond)",
-        "claimed": 86.9,
-        "reference": "Inkling 2 Mini",
-        "reference_claimed": 86.9,
-        "reference_eci": 151.55,
-        "estimate": 151.55
-       }
-      ]
-     },
-     {
-      "benchmark": "AA Intelligence Index",
-      "kind": "index",
-      "estimate": 153.13,
-      "sigma": 1.67,
-      "spread": 0.0,
-      "n": 31,
-      "rows": [
-       {
-        "claimed_benchmark": "Artificial Analysis Intelligence Index",
-        "claimed": 24.71,
-        "variant": "Xhigh",
-        "source": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-        "estimate": 153.13,
-        "reference": "calibration on 31 Epoch-scored models"
-       }
-      ]
-     }
-    ]
-   }
   },
   {
    "name": "flint-v1.1",
@@ -4112,16 +4051,16 @@
    "estimate": {
     "name": "SenseNova-Loop-9B",
     "hf_repo": "sensenova/SenseNova-Loop-9B",
-    "eci": 144.29,
+    "eci": 144.15,
     "sd": 2.76,
-    "lo": 139.75,
-    "hi": 148.82,
+    "lo": 139.61,
+    "hi": 148.68,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 141.11,
-      "sigma": 3.81,
-      "spread": 0.55,
+      "estimate": 141.02,
+      "sigma": 3.78,
+      "spread": 0.5,
       "n": 3,
       "rows": [
        {
@@ -4131,8 +4070,8 @@
         "claimed": 74.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 141.58
+        "reference_eci": 151.43,
+        "estimate": 141.5
        },
        {
         "table": "sensenova_loop",
@@ -4141,7 +4080,7 @@
         "claimed": 74.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 140.5
        },
        {
@@ -4151,16 +4090,16 @@
         "claimed": 74.8,
         "reference": "Beam 1.0",
         "reference_claimed": 90.5,
-        "reference_eci": 151.15,
-        "estimate": 141.24
+        "reference_eci": 151.0,
+        "estimate": 141.07
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.77,
-      "sigma": 3.99,
-      "spread": 2.69,
+      "estimate": 147.7,
+      "sigma": 4.03,
+      "spread": 2.77,
       "n": 3,
       "rows": [
        {
@@ -4170,8 +4109,8 @@
         "claimed": 59.6,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 147.82
+        "reference_eci": 151.43,
+        "estimate": 147.75
        },
        {
         "table": "sensenova_loop",
@@ -4180,8 +4119,8 @@
         "claimed": 59.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 150.44
+        "reference_eci": 146.48,
+        "estimate": 150.45
        },
        {
         "table": "sensenova_loop",
@@ -4190,8 +4129,8 @@
         "claimed": 59.6,
         "reference": "Beam 1.0",
         "reference_claimed": 80.1,
-        "reference_eci": 151.15,
-        "estimate": 145.06
+        "reference_eci": 151.0,
+        "estimate": 144.91
        }
       ]
      }
@@ -4214,16 +4153,16 @@
    "estimate": {
     "name": "Nanbeige4.3-33B",
     "hf_repo": "Nanbeige/Nanbeige4.3-33B",
-    "eci": 151.73,
+    "eci": 151.71,
     "sd": 1.44,
-    "lo": 149.36,
-    "hi": 154.1,
+    "lo": 149.35,
+    "hi": 154.08,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 148.23,
-      "sigma": 6.26,
-      "spread": 4.99,
+      "estimate": 148.2,
+      "sigma": 6.2,
+      "spread": 4.94,
       "n": 2,
       "rows": [
        {
@@ -4233,8 +4172,8 @@
         "claimed": 89.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 151.76
+        "reference_eci": 151.43,
+        "estimate": 151.7
        },
        {
         "table": "nanbeige",
@@ -4243,16 +4182,16 @@
         "claimed": 89.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 91.3,
-        "reference_eci": 146.47,
-        "estimate": 144.7
+        "reference_eci": 146.48,
+        "estimate": 144.71
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 155.06,
-      "sigma": 3.18,
-      "spread": 1.2,
+      "estimate": 155.03,
+      "sigma": 3.19,
+      "spread": 1.25,
       "n": 2,
       "rows": [
        {
@@ -4262,8 +4201,8 @@
         "claimed": 80.9,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 154.21
+        "reference_eci": 151.43,
+        "estimate": 154.15
        },
        {
         "table": "nanbeige",
@@ -4272,8 +4211,8 @@
         "claimed": 80.9,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 47.2,
-        "reference_eci": 146.47,
-        "estimate": 155.9
+        "reference_eci": 146.48,
+        "estimate": 155.92
        }
       ]
      },
@@ -4329,16 +4268,16 @@
    "estimate": {
     "name": "Flint",
     "hf_repo": "RecursiveSI/flint",
-    "eci": 147.66,
-    "sd": 3.21,
-    "lo": 142.38,
-    "hi": 152.94,
+    "eci": 147.67,
+    "sd": 3.2,
+    "lo": 142.41,
+    "hi": 152.93,
     "benchmarks": [
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.66,
-      "sigma": 3.21,
-      "spread": 1.26,
+      "estimate": 147.67,
+      "sigma": 3.2,
+      "spread": 1.29,
       "n": 4,
       "rows": [
        {
@@ -4348,8 +4287,8 @@
         "claimed": 54.9,
         "reference": "Qwen3.5-35B-A3B",
         "reference_claimed": 38.7,
-        "reference_eci": 144.06,
-        "estimate": 148.04
+        "reference_eci": 144.13,
+        "estimate": 148.12
        },
        {
         "table": "flint",
@@ -4358,8 +4297,8 @@
         "claimed": 54.9,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 146.66
+        "reference_eci": 144.24,
+        "estimate": 146.68
        },
        {
         "table": "flint",
@@ -4368,8 +4307,8 @@
         "claimed": 54.9,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 146.65
+        "reference_eci": 151.43,
+        "estimate": 146.59
        },
        {
         "table": "flint",
@@ -4378,8 +4317,8 @@
         "claimed": 54.9,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 149.27
+        "reference_eci": 146.48,
+        "estimate": 149.29
        }
       ]
      }
@@ -4402,16 +4341,16 @@
    "estimate": {
     "name": "Dory 1.0 4B",
     "hf_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
-    "eci": 137.87,
-    "sd": 2.4,
-    "lo": 133.93,
+    "eci": 137.89,
+    "sd": 2.38,
+    "lo": 133.97,
     "hi": 141.81,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 136.88,
-      "sigma": 3.98,
-      "spread": 1.27,
+      "estimate": 136.9,
+      "sigma": 3.96,
+      "spread": 1.28,
       "n": 3,
       "rows": [
        {
@@ -4421,8 +4360,8 @@
         "claimed": 72.16,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 80.93,
-        "reference_eci": 139.63,
-        "estimate": 135.44
+        "reference_eci": 139.66,
+        "estimate": 135.46
        },
        {
         "table": "dory",
@@ -4431,8 +4370,8 @@
         "claimed": 72.16,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 80.43,
-        "reference_eci": 141.77,
-        "estimate": 137.85
+        "reference_eci": 141.83,
+        "estimate": 137.9
        },
        {
         "table": "dory",
@@ -4441,16 +4380,16 @@
         "claimed": 72.16,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 85.35,
-        "reference_eci": 144.23,
-        "estimate": 137.35
+        "reference_eci": 144.24,
+        "estimate": 137.34
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 138.43,
-      "sigma": 3.0,
-      "spread": 0.56,
+      "estimate": 138.45,
+      "sigma": 2.98,
+      "spread": 0.54,
       "n": 3,
       "rows": [
        {
@@ -4460,8 +4399,8 @@
         "claimed": 22.2,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 24.0,
-        "reference_eci": 139.63,
-        "estimate": 139.02
+        "reference_eci": 139.66,
+        "estimate": 139.04
        },
        {
         "table": "dory",
@@ -4470,8 +4409,8 @@
         "claimed": 22.2,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 35.0,
-        "reference_eci": 141.77,
-        "estimate": 137.92
+        "reference_eci": 141.83,
+        "estimate": 137.98
        },
        {
         "table": "dory",
@@ -4480,7 +4419,7 @@
         "claimed": 22.2,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 43.0,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 138.34
        }
       ]
@@ -4504,16 +4443,16 @@
    "estimate": {
     "name": "Nemotron 3.5 Bolt 74B-A9B 24GB",
     "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-    "eci": 145.73,
-    "sd": 2.35,
-    "lo": 141.88,
+    "eci": 145.77,
+    "sd": 2.32,
+    "lo": 141.95,
     "hi": 149.59,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 146.09,
-      "sigma": 3.78,
-      "spread": 0.23,
+      "estimate": 146.13,
+      "sigma": 3.75,
+      "spread": 0.18,
       "n": 2,
       "rows": [
        {
@@ -4523,8 +4462,8 @@
         "claimed": 86.43,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 83.4,
-        "reference_eci": 144.23,
-        "estimate": 146.25
+        "reference_eci": 144.24,
+        "estimate": 146.26
        },
        {
         "table": "nemotron35_bolt74",
@@ -4533,16 +4472,16 @@
         "claimed": 86.43,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 79.61,
-        "reference_eci": 141.77,
-        "estimate": 145.93
+        "reference_eci": 141.83,
+        "estimate": 146.0
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 145.51,
-      "sigma": 2.99,
-      "spread": 0.47,
+      "estimate": 145.55,
+      "sigma": 2.96,
+      "spread": 0.43,
       "n": 2,
       "rows": [
        {
@@ -4552,8 +4491,8 @@
         "claimed": 50.98,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.38,
-        "reference_eci": 144.23,
-        "estimate": 145.84
+        "reference_eci": 144.24,
+        "estimate": 145.85
        },
        {
         "table": "nemotron35_bolt74",
@@ -4562,8 +4501,8 @@
         "claimed": 50.98,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 37.22,
-        "reference_eci": 141.77,
-        "estimate": 145.18
+        "reference_eci": 141.83,
+        "estimate": 145.24
        }
       ]
      }
@@ -4586,15 +4525,15 @@
    "estimate": {
     "name": "K2 Horizon 32B",
     "hf_repo": "IFM/K2-Horizon-32B",
-    "eci": 147.32,
-    "sd": 1.36,
-    "lo": 145.09,
-    "hi": 149.56,
+    "eci": 147.3,
+    "sd": 1.35,
+    "lo": 145.07,
+    "hi": 149.52,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 145.69,
-      "sigma": 3.77,
+      "estimate": 145.62,
+      "sigma": 3.75,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -4605,15 +4544,15 @@
         "claimed": 82.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 145.69
+        "reference_eci": 151.43,
+        "estimate": 145.62
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 146.28,
-      "sigma": 2.95,
+      "estimate": 146.22,
+      "sigma": 2.93,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -4624,8 +4563,8 @@
         "claimed": 62.6,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 79.8,
-        "reference_eci": 151.49,
-        "estimate": 146.28
+        "reference_eci": 151.43,
+        "estimate": 146.22
        }
       ]
      },
@@ -4668,13 +4607,13 @@
     "hf_repo": "IFM/K2-Horizon-MoVA-36B-A4B",
     "eci": 147.48,
     "sd": 1.38,
-    "lo": 145.21,
-    "hi": 149.76,
+    "lo": 145.2,
+    "hi": 149.75,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 143.12,
-      "sigma": 3.84,
+      "estimate": 143.11,
+      "sigma": 3.82,
       "spread": 0.72,
       "n": 3,
       "rows": [
@@ -4685,8 +4624,8 @@
         "claimed": 80.8,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 143.6
+        "reference_eci": 147.31,
+        "estimate": 143.58
        },
        {
         "table": "k2-mova",
@@ -4695,7 +4634,7 @@
         "claimed": 80.8,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 142.29
        },
        {
@@ -4705,7 +4644,7 @@
         "claimed": 80.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 143.47
        }
       ]
@@ -4713,7 +4652,7 @@
      {
       "benchmark": "Terminal Bench",
       "estimate": 148.75,
-      "sigma": 3.23,
+      "sigma": 3.22,
       "spread": 1.33,
       "n": 3,
       "rows": [
@@ -4724,8 +4663,8 @@
         "claimed": 58.6,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 148.48
+        "reference_eci": 147.31,
+        "estimate": 148.47
        },
        {
         "table": "k2-mova",
@@ -4734,8 +4673,8 @@
         "claimed": 58.6,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 147.58
+        "reference_eci": 144.24,
+        "estimate": 147.59
        },
        {
         "table": "k2-mova",
@@ -4744,8 +4683,8 @@
         "claimed": 58.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 150.19
+        "reference_eci": 146.48,
+        "estimate": 150.2
        }
       ]
      },
@@ -4793,8 +4732,8 @@
     "benchmarks": [
      {
       "benchmark": "Terminal Bench",
-      "estimate": 143.68,
-      "sigma": 2.95,
+      "estimate": 143.72,
+      "sigma": 2.93,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -4805,8 +4744,8 @@
         "claimed": 44.6,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 29.2,
-        "reference_eci": 139.63,
-        "estimate": 143.68
+        "reference_eci": 139.66,
+        "estimate": 143.72
        }
       ]
      },
@@ -4848,15 +4787,15 @@
     "name": "G9v3-39A5B",
     "hf_repo": "ai9stars/G9v3-39A5B",
     "eci": 142.53,
-    "sd": 2.47,
-    "lo": 138.47,
-    "hi": 146.6,
+    "sd": 2.46,
+    "lo": 138.48,
+    "hi": 146.58,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
       "estimate": 142.95,
-      "sigma": 3.84,
-      "spread": 0.73,
+      "sigma": 3.82,
+      "spread": 0.72,
       "n": 3,
       "rows": [
        {
@@ -4866,8 +4805,8 @@
         "claimed": 80.5,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 143.44
+        "reference_eci": 147.31,
+        "estimate": 143.42
        },
        {
         "table": "k2-mova",
@@ -4876,8 +4815,8 @@
         "claimed": 80.5,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
-        "estimate": 142.12
+        "reference_eci": 144.24,
+        "estimate": 142.13
        },
        {
         "table": "k2-mova",
@@ -4886,15 +4825,15 @@
         "claimed": 80.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 143.3
+        "reference_eci": 146.48,
+        "estimate": 143.31
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 142.24,
-      "sigma": 3.23,
+      "estimate": 142.23,
+      "sigma": 3.22,
       "spread": 1.33,
       "n": 3,
       "rows": [
@@ -4905,8 +4844,8 @@
         "claimed": 32.6,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 141.97
+        "reference_eci": 147.31,
+        "estimate": 141.95
        },
        {
         "table": "k2-mova",
@@ -4915,7 +4854,7 @@
         "claimed": 32.6,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 141.07
        },
        {
@@ -4925,7 +4864,7 @@
         "claimed": 32.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 143.68
        }
       ]
@@ -4952,12 +4891,12 @@
     "eci": 142.29,
     "sd": 1.37,
     "lo": 140.03,
-    "hi": 144.55,
+    "hi": 144.54,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 138.88,
-      "sigma": 4.16,
+      "estimate": 138.91,
+      "sigma": 4.14,
       "spread": 1.75,
       "n": 3,
       "rows": [
@@ -4968,7 +4907,7 @@
         "claimed": 75.44,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 83.4,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 140.05
        },
        {
@@ -4978,8 +4917,8 @@
         "claimed": 75.44,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 79.61,
-        "reference_eci": 141.77,
-        "estimate": 139.73
+        "reference_eci": 141.83,
+        "estimate": 139.79
        },
        {
         "table": "nemotron35_lightning",
@@ -4988,16 +4927,16 @@
         "claimed": 75.44,
         "reference": "gpt-oss-20b",
         "reference_claimed": 71.46,
-        "reference_eci": 135.13,
-        "estimate": 136.87
+        "reference_eci": 135.15,
+        "estimate": 136.89
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 138.57,
-      "sigma": 2.97,
-      "spread": 0.37,
+      "estimate": 138.6,
+      "sigma": 2.95,
+      "spread": 0.34,
       "n": 3,
       "rows": [
        {
@@ -5007,7 +4946,7 @@
         "claimed": 24.58,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.38,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 138.8
        },
        {
@@ -5017,8 +4956,8 @@
         "claimed": 24.58,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 37.22,
-        "reference_eci": 141.77,
-        "estimate": 138.14
+        "reference_eci": 141.83,
+        "estimate": 138.2
        },
        {
         "table": "nemotron35_lightning",
@@ -5027,8 +4966,8 @@
         "claimed": 24.58,
         "reference": "gpt-oss-20b",
         "reference_claimed": 15.17,
-        "reference_eci": 135.13,
-        "estimate": 138.77
+        "reference_eci": 135.15,
+        "estimate": 138.79
        }
       ]
      },
@@ -5070,15 +5009,15 @@
     "name": "Muse Glimmer",
     "hf_repo": "meta-models/Muse-Glimmer-30B",
     "eci": 144.85,
-    "sd": 1.44,
+    "sd": 1.43,
     "lo": 142.49,
     "hi": 147.21,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 144.9,
-      "sigma": 4.34,
-      "spread": 2.15,
+      "estimate": 144.89,
+      "sigma": 4.31,
+      "spread": 2.13,
       "n": 8,
       "rows": [
        {
@@ -5088,8 +5027,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 147.33
+        "reference_eci": 151.43,
+        "estimate": 147.26
        },
        {
         "table": "nanbeige",
@@ -5098,7 +5037,7 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 91.3,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 140.27
        },
        {
@@ -5108,8 +5047,8 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 145.03
+        "reference_eci": 146.48,
+        "estimate": 145.04
        },
        {
         "table": "muse",
@@ -5118,8 +5057,8 @@
         "claimed": 83.5,
         "reference": "Qwen3.6 27B",
         "reference_claimed": 84.2,
-        "reference_eci": 146.85,
-        "estimate": 146.41
+        "reference_eci": 146.89,
+        "estimate": 146.45
        },
        {
         "table": "k2-32b",
@@ -5128,8 +5067,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 146.11
+        "reference_eci": 151.43,
+        "estimate": 146.04
        },
        {
         "table": "k2-mova",
@@ -5138,8 +5077,8 @@
         "claimed": 83.5,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 145.17
+        "reference_eci": 147.31,
+        "estimate": 145.15
        },
        {
         "table": "k2-mova",
@@ -5148,8 +5087,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
-        "estimate": 143.85
+        "reference_eci": 144.24,
+        "estimate": 143.86
        },
        {
         "table": "k2-mova",
@@ -5158,16 +5097,16 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 145.03
+        "reference_eci": 146.48,
+        "estimate": 145.04
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.04,
-      "sigma": 3.69,
-      "spread": 2.22,
+      "estimate": 147.03,
+      "sigma": 3.68,
+      "spread": 2.23,
       "n": 8,
       "rows": [
        {
@@ -5177,8 +5116,8 @@
         "claimed": 61.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 148.38
+        "reference_eci": 151.43,
+        "estimate": 148.31
        },
        {
         "table": "nanbeige",
@@ -5187,8 +5126,8 @@
         "claimed": 61.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 47.2,
-        "reference_eci": 146.47,
-        "estimate": 150.07
+        "reference_eci": 146.48,
+        "estimate": 150.08
        },
        {
         "table": "muse",
@@ -5197,8 +5136,8 @@
         "claimed": 51.7,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 148.49
+        "reference_eci": 146.48,
+        "estimate": 148.5
        },
        {
         "table": "muse",
@@ -5207,8 +5146,8 @@
         "claimed": 51.7,
         "reference": "Qwen3.6 27B",
         "reference_claimed": 60.7,
-        "reference_eci": 146.85,
-        "estimate": 144.63
+        "reference_eci": 146.89,
+        "estimate": 144.66
        },
        {
         "table": "k2-32b",
@@ -5217,8 +5156,8 @@
         "claimed": 51.7,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 79.8,
-        "reference_eci": 151.49,
-        "estimate": 143.57
+        "reference_eci": 151.43,
+        "estimate": 143.5
        },
        {
         "table": "k2-mova",
@@ -5227,8 +5166,8 @@
         "claimed": 51.7,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 146.78
+        "reference_eci": 147.31,
+        "estimate": 146.77
        },
        {
         "table": "k2-mova",
@@ -5237,8 +5176,8 @@
         "claimed": 51.7,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 145.88
+        "reference_eci": 144.24,
+        "estimate": 145.9
        },
        {
         "table": "k2-mova",
@@ -5247,8 +5186,8 @@
         "claimed": 51.7,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 148.49
+        "reference_eci": 146.48,
+        "estimate": 148.5
        }
       ]
      },
@@ -5289,16 +5228,16 @@
    "estimate": {
     "name": "Olmo 3.1 32B Think",
     "hf_repo": "allenai/Olmo-3.1-32B-Think",
-    "eci": 133.3,
+    "eci": 133.36,
     "sd": 3.88,
-    "lo": 126.91,
-    "hi": 139.68,
+    "lo": 126.97,
+    "hi": 139.74,
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 136.58,
-      "sigma": 7.1,
-      "spread": 2.51,
+      "estimate": 136.66,
+      "sigma": 7.08,
+      "spread": 2.54,
       "n": 4,
       "rows": [
        {
@@ -5308,8 +5247,8 @@
         "claimed": 88.6,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 133.82
+        "reference_eci": 137.08,
+        "estimate": 133.86
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5318,8 +5257,8 @@
         "claimed": 88.6,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 137.76
+        "reference_eci": 132.44,
+        "estimate": 137.85
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5328,8 +5267,8 @@
         "claimed": 88.6,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 135.29
+        "reference_eci": 127.78,
+        "estimate": 135.36
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5338,16 +5277,16 @@
         "claimed": 88.6,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 139.44
+        "reference_eci": 118.83,
+        "estimate": 139.57
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 130.67,
+      "estimate": 130.71,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.93,
       "n": 4,
       "rows": [
        {
@@ -5357,8 +5296,8 @@
         "claimed": 57.5,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 133.46
+        "reference_eci": 137.08,
+        "estimate": 133.51
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5367,8 +5306,8 @@
         "claimed": 57.5,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 132.31
+        "reference_eci": 132.44,
+        "estimate": 132.37
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5377,8 +5316,8 @@
         "claimed": 57.5,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 132.03
+        "reference_eci": 127.78,
+        "estimate": 132.06
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5387,16 +5326,16 @@
         "claimed": 57.5,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
+        "reference_eci": 118.83,
         "estimate": 124.89
        }
       ]
      },
      {
       "benchmark": "MMLU",
-      "estimate": 135.19,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "estimate": 135.27,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -5406,8 +5345,8 @@
         "claimed": 86.4,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 132.88
+        "reference_eci": 137.08,
+        "estimate": 132.9
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5416,8 +5355,8 @@
         "claimed": 86.4,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 133.92
+        "reference_eci": 132.44,
+        "estimate": 134.0
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5426,8 +5365,8 @@
         "claimed": 86.4,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 142.19
+        "reference_eci": 127.78,
+        "estimate": 142.32
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -5436,8 +5375,8 @@
         "claimed": 86.4,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 131.76
+        "reference_eci": 118.83,
+        "estimate": 131.85
        }
       ]
      }
@@ -5460,16 +5399,16 @@
    "estimate": {
     "name": "Olmo 3 7B Think",
     "hf_repo": "allenai/Olmo-3-7B-Think",
-    "eci": 128.39,
+    "eci": 128.44,
     "sd": 3.88,
-    "lo": 122.0,
-    "hi": 134.77,
+    "lo": 122.05,
+    "hi": 134.83,
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 133.84,
-      "sigma": 7.1,
-      "spread": 2.5,
+      "estimate": 133.9,
+      "sigma": 7.08,
+      "spread": 2.55,
       "n": 4,
       "rows": [
        {
@@ -5479,8 +5418,8 @@
         "claimed": 86.6,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 131.09
+        "reference_eci": 137.08,
+        "estimate": 131.1
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5489,8 +5428,8 @@
         "claimed": 86.6,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 135.02
+        "reference_eci": 132.44,
+        "estimate": 135.1
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5499,8 +5438,8 @@
         "claimed": 86.6,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 132.55
+        "reference_eci": 127.78,
+        "estimate": 132.6
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5509,16 +5448,16 @@
         "claimed": 86.6,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 136.7
+        "reference_eci": 118.83,
+        "estimate": 136.81
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 126.81,
+      "estimate": 126.84,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.93,
       "n": 4,
       "rows": [
        {
@@ -5528,8 +5467,8 @@
         "claimed": 46.2,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 129.59
+        "reference_eci": 137.08,
+        "estimate": 129.64
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5538,8 +5477,8 @@
         "claimed": 46.2,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 128.45
+        "reference_eci": 132.44,
+        "estimate": 128.5
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5548,8 +5487,8 @@
         "claimed": 46.2,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 128.17
+        "reference_eci": 127.78,
+        "estimate": 128.19
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5558,16 +5497,16 @@
         "claimed": 46.2,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
-        "estimate": 121.03
+        "reference_eci": 118.83,
+        "estimate": 121.02
        }
       ]
      },
      {
       "benchmark": "MMLU",
       "estimate": 124.06,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -5577,8 +5516,8 @@
         "claimed": 77.8,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 121.75
+        "reference_eci": 137.08,
+        "estimate": 121.69
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5587,8 +5526,8 @@
         "claimed": 77.8,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 122.8
+        "reference_eci": 132.44,
+        "estimate": 122.78
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5597,8 +5536,8 @@
         "claimed": 77.8,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 131.06
+        "reference_eci": 127.78,
+        "estimate": 131.11
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -5607,8 +5546,8 @@
         "claimed": 77.8,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 120.63
+        "reference_eci": 118.83,
+        "estimate": 120.64
        }
       ]
      }
@@ -5638,9 +5577,9 @@
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 119.57,
-      "sigma": 7.1,
-      "spread": 2.5,
+      "estimate": 119.54,
+      "sigma": 7.08,
+      "spread": 2.55,
       "n": 4,
       "rows": [
        {
@@ -5650,8 +5589,8 @@
         "claimed": 71.2,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 116.82
+        "reference_eci": 137.08,
+        "estimate": 116.74
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5660,8 +5599,8 @@
         "claimed": 71.2,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 120.75
+        "reference_eci": 132.44,
+        "estimate": 120.73
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5670,8 +5609,8 @@
         "claimed": 71.2,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 118.28
+        "reference_eci": 127.78,
+        "estimate": 118.23
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5680,16 +5619,16 @@
         "claimed": 71.2,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 122.43
+        "reference_eci": 118.83,
+        "estimate": 122.45
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 124.8,
+      "estimate": 124.82,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.92,
       "n": 4,
       "rows": [
        {
@@ -5699,8 +5638,8 @@
         "claimed": 40.4,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 127.58
+        "reference_eci": 137.08,
+        "estimate": 127.62
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5709,8 +5648,8 @@
         "claimed": 40.4,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 126.44
+        "reference_eci": 132.44,
+        "estimate": 126.48
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5719,8 +5658,8 @@
         "claimed": 40.4,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 126.16
+        "reference_eci": 127.78,
+        "estimate": 126.18
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5729,16 +5668,16 @@
         "claimed": 40.4,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
-        "estimate": 119.02
+        "reference_eci": 118.83,
+        "estimate": 119.01
        }
       ]
      },
      {
       "benchmark": "MMLU",
-      "estimate": 115.66,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "estimate": 115.59,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -5748,8 +5687,8 @@
         "claimed": 69.1,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 113.35
+        "reference_eci": 137.08,
+        "estimate": 113.22
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5758,8 +5697,8 @@
         "claimed": 69.1,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 114.4
+        "reference_eci": 132.44,
+        "estimate": 114.32
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5768,8 +5707,8 @@
         "claimed": 69.1,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 122.66
+        "reference_eci": 127.78,
+        "estimate": 122.64
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -5778,8 +5717,8 @@
         "claimed": 69.1,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 112.23
+        "reference_eci": 118.83,
+        "estimate": 112.17
        }
       ]
      }
@@ -5792,16 +5731,16 @@
    {
     "name": "Flint",
     "hf_repo": "RecursiveSI/flint",
-    "eci": 147.66,
-    "sd": 3.21,
-    "lo": 142.38,
-    "hi": 152.94,
+    "eci": 147.67,
+    "sd": 3.2,
+    "lo": 142.41,
+    "hi": 152.93,
     "benchmarks": [
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.66,
-      "sigma": 3.21,
-      "spread": 1.26,
+      "estimate": 147.67,
+      "sigma": 3.2,
+      "spread": 1.29,
       "n": 4,
       "rows": [
        {
@@ -5811,8 +5750,8 @@
         "claimed": 54.9,
         "reference": "Qwen3.5-35B-A3B",
         "reference_claimed": 38.7,
-        "reference_eci": 144.06,
-        "estimate": 148.04
+        "reference_eci": 144.13,
+        "estimate": 148.12
        },
        {
         "table": "flint",
@@ -5821,8 +5760,8 @@
         "claimed": 54.9,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 146.66
+        "reference_eci": 144.24,
+        "estimate": 146.68
        },
        {
         "table": "flint",
@@ -5831,8 +5770,8 @@
         "claimed": 54.9,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 146.65
+        "reference_eci": 151.43,
+        "estimate": 146.59
        },
        {
         "table": "flint",
@@ -5841,8 +5780,8 @@
         "claimed": 54.9,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 149.27
+        "reference_eci": 146.48,
+        "estimate": 149.29
        }
       ]
      }
@@ -5851,16 +5790,16 @@
    {
     "name": "Nanbeige4.3-33B",
     "hf_repo": "Nanbeige/Nanbeige4.3-33B",
-    "eci": 151.73,
+    "eci": 151.71,
     "sd": 1.44,
-    "lo": 149.36,
-    "hi": 154.1,
+    "lo": 149.35,
+    "hi": 154.08,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 148.23,
-      "sigma": 6.26,
-      "spread": 4.99,
+      "estimate": 148.2,
+      "sigma": 6.2,
+      "spread": 4.94,
       "n": 2,
       "rows": [
        {
@@ -5870,8 +5809,8 @@
         "claimed": 89.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 151.76
+        "reference_eci": 151.43,
+        "estimate": 151.7
        },
        {
         "table": "nanbeige",
@@ -5880,16 +5819,16 @@
         "claimed": 89.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 91.3,
-        "reference_eci": 146.47,
-        "estimate": 144.7
+        "reference_eci": 146.48,
+        "estimate": 144.71
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 155.06,
-      "sigma": 3.18,
-      "spread": 1.2,
+      "estimate": 155.03,
+      "sigma": 3.19,
+      "spread": 1.25,
       "n": 2,
       "rows": [
        {
@@ -5899,8 +5838,8 @@
         "claimed": 80.9,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 154.21
+        "reference_eci": 151.43,
+        "estimate": 154.15
        },
        {
         "table": "nanbeige",
@@ -5909,8 +5848,8 @@
         "claimed": 80.9,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 47.2,
-        "reference_eci": 146.47,
-        "estimate": 155.9
+        "reference_eci": 146.48,
+        "estimate": 155.92
        }
       ]
      },
@@ -5938,15 +5877,15 @@
     "name": "Muse Glimmer",
     "hf_repo": "meta-models/Muse-Glimmer-30B",
     "eci": 144.85,
-    "sd": 1.44,
+    "sd": 1.43,
     "lo": 142.49,
     "hi": 147.21,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 144.9,
-      "sigma": 4.34,
-      "spread": 2.15,
+      "estimate": 144.89,
+      "sigma": 4.31,
+      "spread": 2.13,
       "n": 8,
       "rows": [
        {
@@ -5956,8 +5895,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 147.33
+        "reference_eci": 151.43,
+        "estimate": 147.26
        },
        {
         "table": "nanbeige",
@@ -5966,7 +5905,7 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 91.3,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 140.27
        },
        {
@@ -5976,8 +5915,8 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 145.03
+        "reference_eci": 146.48,
+        "estimate": 145.04
        },
        {
         "table": "muse",
@@ -5986,8 +5925,8 @@
         "claimed": 83.5,
         "reference": "Qwen3.6 27B",
         "reference_claimed": 84.2,
-        "reference_eci": 146.85,
-        "estimate": 146.41
+        "reference_eci": 146.89,
+        "estimate": 146.45
        },
        {
         "table": "k2-32b",
@@ -5996,8 +5935,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 146.11
+        "reference_eci": 151.43,
+        "estimate": 146.04
        },
        {
         "table": "k2-mova",
@@ -6006,8 +5945,8 @@
         "claimed": 83.5,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 145.17
+        "reference_eci": 147.31,
+        "estimate": 145.15
        },
        {
         "table": "k2-mova",
@@ -6016,8 +5955,8 @@
         "claimed": 83.5,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
-        "estimate": 143.85
+        "reference_eci": 144.24,
+        "estimate": 143.86
        },
        {
         "table": "k2-mova",
@@ -6026,16 +5965,16 @@
         "claimed": 83.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 145.03
+        "reference_eci": 146.48,
+        "estimate": 145.04
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.04,
-      "sigma": 3.69,
-      "spread": 2.22,
+      "estimate": 147.03,
+      "sigma": 3.68,
+      "spread": 2.23,
       "n": 8,
       "rows": [
        {
@@ -6045,8 +5984,8 @@
         "claimed": 61.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 148.38
+        "reference_eci": 151.43,
+        "estimate": 148.31
        },
        {
         "table": "nanbeige",
@@ -6055,8 +5994,8 @@
         "claimed": 61.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 47.2,
-        "reference_eci": 146.47,
-        "estimate": 150.07
+        "reference_eci": 146.48,
+        "estimate": 150.08
        },
        {
         "table": "muse",
@@ -6065,8 +6004,8 @@
         "claimed": 51.7,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 148.49
+        "reference_eci": 146.48,
+        "estimate": 148.5
        },
        {
         "table": "muse",
@@ -6075,8 +6014,8 @@
         "claimed": 51.7,
         "reference": "Qwen3.6 27B",
         "reference_claimed": 60.7,
-        "reference_eci": 146.85,
-        "estimate": 144.63
+        "reference_eci": 146.89,
+        "estimate": 144.66
        },
        {
         "table": "k2-32b",
@@ -6085,8 +6024,8 @@
         "claimed": 51.7,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 79.8,
-        "reference_eci": 151.49,
-        "estimate": 143.57
+        "reference_eci": 151.43,
+        "estimate": 143.5
        },
        {
         "table": "k2-mova",
@@ -6095,8 +6034,8 @@
         "claimed": 51.7,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 146.78
+        "reference_eci": 147.31,
+        "estimate": 146.77
        },
        {
         "table": "k2-mova",
@@ -6105,8 +6044,8 @@
         "claimed": 51.7,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 145.88
+        "reference_eci": 144.24,
+        "estimate": 145.9
        },
        {
         "table": "k2-mova",
@@ -6115,8 +6054,8 @@
         "claimed": 51.7,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 148.49
+        "reference_eci": 146.48,
+        "estimate": 148.5
        }
       ]
      },
@@ -6143,15 +6082,15 @@
    {
     "name": "K2 Horizon 32B",
     "hf_repo": "IFM/K2-Horizon-32B",
-    "eci": 147.32,
-    "sd": 1.36,
-    "lo": 145.09,
-    "hi": 149.56,
+    "eci": 147.3,
+    "sd": 1.35,
+    "lo": 145.07,
+    "hi": 149.52,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 145.69,
-      "sigma": 3.77,
+      "estimate": 145.62,
+      "sigma": 3.75,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -6162,15 +6101,15 @@
         "claimed": 82.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 145.69
+        "reference_eci": 151.43,
+        "estimate": 145.62
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 146.28,
-      "sigma": 2.95,
+      "estimate": 146.22,
+      "sigma": 2.93,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -6181,8 +6120,8 @@
         "claimed": 62.6,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 79.8,
-        "reference_eci": 151.49,
-        "estimate": 146.28
+        "reference_eci": 151.43,
+        "estimate": 146.22
        }
       ]
      },
@@ -6211,13 +6150,13 @@
     "hf_repo": "IFM/K2-Horizon-MoVA-36B-A4B",
     "eci": 147.48,
     "sd": 1.38,
-    "lo": 145.21,
-    "hi": 149.76,
+    "lo": 145.2,
+    "hi": 149.75,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 143.12,
-      "sigma": 3.84,
+      "estimate": 143.11,
+      "sigma": 3.82,
       "spread": 0.72,
       "n": 3,
       "rows": [
@@ -6228,8 +6167,8 @@
         "claimed": 80.8,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 143.6
+        "reference_eci": 147.31,
+        "estimate": 143.58
        },
        {
         "table": "k2-mova",
@@ -6238,7 +6177,7 @@
         "claimed": 80.8,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 142.29
        },
        {
@@ -6248,7 +6187,7 @@
         "claimed": 80.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 143.47
        }
       ]
@@ -6256,7 +6195,7 @@
      {
       "benchmark": "Terminal Bench",
       "estimate": 148.75,
-      "sigma": 3.23,
+      "sigma": 3.22,
       "spread": 1.33,
       "n": 3,
       "rows": [
@@ -6267,8 +6206,8 @@
         "claimed": 58.6,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 148.48
+        "reference_eci": 147.31,
+        "estimate": 148.47
        },
        {
         "table": "k2-mova",
@@ -6277,8 +6216,8 @@
         "claimed": 58.6,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
-        "estimate": 147.58
+        "reference_eci": 144.24,
+        "estimate": 147.59
        },
        {
         "table": "k2-mova",
@@ -6287,8 +6226,8 @@
         "claimed": 58.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 150.19
+        "reference_eci": 146.48,
+        "estimate": 150.2
        }
       ]
      },
@@ -6316,15 +6255,15 @@
     "name": "G9v3-39A5B",
     "hf_repo": "ai9stars/G9v3-39A5B",
     "eci": 142.53,
-    "sd": 2.47,
-    "lo": 138.47,
-    "hi": 146.6,
+    "sd": 2.46,
+    "lo": 138.48,
+    "hi": 146.58,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
       "estimate": 142.95,
-      "sigma": 3.84,
-      "spread": 0.73,
+      "sigma": 3.82,
+      "spread": 0.72,
       "n": 3,
       "rows": [
        {
@@ -6334,8 +6273,8 @@
         "claimed": 80.5,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 86.7,
-        "reference_eci": 147.32,
-        "estimate": 143.44
+        "reference_eci": 147.31,
+        "estimate": 143.42
        },
        {
         "table": "k2-mova",
@@ -6344,8 +6283,8 @@
         "claimed": 80.5,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 84.1,
-        "reference_eci": 144.23,
-        "estimate": 142.12
+        "reference_eci": 144.24,
+        "estimate": 142.13
        },
        {
         "table": "k2-mova",
@@ -6354,15 +6293,15 @@
         "claimed": 80.5,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
-        "estimate": 143.3
+        "reference_eci": 146.48,
+        "estimate": 143.31
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 142.24,
-      "sigma": 3.23,
+      "estimate": 142.23,
+      "sigma": 3.22,
       "spread": 1.33,
       "n": 3,
       "rows": [
@@ -6373,8 +6312,8 @@
         "claimed": 32.6,
         "reference": "Nemotron 3 Ultra",
         "reference_claimed": 53.9,
-        "reference_eci": 147.32,
-        "estimate": 141.97
+        "reference_eci": 147.31,
+        "estimate": 141.95
        },
        {
         "table": "k2-mova",
@@ -6383,7 +6322,7 @@
         "claimed": 32.6,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.9,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 141.07
        },
        {
@@ -6393,7 +6332,7 @@
         "claimed": 32.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 143.68
        }
       ]
@@ -6410,8 +6349,8 @@
     "benchmarks": [
      {
       "benchmark": "Terminal Bench",
-      "estimate": 143.68,
-      "sigma": 2.95,
+      "estimate": 143.72,
+      "sigma": 2.93,
       "spread": 0.0,
       "n": 1,
       "rows": [
@@ -6422,8 +6361,8 @@
         "claimed": 44.6,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 29.2,
-        "reference_eci": 139.63,
-        "estimate": 143.68
+        "reference_eci": 139.66,
+        "estimate": 143.72
        }
       ]
      },
@@ -6450,16 +6389,16 @@
    {
     "name": "Dory 1.0 4B",
     "hf_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
-    "eci": 137.87,
-    "sd": 2.4,
-    "lo": 133.93,
+    "eci": 137.89,
+    "sd": 2.38,
+    "lo": 133.97,
     "hi": 141.81,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 136.88,
-      "sigma": 3.98,
-      "spread": 1.27,
+      "estimate": 136.9,
+      "sigma": 3.96,
+      "spread": 1.28,
       "n": 3,
       "rows": [
        {
@@ -6469,8 +6408,8 @@
         "claimed": 72.16,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 80.93,
-        "reference_eci": 139.63,
-        "estimate": 135.44
+        "reference_eci": 139.66,
+        "estimate": 135.46
        },
        {
         "table": "dory",
@@ -6479,8 +6418,8 @@
         "claimed": 72.16,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 80.43,
-        "reference_eci": 141.77,
-        "estimate": 137.85
+        "reference_eci": 141.83,
+        "estimate": 137.9
        },
        {
         "table": "dory",
@@ -6489,16 +6428,16 @@
         "claimed": 72.16,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 85.35,
-        "reference_eci": 144.23,
-        "estimate": 137.35
+        "reference_eci": 144.24,
+        "estimate": 137.34
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 138.43,
-      "sigma": 3.0,
-      "spread": 0.56,
+      "estimate": 138.45,
+      "sigma": 2.98,
+      "spread": 0.54,
       "n": 3,
       "rows": [
        {
@@ -6508,8 +6447,8 @@
         "claimed": 22.2,
         "reference": "Qwen3.5-9B",
         "reference_claimed": 24.0,
-        "reference_eci": 139.63,
-        "estimate": 139.02
+        "reference_eci": 139.66,
+        "estimate": 139.04
        },
        {
         "table": "dory",
@@ -6518,8 +6457,8 @@
         "claimed": 22.2,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 35.0,
-        "reference_eci": 141.77,
-        "estimate": 137.92
+        "reference_eci": 141.83,
+        "estimate": 137.98
        },
        {
         "table": "dory",
@@ -6528,7 +6467,7 @@
         "claimed": 22.2,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 43.0,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 138.34
        }
       ]
@@ -6538,16 +6477,16 @@
    {
     "name": "SenseNova-Loop-9B",
     "hf_repo": "sensenova/SenseNova-Loop-9B",
-    "eci": 144.29,
+    "eci": 144.15,
     "sd": 2.76,
-    "lo": 139.75,
-    "hi": 148.82,
+    "lo": 139.61,
+    "hi": 148.68,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 141.11,
-      "sigma": 3.81,
-      "spread": 0.55,
+      "estimate": 141.02,
+      "sigma": 3.78,
+      "spread": 0.5,
       "n": 3,
       "rows": [
        {
@@ -6557,8 +6496,8 @@
         "claimed": 74.8,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 90.5,
-        "reference_eci": 151.49,
-        "estimate": 141.58
+        "reference_eci": 151.43,
+        "estimate": 141.5
        },
        {
         "table": "sensenova_loop",
@@ -6567,7 +6506,7 @@
         "claimed": 74.8,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 85.7,
-        "reference_eci": 146.47,
+        "reference_eci": 146.48,
         "estimate": 140.5
        },
        {
@@ -6577,16 +6516,16 @@
         "claimed": 74.8,
         "reference": "Beam 1.0",
         "reference_claimed": 90.5,
-        "reference_eci": 151.15,
-        "estimate": 141.24
+        "reference_eci": 151.0,
+        "estimate": 141.07
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 147.77,
-      "sigma": 3.99,
-      "spread": 2.69,
+      "estimate": 147.7,
+      "sigma": 4.03,
+      "spread": 2.77,
       "n": 3,
       "rows": [
        {
@@ -6596,8 +6535,8 @@
         "claimed": 59.6,
         "reference": "Qwen 3.8 27B",
         "reference_claimed": 73.0,
-        "reference_eci": 151.49,
-        "estimate": 147.82
+        "reference_eci": 151.43,
+        "estimate": 147.75
        },
        {
         "table": "sensenova_loop",
@@ -6606,8 +6545,8 @@
         "claimed": 59.6,
         "reference": "Gemma 4 31B IT",
         "reference_claimed": 43.4,
-        "reference_eci": 146.47,
-        "estimate": 150.44
+        "reference_eci": 146.48,
+        "estimate": 150.45
        },
        {
         "table": "sensenova_loop",
@@ -6616,8 +6555,8 @@
         "claimed": 59.6,
         "reference": "Beam 1.0",
         "reference_claimed": 80.1,
-        "reference_eci": 151.15,
-        "estimate": 145.06
+        "reference_eci": 151.0,
+        "estimate": 144.91
        }
       ]
      }
@@ -6626,16 +6565,16 @@
    {
     "name": "Olmo 3.1 32B Think",
     "hf_repo": "allenai/Olmo-3.1-32B-Think",
-    "eci": 133.3,
+    "eci": 133.36,
     "sd": 3.88,
-    "lo": 126.91,
-    "hi": 139.68,
+    "lo": 126.97,
+    "hi": 139.74,
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 136.58,
-      "sigma": 7.1,
-      "spread": 2.51,
+      "estimate": 136.66,
+      "sigma": 7.08,
+      "spread": 2.54,
       "n": 4,
       "rows": [
        {
@@ -6645,8 +6584,8 @@
         "claimed": 88.6,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 133.82
+        "reference_eci": 137.08,
+        "estimate": 133.86
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6655,8 +6594,8 @@
         "claimed": 88.6,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 137.76
+        "reference_eci": 132.44,
+        "estimate": 137.85
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6665,8 +6604,8 @@
         "claimed": 88.6,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 135.29
+        "reference_eci": 127.78,
+        "estimate": 135.36
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6675,16 +6614,16 @@
         "claimed": 88.6,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 139.44
+        "reference_eci": 118.83,
+        "estimate": 139.57
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 130.67,
+      "estimate": 130.71,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.93,
       "n": 4,
       "rows": [
        {
@@ -6694,8 +6633,8 @@
         "claimed": 57.5,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 133.46
+        "reference_eci": 137.08,
+        "estimate": 133.51
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6704,8 +6643,8 @@
         "claimed": 57.5,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 132.31
+        "reference_eci": 132.44,
+        "estimate": 132.37
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6714,8 +6653,8 @@
         "claimed": 57.5,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 132.03
+        "reference_eci": 127.78,
+        "estimate": 132.06
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6724,16 +6663,16 @@
         "claimed": 57.5,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
+        "reference_eci": 118.83,
         "estimate": 124.89
        }
       ]
      },
      {
       "benchmark": "MMLU",
-      "estimate": 135.19,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "estimate": 135.27,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -6743,8 +6682,8 @@
         "claimed": 86.4,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 132.88
+        "reference_eci": 137.08,
+        "estimate": 132.9
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6753,8 +6692,8 @@
         "claimed": 86.4,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 133.92
+        "reference_eci": 132.44,
+        "estimate": 134.0
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6763,8 +6702,8 @@
         "claimed": 86.4,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 142.19
+        "reference_eci": 127.78,
+        "estimate": 142.32
        },
        {
         "table": "olmo3_olmo-3.1-32b-think",
@@ -6773,8 +6712,8 @@
         "claimed": 86.4,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 131.76
+        "reference_eci": 118.83,
+        "estimate": 131.85
        }
       ]
      }
@@ -6783,16 +6722,16 @@
    {
     "name": "Olmo 3 7B Think",
     "hf_repo": "allenai/Olmo-3-7B-Think",
-    "eci": 128.39,
+    "eci": 128.44,
     "sd": 3.88,
-    "lo": 122.0,
-    "hi": 134.77,
+    "lo": 122.05,
+    "hi": 134.83,
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 133.84,
-      "sigma": 7.1,
-      "spread": 2.5,
+      "estimate": 133.9,
+      "sigma": 7.08,
+      "spread": 2.55,
       "n": 4,
       "rows": [
        {
@@ -6802,8 +6741,8 @@
         "claimed": 86.6,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 131.09
+        "reference_eci": 137.08,
+        "estimate": 131.1
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6812,8 +6751,8 @@
         "claimed": 86.6,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 135.02
+        "reference_eci": 132.44,
+        "estimate": 135.1
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6822,8 +6761,8 @@
         "claimed": 86.6,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 132.55
+        "reference_eci": 127.78,
+        "estimate": 132.6
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6832,16 +6771,16 @@
         "claimed": 86.6,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 136.7
+        "reference_eci": 118.83,
+        "estimate": 136.81
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 126.81,
+      "estimate": 126.84,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.93,
       "n": 4,
       "rows": [
        {
@@ -6851,8 +6790,8 @@
         "claimed": 46.2,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 129.59
+        "reference_eci": 137.08,
+        "estimate": 129.64
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6861,8 +6800,8 @@
         "claimed": 46.2,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 128.45
+        "reference_eci": 132.44,
+        "estimate": 128.5
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6871,8 +6810,8 @@
         "claimed": 46.2,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 128.17
+        "reference_eci": 127.78,
+        "estimate": 128.19
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6881,16 +6820,16 @@
         "claimed": 46.2,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
-        "estimate": 121.03
+        "reference_eci": 118.83,
+        "estimate": 121.02
        }
       ]
      },
      {
       "benchmark": "MMLU",
       "estimate": 124.06,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -6900,8 +6839,8 @@
         "claimed": 77.8,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 121.75
+        "reference_eci": 137.08,
+        "estimate": 121.69
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6910,8 +6849,8 @@
         "claimed": 77.8,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 122.8
+        "reference_eci": 132.44,
+        "estimate": 122.78
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6920,8 +6859,8 @@
         "claimed": 77.8,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 131.06
+        "reference_eci": 127.78,
+        "estimate": 131.11
        },
        {
         "table": "olmo3_olmo-3-7b-think",
@@ -6930,8 +6869,8 @@
         "claimed": 77.8,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 120.63
+        "reference_eci": 118.83,
+        "estimate": 120.64
        }
       ]
      }
@@ -6947,9 +6886,9 @@
     "benchmarks": [
      {
       "benchmark": "BBH",
-      "estimate": 119.57,
-      "sigma": 7.1,
-      "spread": 2.5,
+      "estimate": 119.54,
+      "sigma": 7.08,
+      "spread": 2.55,
       "n": 4,
       "rows": [
        {
@@ -6959,8 +6898,8 @@
         "claimed": 71.2,
         "reference": "Qwen3-32B",
         "reference_claimed": 90.6,
-        "reference_eci": 137.02,
-        "estimate": 116.82
+        "reference_eci": 137.08,
+        "estimate": 116.74
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -6969,8 +6908,8 @@
         "claimed": 71.2,
         "reference": "Qwen3-8B",
         "reference_claimed": 84.4,
-        "reference_eci": 132.38,
-        "estimate": 120.75
+        "reference_eci": 132.44,
+        "estimate": 120.73
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -6979,8 +6918,8 @@
         "claimed": 71.2,
         "reference": "Gemma 3 27B",
         "reference_claimed": 82.4,
-        "reference_eci": 127.76,
-        "estimate": 118.28
+        "reference_eci": 127.78,
+        "estimate": 118.23
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -6989,16 +6928,16 @@
         "claimed": 71.2,
         "reference": "Gemma 2 27B",
         "reference_claimed": 66.0,
-        "reference_eci": 118.84,
-        "estimate": 122.43
+        "reference_eci": 118.83,
+        "estimate": 122.45
        }
       ]
      },
      {
       "benchmark": "GPQA diamond",
-      "estimate": 124.8,
+      "estimate": 124.82,
       "sigma": 5.43,
-      "spread": 3.9,
+      "spread": 3.92,
       "n": 4,
       "rows": [
        {
@@ -7008,8 +6947,8 @@
         "claimed": 40.4,
         "reference": "Qwen3-32B",
         "reference_claimed": 67.3,
-        "reference_eci": 137.02,
-        "estimate": 127.58
+        "reference_eci": 137.08,
+        "estimate": 127.62
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7018,8 +6957,8 @@
         "claimed": 40.4,
         "reference": "Qwen3-8B",
         "reference_claimed": 57.7,
-        "reference_eci": 132.38,
-        "estimate": 126.44
+        "reference_eci": 132.44,
+        "estimate": 126.48
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7028,8 +6967,8 @@
         "claimed": 40.4,
         "reference": "Gemma 3 27B",
         "reference_claimed": 45.0,
-        "reference_eci": 127.76,
-        "estimate": 126.16
+        "reference_eci": 127.78,
+        "estimate": 126.18
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7038,16 +6977,16 @@
         "claimed": 40.4,
         "reference": "Gemma 2 27B",
         "reference_claimed": 39.9,
-        "reference_eci": 118.84,
-        "estimate": 119.02
+        "reference_eci": 118.83,
+        "estimate": 119.01
        }
       ]
      },
      {
       "benchmark": "MMLU",
-      "estimate": 115.66,
-      "sigma": 8.89,
-      "spread": 4.75,
+      "estimate": 115.59,
+      "sigma": 8.95,
+      "spread": 4.78,
       "n": 4,
       "rows": [
        {
@@ -7057,8 +6996,8 @@
         "claimed": 69.1,
         "reference": "Qwen3-32B",
         "reference_claimed": 88.8,
-        "reference_eci": 137.02,
-        "estimate": 113.35
+        "reference_eci": 137.08,
+        "estimate": 113.22
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7067,8 +7006,8 @@
         "claimed": 69.1,
         "reference": "Qwen3-8B",
         "reference_claimed": 85.4,
-        "reference_eci": 132.38,
-        "estimate": 114.4
+        "reference_eci": 132.44,
+        "estimate": 114.32
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7077,8 +7016,8 @@
         "claimed": 69.1,
         "reference": "Gemma 3 27B",
         "reference_claimed": 74.6,
-        "reference_eci": 127.76,
-        "estimate": 122.66
+        "reference_eci": 127.78,
+        "estimate": 122.64
        },
        {
         "table": "olmo3_olmo-3-7b-instruct",
@@ -7087,94 +7026,8 @@
         "claimed": 69.1,
         "reference": "Gemma 2 27B",
         "reference_claimed": 76.1,
-        "reference_eci": 118.84,
-        "estimate": 112.23
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "name": "Qwen4-35B-A3B",
-    "hf_repo": "Qwen/Qwen4-35B-A3B",
-    "eci": 152.94,
-    "sd": 1.5,
-    "lo": 150.48,
-    "hi": 155.4,
-    "benchmarks": [
-     {
-      "benchmark": "APEX-Agents",
-      "estimate": 155.8,
-      "sigma": 6.13,
-      "spread": 1.0,
-      "n": 2,
-      "rows": [
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
-        "claimed": 59.0,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 47.5,
-        "reference_eci": 151.49,
-        "estimate": 156.5
-       },
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "APEX Agents v1.1 (Mercor)",
-        "claimed": 59.0,
-        "reference": "Inkling 2 Mini",
-        "reference_claimed": 50.9,
-        "reference_eci": 151.55,
-        "estimate": 155.09
-       }
-      ]
-     },
-     {
-      "benchmark": "GPQA diamond",
-      "estimate": 150.59,
-      "sigma": 4.01,
-      "spread": 1.36,
-      "n": 2,
-      "rows": [
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "GPQA (Diamond)",
-        "claimed": 86.9,
-        "reference": "Qwen 3.8 27B",
-        "reference_claimed": 89.2,
-        "reference_eci": 151.49,
-        "estimate": 149.63
-       },
-       {
-        "table": "qwen4_35b_a3b",
-        "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "claimed_benchmark": "GPQA (Diamond)",
-        "claimed": 86.9,
-        "reference": "Inkling 2 Mini",
-        "reference_claimed": 86.9,
-        "reference_eci": 151.55,
-        "estimate": 151.55
-       }
-      ]
-     },
-     {
-      "benchmark": "AA Intelligence Index",
-      "kind": "index",
-      "estimate": 153.13,
-      "sigma": 1.67,
-      "spread": 0.0,
-      "n": 31,
-      "rows": [
-       {
-        "claimed_benchmark": "Artificial Analysis Intelligence Index",
-        "claimed": 24.71,
-        "variant": "Xhigh",
-        "source": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-        "estimate": 153.13,
-        "reference": "calibration on 31 Epoch-scored models"
+        "reference_eci": 118.83,
+        "estimate": 112.17
        }
       ]
      }
@@ -7186,12 +7039,12 @@
     "eci": 142.29,
     "sd": 1.37,
     "lo": 140.03,
-    "hi": 144.55,
+    "hi": 144.54,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 138.88,
-      "sigma": 4.16,
+      "estimate": 138.91,
+      "sigma": 4.14,
       "spread": 1.75,
       "n": 3,
       "rows": [
@@ -7202,7 +7055,7 @@
         "claimed": 75.44,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 83.4,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 140.05
        },
        {
@@ -7212,8 +7065,8 @@
         "claimed": 75.44,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 79.61,
-        "reference_eci": 141.77,
-        "estimate": 139.73
+        "reference_eci": 141.83,
+        "estimate": 139.79
        },
        {
         "table": "nemotron35_lightning",
@@ -7222,16 +7075,16 @@
         "claimed": 75.44,
         "reference": "gpt-oss-20b",
         "reference_claimed": 71.46,
-        "reference_eci": 135.13,
-        "estimate": 136.87
+        "reference_eci": 135.15,
+        "estimate": 136.89
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 138.57,
-      "sigma": 2.97,
-      "spread": 0.37,
+      "estimate": 138.6,
+      "sigma": 2.95,
+      "spread": 0.34,
       "n": 3,
       "rows": [
        {
@@ -7241,7 +7094,7 @@
         "claimed": 24.58,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.38,
-        "reference_eci": 144.23,
+        "reference_eci": 144.24,
         "estimate": 138.8
        },
        {
@@ -7251,8 +7104,8 @@
         "claimed": 24.58,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 37.22,
-        "reference_eci": 141.77,
-        "estimate": 138.14
+        "reference_eci": 141.83,
+        "estimate": 138.2
        },
        {
         "table": "nemotron35_lightning",
@@ -7261,8 +7114,8 @@
         "claimed": 24.58,
         "reference": "gpt-oss-20b",
         "reference_claimed": 15.17,
-        "reference_eci": 135.13,
-        "estimate": 138.77
+        "reference_eci": 135.15,
+        "estimate": 138.79
        }
       ]
      },
@@ -7289,16 +7142,16 @@
    {
     "name": "Nemotron 3.5 Bolt 74B-A9B 24GB",
     "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
-    "eci": 145.73,
-    "sd": 2.35,
-    "lo": 141.88,
+    "eci": 145.77,
+    "sd": 2.32,
+    "lo": 141.95,
     "hi": 149.59,
     "benchmarks": [
      {
       "benchmark": "GPQA diamond",
-      "estimate": 146.09,
-      "sigma": 3.78,
-      "spread": 0.23,
+      "estimate": 146.13,
+      "sigma": 3.75,
+      "spread": 0.18,
       "n": 2,
       "rows": [
        {
@@ -7308,8 +7161,8 @@
         "claimed": 86.43,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 83.4,
-        "reference_eci": 144.23,
-        "estimate": 146.25
+        "reference_eci": 144.24,
+        "estimate": 146.26
        },
        {
         "table": "nemotron35_bolt74",
@@ -7318,16 +7171,16 @@
         "claimed": 86.43,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 79.61,
-        "reference_eci": 141.77,
-        "estimate": 145.93
+        "reference_eci": 141.83,
+        "estimate": 146.0
        }
       ]
      },
      {
       "benchmark": "Terminal Bench",
-      "estimate": 145.51,
-      "sigma": 2.99,
-      "spread": 0.47,
+      "estimate": 145.55,
+      "sigma": 2.96,
+      "spread": 0.43,
       "n": 2,
       "rows": [
        {
@@ -7337,8 +7190,8 @@
         "claimed": 50.98,
         "reference": "Qwen 3.6 35B-A3B",
         "reference_claimed": 44.38,
-        "reference_eci": 144.23,
-        "estimate": 145.84
+        "reference_eci": 144.24,
+        "estimate": 145.85
        },
        {
         "table": "nemotron35_bolt74",
@@ -7347,8 +7200,8 @@
         "claimed": 50.98,
         "reference": "Gemma 4 26B A4B",
         "reference_claimed": 37.22,
-        "reference_eci": 141.77,
-        "estimate": 145.18
+        "reference_eci": 141.83,
+        "estimate": 145.24
        }
       ]
      }
@@ -7357,39 +7210,39 @@
   ],
   "backtest": {
    "APEX-Agents": {
-    "rmse": 6.05,
-    "pairs": 3424,
-    "models": 67,
+    "rmse": 6.12,
+    "pairs": 3634,
+    "models": 69,
     "edi": 156.52,
-    "slope": 0.0926
+    "slope": 0.091
    },
    "BBH": {
-    "rmse": 6.64,
-    "pairs": 542,
+    "rmse": 6.61,
+    "pairs": 536,
     "models": 39,
-    "edi": 106.22,
-    "slope": 0.0673
+    "edi": 106.01,
+    "slope": 0.0669
    },
    "GPQA diamond": {
-    "rmse": 3.77,
-    "pairs": 15258,
-    "models": 191,
-    "edi": 133.98,
-    "slope": 0.1177
+    "rmse": 3.75,
+    "pairs": 15328,
+    "models": 192,
+    "edi": 133.99,
+    "slope": 0.1174
    },
    "MMLU": {
-    "rmse": 7.51,
-    "pairs": 2724,
+    "rmse": 7.56,
+    "pairs": 2710,
     "models": 92,
-    "edi": 102.81,
-    "slope": 0.0535
+    "edi": 102.58,
+    "slope": 0.0531
    },
    "Terminal Bench": {
-    "rmse": 2.95,
-    "pairs": 810,
+    "rmse": 2.93,
+    "pairs": 808,
     "models": 32,
-    "edi": 149.39,
-    "slope": 0.1649
+    "edi": 149.4,
+    "slope": 0.1647
    },
    "AA Intelligence Index": {
     "rmse": 1.67,
@@ -7402,5 +7255,22 @@
   }
  },
  "unclassified": [],
- "events": []
+ "events": [
+  {
+   "type": "top3",
+   "title": "Qwen4-35B-A3B enters the top 3 (ECI 151.3)",
+   "detail": "Rank 3 of 74 single-GPU models.",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "url_label": "Model card",
+   "key": "Qwen4-35B-A3B"
+  },
+  {
+   "type": "new_model",
+   "title": "New single-GPU model scored: Qwen4-35B-A3B (ECI 151.3, rank 3)",
+   "detail": "35.0B parameters, released 2026-12-04. Our estimate from its developer's claims was 152.9 (150.5-155.4).",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "url_label": "Model card",
+   "key": "Qwen4-35B-A3B"
+  }
+ ]
 }

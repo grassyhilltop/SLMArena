@@ -525,5 +525,12 @@
   "downloads": 251779,
   "likes": 98,
   "fetched": "2026-12-17"
+ },
+ "Qwen/Qwen4-35B-A3B": {
+  "id": "Qwen/Qwen4-35B-A3B",
+  "params_b": 56.82,
+  "downloads": 403520,
+  "likes": 10491,
+  "fetched": "2026-12-18"
  }
 }

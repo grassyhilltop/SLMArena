@@ -8,7 +8,8 @@
   "Gemma 4 31B IT",
   "Qwen 3.6 35B-A3B",
   "Inkling 2 Mini",
-  "Qwen 3.8 27B"
+  "Qwen 3.8 27B",
+  "Qwen4-35B-A3B"
  ],
  "scored": [
   "Qwen 3.8 27B",
@@ -83,7 +84,8 @@
   "Dolly 2.0-12b",
   "Cerebras-GPT-13B",
   "Inkling 2 Mini",
-  "Gemma 4 31B IT QAT"
+  "Gemma 4 31B IT QAT",
+  "Qwen4-35B-A3B"
  ],
  "crossed": [],
  "released": [
