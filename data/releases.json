@@ -1,5 +1,33 @@
 [
  {
+  "hf_repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+  "first_seen": "2026-12-19",
+  "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+  "org": "NVIDIA",
+  "country": "United States of America",
+  "created": "2026-12-18",
+  "params_b": 30.0,
+  "active_b": 3.0,
+  "params_all_in_b": 31.6,
+  "weights_gb": null,
+  "likes": 189,
+  "downloads": 1392
+ },
+ {
+  "hf_repo": "meta-models/Muse-Glimmer-1.5-30B",
+  "first_seen": "2026-12-19",
+  "name": "Muse-Glimmer-1.5-30B",
+  "org": "Meta AI",
+  "country": "United States of America",
+  "created": "2026-12-10",
+  "params_b": 30.0,
+  "active_b": null,
+  "params_all_in_b": 29.8,
+  "weights_gb": null,
+  "likes": 618,
+  "downloads": 4645
+ },
+ {
   "hf_repo": "Nanbeige/Nanbeige4.3-3B",
   "first_seen": "2026-12-10",
   "name": "Nanbeige4.3-3B",
@@ -9,8 +37,8 @@
   "params_b": 3.0,
   "active_b": null,
   "params_all_in_b": 4.2,
-  "likes": 1681,
-  "downloads": 19732,
+  "likes": 1715,
+  "downloads": 21113,
   "weights_gb": null
  },
  {
@@ -23,8 +51,8 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 10491,
-  "downloads": 403520,
+  "likes": 10678,
+  "downloads": 423983,
   "weights_gb": null
  },
  {
@@ -37,8 +65,8 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 448,
-  "downloads": 8385,
+  "likes": 449,
+  "downloads": 8624,
   "weights_gb": null
  },
  {
@@ -51,8 +79,8 @@
   "params_b": 8.0,
   "active_b": null,
   "params_all_in_b": 8.7,
-  "likes": 235,
-  "downloads": 11027,
+  "likes": 236,
+  "downloads": 11529,
   "weights_gb": null
  },
  {
