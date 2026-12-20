@@ -9,16 +9,16 @@
  "Qwen/Qwen3.8-27B": {
   "id": "Qwen/Qwen3.8-27B",
   "params_b": 27.78,
-  "downloads": 4114280,
-  "likes": 21426,
-  "fetched": "2026-12-13"
+  "downloads": 3465451,
+  "likes": 21602,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3.6-27B": {
   "id": "Qwen/Qwen3.6-27B",
   "params_b": 27.78,
-  "downloads": 1643524,
+  "downloads": 1274524,
   "likes": 2348,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "deepseek-ai/DeepSeek-V3.2": {
   "id": "deepseek-ai/DeepSeek-V3.2",
@@ -30,487 +30,487 @@
  "google/gemma-4-31B-it": {
   "id": "google/gemma-4-31B-it",
   "params_b": 31.27,
-  "downloads": 5185867,
-  "likes": 4474,
-  "fetched": "2026-12-13"
+  "downloads": 4883611,
+  "likes": 4511,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3.6-35B-A3B": {
   "id": "Qwen/Qwen3.6-35B-A3B",
   "params_b": 35.95,
-  "downloads": 3172998,
-  "likes": 3243,
-  "fetched": "2026-12-13"
+  "downloads": 3214229,
+  "likes": 3259,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3.5-35B-A3B": {
   "id": "Qwen/Qwen3.5-35B-A3B",
   "params_b": 35.95,
-  "downloads": 756283,
-  "likes": 1566,
-  "fetched": "2026-12-13"
+  "downloads": 633863,
+  "likes": 1569,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-235B-A22B-Thinking-2507": {
   "id": "Qwen/Qwen3-235B-A22B-Thinking-2507",
   "params_b": 235.09,
-  "downloads": 6926,
-  "likes": 413,
-  "fetched": "2026-12-13"
+  "downloads": 7889,
+  "likes": 414,
+  "fetched": "2026-12-20"
  },
  "google/gemma-4-26B-A4B-it": {
   "id": "google/gemma-4-26B-A4B-it",
   "params_b": 25.81,
-  "downloads": 3377702,
-  "likes": 1907,
-  "fetched": "2026-12-13"
+  "downloads": 2902039,
+  "likes": 1942,
+  "fetched": "2026-12-20"
  },
  "moonshotai/Kimi-K2-Instruct": {
   "id": "moonshotai/Kimi-K2-Instruct",
   "params_b": 1026.41,
-  "downloads": 187738,
-  "likes": 2372,
-  "fetched": "2026-12-13"
+  "downloads": 153122,
+  "likes": 2373,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3.5-9B": {
   "id": "Qwen/Qwen3.5-9B",
   "params_b": 9.65,
-  "downloads": 4399921,
-  "likes": 2478,
-  "fetched": "2026-12-13"
+  "downloads": 3687213,
+  "likes": 2552,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-30B-A3B-Thinking-2507": {
   "id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
   "params_b": 30.53,
-  "downloads": 45428,
-  "likes": 383,
-  "fetched": "2026-12-13"
+  "downloads": 41016,
+  "likes": 384,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-235B-A22B-Instruct-2507": {
   "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
   "params_b": 235.09,
-  "downloads": 24994,
+  "downloads": 18782,
   "likes": 810,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-32B": {
   "id": "Qwen/Qwen3-32B",
   "params_b": 32.76,
-  "downloads": 4472519,
-  "likes": 767,
-  "fetched": "2026-12-13"
+  "downloads": 3937430,
+  "likes": 770,
+  "fetched": "2026-12-20"
  },
  "Qwen/QwQ-32B": {
   "id": "Qwen/QwQ-32B",
   "params_b": 32.76,
-  "downloads": 31268,
-  "likes": 2925,
-  "fetched": "2026-12-13"
+  "downloads": 31566,
+  "likes": 2927,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-14B": {
   "id": "Qwen/Qwen3-14B",
   "params_b": 14.77,
-  "downloads": 12840215,
-  "likes": 571,
-  "fetched": "2026-12-13"
+  "downloads": 12084954,
+  "likes": 584,
+  "fetched": "2026-12-20"
  },
  "openai/gpt-oss-20b": {
   "id": "openai/gpt-oss-20b",
   "params_b": 20.91,
-  "downloads": 5514326,
-  "likes": 5318,
-  "fetched": "2026-12-13"
+  "downloads": 5196413,
+  "likes": 5354,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-30B-A3B-Instruct-2507": {
   "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
   "params_b": 30.53,
-  "downloads": 708253,
-  "likes": 847,
-  "fetched": "2026-12-13"
+  "downloads": 674822,
+  "likes": 848,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-30B-A3B": {
   "id": "Qwen/Qwen3-30B-A3B",
   "params_b": 30.53,
-  "downloads": 1029393,
-  "likes": 976,
-  "fetched": "2026-12-13"
+  "downloads": 985200,
+  "likes": 982,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen3-8B": {
   "id": "Qwen/Qwen3-8B",
   "params_b": 8.19,
-  "downloads": 5301566,
-  "likes": 1568,
-  "fetched": "2026-12-13"
+  "downloads": 5022161,
+  "likes": 1580,
+  "fetched": "2026-12-20"
  },
  "microsoft/phi-4": {
   "id": "microsoft/phi-4",
   "params_b": 14.66,
-  "downloads": 219438,
-  "likes": 2335,
-  "fetched": "2026-12-13"
+  "downloads": 262373,
+  "likes": 2341,
+  "fetched": "2026-12-20"
  },
  "google/gemma-3-27b-it": {
   "id": "google/gemma-3-27b-it",
   "params_b": 27.43,
-  "downloads": 197861,
-  "likes": 2087,
-  "fetched": "2026-12-13"
+  "downloads": 248254,
+  "likes": 2093,
+  "fetched": "2026-12-20"
  },
  "mistralai/Mistral-Large-Instruct-2407": {
   "id": "mistralai/Mistral-Large-Instruct-2407",
   "params_b": 122.61,
-  "downloads": 3507,
+  "downloads": 3324,
   "likes": 874,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "deepseek-ai/DeepSeek-V2": {
   "id": "deepseek-ai/DeepSeek-V2",
   "params_b": 235.74,
-  "downloads": 4850,
+  "downloads": 6539,
   "likes": 337,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-32B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
   "params_b": 32.76,
-  "downloads": 418212,
-  "likes": 2218,
-  "fetched": "2026-12-13"
+  "downloads": 417631,
+  "likes": 2223,
+  "fetched": "2026-12-20"
  },
  "google/gemma-2-27b-it": {
   "id": "google/gemma-2-27b-it",
   "params_b": 27.23,
-  "downloads": 17666,
-  "likes": 575,
-  "fetched": "2026-12-13"
+  "downloads": 16574,
+  "likes": 576,
+  "fetched": "2026-12-20"
  },
  "microsoft/Phi-3-small-8k-instruct": {
   "id": "microsoft/Phi-3-small-8k-instruct",
   "params_b": 7.39,
-  "downloads": 6710,
+  "downloads": 5052,
   "likes": 175,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "microsoft/Phi-3-medium-4k-instruct": {
   "id": "microsoft/Phi-3-medium-4k-instruct",
   "params_b": 13.96,
-  "downloads": 15786,
+  "downloads": 12546,
   "likes": 225,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "mistralai/Mistral-Nemo-Instruct-2407": {
   "id": "mistralai/Mistral-Nemo-Instruct-2407",
   "params_b": 12.25,
-  "downloads": 63836,
-  "likes": 1714,
-  "fetched": "2026-12-13"
+  "downloads": 64475,
+  "likes": 1717,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-14B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-14B-Instruct",
   "params_b": 14.77,
-  "downloads": 1238808,
-  "likes": 217,
-  "fetched": "2026-12-13"
+  "downloads": 1154474,
+  "likes": 220,
+  "fetched": "2026-12-20"
  },
  "mistralai/Mixtral-8x7B-v0.1": {
   "id": "mistralai/Mixtral-8x7B-v0.1",
   "params_b": 46.7,
-  "downloads": 29703,
-  "likes": 1837,
-  "fetched": "2026-12-13"
+  "downloads": 26586,
+  "likes": 1845,
+  "fetched": "2026-12-20"
  },
  "google/gemma-2-9b-it": {
   "id": "google/gemma-2-9b-it",
   "params_b": 9.24,
-  "downloads": 471435,
-  "likes": 951,
-  "fetched": "2026-12-13"
+  "downloads": 528632,
+  "likes": 955,
+  "fetched": "2026-12-20"
  },
  "meta-llama/Llama-3.1-8B-Instruct": {
   "id": "meta-llama/Llama-3.1-8B-Instruct",
   "params_b": 8.03,
-  "downloads": 3517310,
-  "likes": 8360,
-  "fetched": "2026-12-13"
+  "downloads": 3481563,
+  "likes": 8466,
+  "fetched": "2026-12-20"
  },
  "microsoft/Phi-3-mini-4k-instruct": {
   "id": "microsoft/Phi-3-mini-4k-instruct",
   "params_b": 3.82,
-  "downloads": 289560,
+  "downloads": 286407,
   "likes": 1482,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "meta-llama/Meta-Llama-3-8B": {
   "id": "meta-llama/Meta-Llama-3-8B",
   "params_b": 8.03,
-  "downloads": 111803,
-  "likes": 6751,
-  "fetched": "2026-12-13"
+  "downloads": 103916,
+  "likes": 6770,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-7B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-7B-Instruct",
   "params_b": 7.62,
-  "downloads": 1252827,
-  "likes": 874,
-  "fetched": "2026-12-13"
+  "downloads": 1034054,
+  "likes": 879,
+  "fetched": "2026-12-20"
  },
  "google/gemma-7b": {
   "id": "google/gemma-7b",
   "params_b": 8.54,
-  "downloads": 38203,
-  "likes": 3421,
-  "fetched": "2026-12-13"
+  "downloads": 36814,
+  "likes": 3423,
+  "fetched": "2026-12-20"
  },
  "mistralai/Mistral-7B-v0.1": {
   "id": "mistralai/Mistral-7B-v0.1",
   "params_b": 7.24,
-  "downloads": 211862,
-  "likes": 4151,
-  "fetched": "2026-12-13"
+  "downloads": 187215,
+  "likes": 4154,
+  "fetched": "2026-12-20"
  },
  "01-ai/Yi-9B": {
   "id": "01-ai/Yi-9B",
   "params_b": 8.83,
-  "downloads": 10147,
+  "downloads": 9883,
   "likes": 188,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen-14B": {
   "id": "Qwen/Qwen-14B",
   "params_b": 14.17,
-  "downloads": 4274,
+  "downloads": 4338,
   "likes": 214,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "deepseek-ai/DeepSeek-Coder-V2-Lite-Base": {
   "id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Base",
   "params_b": 15.71,
-  "downloads": 5149,
+  "downloads": 5244,
   "likes": 126,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "tiiuae/falcon-11B": {
   "id": "tiiuae/falcon-11B",
   "params_b": 11.1,
-  "downloads": 5849,
+  "downloads": 5412,
   "likes": 219,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "internlm/internlm-20b": {
   "id": "internlm/internlm-20b",
   "params_b": null,
   "downloads": 418,
   "likes": 77,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-3B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-3B-Instruct",
   "params_b": 3.09,
-  "downloads": 342716,
-  "likes": 156,
-  "fetched": "2026-12-13"
+  "downloads": 344438,
+  "likes": 162,
+  "fetched": "2026-12-20"
  },
  "meta-llama/Llama-2-13b-hf": {
   "id": "meta-llama/Llama-2-13b-hf",
   "params_b": 13.02,
-  "downloads": 11227,
-  "likes": 662,
-  "fetched": "2026-12-13"
+  "downloads": 10452,
+  "likes": 663,
+  "fetched": "2026-12-20"
  },
  "microsoft/phi-2": {
   "id": "microsoft/phi-2",
   "params_b": 2.78,
-  "downloads": 174568,
+  "downloads": 131491,
   "likes": 3483,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "bigcode/starcoder2-15b": {
   "id": "bigcode/starcoder2-15b",
   "params_b": 15.96,
-  "downloads": 4786,
+  "downloads": 4626,
   "likes": 685,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "01-ai/Yi-6B": {
   "id": "01-ai/Yi-6B",
   "params_b": 6.06,
-  "downloads": 18091,
+  "downloads": 18561,
   "likes": 377,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "baichuan-inc/Baichuan2-13B-Base": {
   "id": "baichuan-inc/Baichuan2-13B-Base",
   "params_b": null,
-  "downloads": 902,
+  "downloads": 850,
   "likes": 82,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "tiiuae/falcon-40b": {
   "id": "tiiuae/falcon-40b",
   "params_b": 41.84,
-  "downloads": 13672,
-  "likes": 2438,
-  "fetched": "2026-12-13"
+  "downloads": 13780,
+  "likes": 2439,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen-7B": {
   "id": "Qwen/Qwen-7B",
   "params_b": 7.72,
-  "downloads": 28560,
-  "likes": 399,
-  "fetched": "2026-12-13"
+  "downloads": 19914,
+  "likes": 400,
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-1.5B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
   "params_b": 1.54,
-  "downloads": 153345,
+  "downloads": 151462,
   "likes": 167,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "internlm/internlm-7b": {
   "id": "internlm/internlm-7b",
   "params_b": null,
-  "downloads": 1175,
+  "downloads": 1076,
   "likes": 96,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "baichuan-inc/Baichuan2-7B-Base": {
   "id": "baichuan-inc/Baichuan2-7B-Base",
   "params_b": null,
-  "downloads": 1642,
+  "downloads": 1628,
   "likes": 85,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "PrimeIntellect/INTELLECT-1": {
   "id": "PrimeIntellect/INTELLECT-1",
   "params_b": 10.21,
-  "downloads": 661,
+  "downloads": 632,
   "likes": 66,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "meta-llama/Llama-2-7b-hf": {
   "id": "meta-llama/Llama-2-7b-hf",
   "params_b": 6.74,
-  "downloads": 150357,
-  "likes": 2540,
-  "fetched": "2026-12-13"
+  "downloads": 139733,
+  "likes": 2549,
+  "fetched": "2026-12-20"
  },
  "deepseek-ai/deepseek-coder-33b-base": {
   "id": "deepseek-ai/deepseek-coder-33b-base",
   "params_b": 33.34,
-  "downloads": 1275,
+  "downloads": 1274,
   "likes": 79,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "lmsys/vicuna-13b-v1.1": {
   "id": "lmsys/vicuna-13b-v1.1",
   "params_b": null,
-  "downloads": 538,
+  "downloads": 518,
   "likes": 100,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "google/gemma-2b": {
   "id": "google/gemma-2b",
   "params_b": 2.51,
-  "downloads": 112911,
-  "likes": 1291,
-  "fetched": "2026-12-13"
+  "downloads": 89509,
+  "likes": 1292,
+  "fetched": "2026-12-20"
  },
  "Qwen/CodeQwen1.5-7B": {
   "id": "Qwen/CodeQwen1.5-7B",
   "params_b": 7.25,
-  "downloads": 1015,
+  "downloads": 906,
   "likes": 105,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "THUDM/chatglm2-6b": {
   "id": "zai-org/chatglm2-6b",
   "params_b": null,
-  "downloads": 253855,
-  "likes": 2059,
-  "fetched": "2026-12-13"
+  "downloads": 242719,
+  "likes": 2062,
+  "fetched": "2026-12-20"
  },
  "tiiuae/falcon-7b": {
   "id": "tiiuae/falcon-7b",
   "params_b": 7.22,
-  "downloads": 131154,
+  "downloads": 127206,
   "likes": 1108,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "bigcode/starcoder2-7b": {
   "id": "bigcode/starcoder2-7b",
   "params_b": 7.17,
-  "downloads": 13298,
+  "downloads": 12425,
   "likes": 227,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Salesforce/xgen-7b-8k-base": {
   "id": "Salesforce/xgen-7b-8k-base",
   "params_b": null,
-  "downloads": 1310,
+  "downloads": 1136,
   "likes": 317,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "microsoft/phi-1_5": {
   "id": "microsoft/phi-1_5",
   "params_b": 1.42,
-  "downloads": 74760,
+  "downloads": 65266,
   "likes": 1365,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen2.5-Coder-0.5B-Instruct": {
   "id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
   "params_b": 0.49,
-  "downloads": 59455,
-  "likes": 92,
-  "fetched": "2026-12-13"
+  "downloads": 54885,
+  "likes": 93,
+  "fetched": "2026-12-20"
  },
  "deepseek-ai/deepseek-coder-6.7b-base": {
   "id": "deepseek-ai/deepseek-coder-6.7b-base",
   "params_b": 6.74,
-  "downloads": 34012,
+  "downloads": 22617,
   "likes": 129,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "bigcode/starcoder2-3b": {
   "id": "bigcode/starcoder2-3b",
   "params_b": 3.03,
-  "downloads": 30185,
+  "downloads": 37035,
   "likes": 230,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "openlm-research/open_llama_7b": {
   "id": "openlm-research/open_llama_7b",
   "params_b": null,
-  "downloads": 3287,
+  "downloads": 2523,
   "likes": 139,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "Qwen/Qwen-1_8B": {
   "id": "Qwen/Qwen-1_8B",
   "params_b": 1.84,
-  "downloads": 1726,
+  "downloads": 3027,
   "likes": 76,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "togethercomputer/RedPajama-INCITE-7B-Base": {
   "id": "togethercomputer/RedPajama-INCITE-7B-Base",
   "params_b": null,
-  "downloads": 1555,
+  "downloads": 1548,
   "likes": 93,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "mosaicml/mpt-30b": {
   "missing": true,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "mosaicml/mpt-7b": {
   "missing": true,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "databricks/dolly-v2-12b": {
   "missing": true,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "cerebras/Cerebras-GPT-13B": {
   "missing": true,
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-20"
  },
  "thinkingmachines/Inkling-2-Mini": {
   "id": "thinkingmachines/Inkling-2-Mini",
