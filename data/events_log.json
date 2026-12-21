@@ -97,5 +97,104 @@
   "url_label": "Model card",
   "key": "release:meta-models/Muse-Glimmer-1.5-30B",
   "date": "2026-12-19"
+ },
+ {
+  "type": "new_leader",
+  "title": "New No. 1 single-GPU model: Muse Glimmer 1.5 (ECI 156.3)",
+  "detail": "Muse Glimmer 1.5 (Meta AI, 30.0B) now tops the leaderboard.",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "url_label": "Announcement",
+  "key": "Muse Glimmer 1.5",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "top3",
+  "title": "Muse Glimmer 1.5 INT4 enters the top 3 (ECI 154.7)",
+  "detail": "Rank 2 of 81 single-GPU models.",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "url_label": "Announcement",
+  "key": "Muse Glimmer 1.5 INT4",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Muse Glimmer 1.5 (ECI 156.3, rank 1)",
+  "detail": "30.0B parameters, released 2026-12-18.",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "url_label": "Announcement",
+  "key": "Muse Glimmer 1.5",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Muse Glimmer 1.5 INT4 (ECI 154.7, rank 2)",
+  "detail": "30.0B parameters, released 2026-12-18.",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "url_label": "Announcement",
+  "key": "Muse Glimmer 1.5 INT4",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Mistral Small 3.1 (ECI 126.4, rank 23)",
+  "detail": "24.0B parameters, released 2025-03-17.",
+  "url": "https://mistral.ai/news/mistral-small-3-1",
+  "url_label": "Announcement",
+  "key": "Mistral Small 3.1",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Gemma 3 12B (ECI 120.6, rank 24)",
+  "detail": "12.0B parameters, released 2025-03-12.",
+  "url": "https://storage.googleapis.com/deepmind-media/gemma/Gemma3Report.pdf",
+  "url_label": "Announcement",
+  "key": "Gemma 3 12B",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Qwen2.5-7B (ECI 116.4, rank 27)",
+  "detail": "7.6B parameters, released 2024-09-19.",
+  "url": "https://qwenlm.github.io/blog/qwen2.5/",
+  "url_label": "Announcement",
+  "key": "Qwen2.5-7B",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Yi-34B (ECI 110.3, rank 36)",
+  "detail": "34.0B parameters, released 2023-11-02.",
+  "url": "https://arxiv.org/abs/2403.04652",
+  "url_label": "Announcement",
+  "key": "Yi-34B",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "new_model",
+  "title": "New single-GPU model scored: Baichuan1-7B (ECI 69.9, rank 71)",
+  "detail": "7.0B parameters, released 2023-06-01.",
+  "url": "https://huggingface.co/baichuan-inc/Baichuan-7B",
+  "url_label": "Model card",
+  "key": "Baichuan1-7B",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "release",
+  "title": "New single-GPU model released: DR-Tulu2-4B (Allen Institute for AI, 4B)",
+  "detail": "Released on Hugging Face on 2026-11-30: https://huggingface.co/allenai/DR-Tulu2-4B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+  "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
+  "url_label": "Model card",
+  "key": "release:allenai/DR-Tulu2-4B",
+  "date": "2026-12-21"
+ },
+ {
+  "type": "threshold",
+  "title": "A single-GPU model reached Anthropic's self-replication floor on the ECI (153.0)",
+  "detail": "Muse Glimmer 1.5 scores 156.3 on the ECI, at or above GLM-5.2, the only open-weight model that completed end-to-end replication in Anthropic's simplified evaluation. The ECI is a general capability index and only a rough proxy for replication ability; this does not show that Muse Glimmer 1.5 can self-replicate.",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "url_label": "Announcement",
+  "key": "selfrep:GLM-5.2",
+  "date": "2026-12-21"
  }
 ]

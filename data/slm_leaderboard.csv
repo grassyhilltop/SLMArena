@@ -1,75 +1,82 @@
 rank,rank_ub,model,eci,eci_ci_low,eci_ci_high,release_date,organization,params_b,active_b,vram_4bit_gb,smallest_gpu_gb,hugging_face,params_source
-1,1,Inkling 2 Mini,151.51,149.8,153.35,2026-11-20,Thinking Machines,26.4,5.4,13.2,24,https://huggingface.co/thinkingmachines/Inkling-2-Mini,curated
-2,1,Qwen3.8-27B,151.43,149.66,153.24,2026-08-14,Alibaba,27.0,,13.5,24,https://huggingface.co/Qwen/Qwen3.8-27B,Epoch AI
-3,1,Qwen4-35B-A3B,151.28,149.29,153.35,2026-12-04,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen4-35B-A3B,tracked list (watchlist)
-4,4,Qwen3.6-27B,146.89,144.88,149.0,2026-04-22,Alibaba,27.0,,13.5,24,https://huggingface.co/Qwen/Qwen3.6-27B,Epoch AI
-5,4,Gemma 4 31B,146.48,144.71,148.26,2026-04-02,Google DeepMind,31.0,,15.5,24,https://huggingface.co/google/gemma-4-31B-it,Epoch AI
-6,4,Gemma 4 31B (QAT),146.37,144.21,148.53,2026-06-05,Google DeepMind,31.0,,15.5,24,https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct,curated
-7,4,Qwen3.6-35B-A3B,144.24,142.43,146.06,2026-04-14,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen3.6-35B-A3B,Epoch AI
-8,4,Qwen3.5-35B-A3B,144.13,141.57,146.72,2026-02-24,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,Epoch AI
-9,7,Gemma 4 26B-A4B,141.83,139.62,144.08,2026-04-02,Google DeepMind,25.2,3.8,12.6,24,https://huggingface.co/google/gemma-4-26B-A4B-it,Epoch AI
-10,8,Qwen3.5-9B,139.66,137.44,141.77,2026-02-24,Alibaba,9.0,,4.5,8,https://huggingface.co/Qwen/Qwen3.5-9B,Epoch AI
-11,9,Qwen3-30B-A3B-Thinking-2507,138.59,136.06,141.02,2025-07-30,Alibaba,30.5,3.3,15.3,24,https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507,Hugging Face safetensors
-12,10,Qwen3-32B,137.08,134.75,139.31,2025-04-29,Alibaba,32.8,,16.4,24,https://huggingface.co/Qwen/Qwen3-32B,Epoch AI
-13,10,QwQ-32B,136.68,134.12,139.17,2025-03-05,Alibaba,32.5,,16.2,24,https://huggingface.co/Qwen/QwQ-32B,Epoch AI
-14,10,Qwen3-14B,136.31,133.72,138.76,2025-04-29,Alibaba,14.8,,7.4,12,https://huggingface.co/Qwen/Qwen3-14B,Epoch AI
-15,10,gpt-oss-20b,135.15,132.64,137.52,2025-08-05,OpenAI,20.9,3.6,10.5,16,https://huggingface.co/openai/gpt-oss-20b,Epoch AI
-16,10,Qwen3-30B-A3B-Instruct-2507,135.01,132.23,137.58,2025-07-29,Alibaba,30.5,3.3,15.3,24,https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507,Hugging Face safetensors
-17,11,Qwen3-30B-A3B,134.46,131.78,136.97,2025-04-29,Alibaba,30.0,3.3,15.0,24,https://huggingface.co/Qwen/Qwen3-30B-A3B,Epoch AI
-18,12,Qwen3-8B,132.44,129.54,135.07,2025-04-28,Alibaba,8.2,,4.1,8,https://huggingface.co/Qwen/Qwen3-8B,Epoch AI
-19,17,Phi-4,129.4,126.4,132.2,2024-12-12,Microsoft Research,14.0,,7.0,12,https://huggingface.co/microsoft/phi-4,Epoch AI
-20,18,Gemma 3 27B,127.78,124.84,130.49,2025-03-12,Google DeepMind,27.0,,13.5,24,https://huggingface.co/google/gemma-3-27b-it,Epoch AI
-21,21,Gemma 2 27B,118.83,114.7,122.53,2024-06-24,Google DeepMind,27.0,,13.5,24,https://huggingface.co/google/gemma-2-27b-it,Epoch AI
-22,19,Qwen2.5-Coder-32B,118.73,110.11,127.26,2024-09-18,Alibaba,32.8,,16.4,24,https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct,Hugging Face safetensors
-23,21,Phi-3-small,116.34,110.52,121.9,2024-04-23,Microsoft,7.4,,3.7,8,https://huggingface.co/microsoft/Phi-3-small-8k-instruct,Epoch AI
-24,21,Phi-3-medium,114.16,109.27,118.4,2024-04-23,Microsoft,14.0,,7.0,12,https://huggingface.co/microsoft/Phi-3-medium-4k-instruct,Epoch AI
-25,21,Mistral NeMo 12B,114.01,109.04,118.4,2024-07-18,Mistral AI,12.0,,6.0,8,https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407,Epoch AI
-26,21,Qwen2.5-Coder-14B,113.82,105.06,122.02,2024-09-18,Alibaba,14.8,,7.4,12,https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct,Hugging Face safetensors
-27,21,Mixtral 8x7B,113.33,108.52,117.5,2023-12-11,Mistral AI,46.7,12.9,23.4,32,https://huggingface.co/mistralai/Mixtral-8x7B-v0.1,Epoch AI
-28,21,Gemma 2 9B,112.48,107.06,117.3,2024-06-24,Google DeepMind,9.0,,4.5,8,https://huggingface.co/google/gemma-2-9b-it,Epoch AI
-29,21,Llama 3.1 8B,111.0,105.47,115.87,2024-07-23,Meta AI,8.0,,4.0,8,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Epoch AI
-30,21,Phi-3-mini,110.63,104.28,116.26,2024-04-23,Microsoft,3.8,,1.9,8,https://huggingface.co/microsoft/Phi-3-mini-4k-instruct,Epoch AI
-31,22,Llama 3 8B,109.2,103.56,113.9,2024-04-18,Meta AI,8.0,,4.0,8,https://huggingface.co/meta-llama/Meta-Llama-3-8B,Epoch AI
-32,21,Qwen2.5-Coder-7B,107.72,98.21,116.13,2024-09-18,Alibaba,7.6,,3.8,8,https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct,Epoch AI
-33,24,Gemma 7B,103.4,95.64,109.98,2024-02-21,Google DeepMind,8.5,,4.3,8,https://huggingface.co/google/gemma-7b,Epoch AI
-34,24,Mistral 7B,102.94,95.13,109.46,2023-09-27,Mistral AI,7.2,,3.6,8,https://huggingface.co/mistralai/Mistral-7B-v0.1,Hugging Face safetensors
-35,22,Yi-9B,102.43,91.46,111.95,2024-03-01,01.AI,8.8,,4.4,8,https://huggingface.co/01-ai/Yi-9B,Hugging Face safetensors
-36,24,Qwen-14B,102.04,93.31,109.47,2023-09-24,Alibaba,14.0,,7.0,12,https://huggingface.co/Qwen/Qwen-14B,Epoch AI
-37,25,DeepSeek-Coder-V2-Lite,99.87,89.62,109.26,2024-06-13,DeepSeek,15.7,2.4,7.9,12,https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Base,Hugging Face safetensors
-38,26,Falcon 2 11B,99.43,88.53,108.84,2024-05-09,Technology Innovation Institute,11.0,,5.5,8,https://huggingface.co/tiiuae/falcon-11B,Epoch AI
-39,27,InternLM-20B,99.28,89.6,107.31,2023-09-18,Shanghai AI Laboratory,20.0,,10.0,16,https://huggingface.co/internlm/internlm-20b,curated
-40,26,Qwen2.5-Coder-3B,97.31,83.88,108.98,2024-09-18,Alibaba,3.1,,1.5,8,https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct,Hugging Face safetensors
-41,30,Llama 2 13B,96.82,87.81,104.46,2023-07-18,Meta AI,13.0,,6.5,12,https://huggingface.co/meta-llama/Llama-2-13b-hf,Epoch AI
-42,30,LLaMA-33B,96.81,87.4,104.82,2023-02-24,Meta AI,32.5,,16.2,24,,Epoch AI
-43,30,Phi-2,96.58,86.85,104.63,2023-12-12,Microsoft,2.7,,1.4,8,https://huggingface.co/microsoft/phi-2,Epoch AI
-44,28,StarCoder2-15B,96.32,84.77,106.16,2024-02-20,"Hugging Face,ServiceNow,Nvidia,BigCode",15.0,,7.5,12,https://huggingface.co/bigcode/starcoder2-15b,Epoch AI
-45,32,Yi-6B,94.74,84.86,103.19,2023-11-22,01.AI,6.0,,3.0,8,https://huggingface.co/01-ai/Yi-6B,Epoch AI
-46,32,Baichuan2-13B,92.18,80.9,101.44,2023-09-06,Baichuan,13.0,,6.5,12,https://huggingface.co/baichuan-inc/Baichuan2-13B-Base,Epoch AI
-47,32,Falcon-40B,91.19,80.56,100.26,2023-05-25,Technology Innovation Institute,40.0,,20.0,32,https://huggingface.co/tiiuae/falcon-40b,Epoch AI
-48,32,Qwen-7B,89.61,78.41,98.98,2023-09-28,Alibaba,7.0,,3.5,8,https://huggingface.co/Qwen/Qwen-7B,Epoch AI
-49,32,Qwen2.5-Coder-1.5B,89.53,76.46,100.34,2024-09-18,Alibaba,1.5,,0.8,8,https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct,Epoch AI
-50,33,LLaMA-13B,85.82,74.28,96.05,2023-02-24,Meta AI,13.0,,6.5,12,,Epoch AI
-51,33,MPT-30B,85.82,74.27,95.78,2023-06-22,MosaicML,30.0,,15.0,24,,Epoch AI
-52,34,InternLM-7B,85.19,72.75,95.31,2023-07-05,Shanghai AI Laboratory,7.0,,3.5,8,https://huggingface.co/internlm/internlm-7b,curated
-53,35,Baichuan2-7B,84.05,71.01,94.74,2023-09-20,Baichuan,7.0,,3.5,8,https://huggingface.co/baichuan-inc/Baichuan2-7B-Base,Epoch AI
-54,35,INTELLECT-1,83.79,70.96,94.73,2024-11-29,Prime Intellect,10.0,,5.0,8,https://huggingface.co/PrimeIntellect/INTELLECT-1,Epoch AI
-55,35,Llama 2 7B,83.78,71.38,94.04,2023-07-18,Meta AI,7.0,,3.5,8,https://huggingface.co/meta-llama/Llama-2-7b-hf,Epoch AI
-56,39,LLaMA-7B,77.94,64.23,89.42,2023-02-24,Meta AI,6.7,,3.4,8,,Epoch AI
-57,37,DeepSeek Coder 33B,76.95,60.84,89.84,2023-11-02,"DeepSeek,Peking University",33.0,,16.5,24,https://huggingface.co/deepseek-ai/deepseek-coder-33b-base,Epoch AI
-58,39,Vicuna-13B v1.1,76.69,61.51,89.45,2023-04-12,LMSYS,13.0,,6.5,12,https://huggingface.co/lmsys/vicuna-13b-v1.1,curated
-59,40,Gemma 2B,76.19,61.91,88.4,2024-02-21,Google DeepMind,2.5,,1.3,8,https://huggingface.co/google/gemma-2b,Epoch AI
-60,39,CodeQwen1.5-7B,75.6,59.01,88.86,2024-04-15,Alibaba,7.2,,3.6,8,https://huggingface.co/Qwen/CodeQwen1.5-7B,Hugging Face safetensors
-61,41,ChatGLM2-6B,74.36,58.26,87.51,2023-06-24,Zhipu AI,6.2,,3.1,8,https://huggingface.co/zai-org/chatglm2-6b,curated
-62,43,MPT-7B,74.13,59.61,86.75,2023-05-05,MosaicML,7.0,,3.5,8,,Epoch AI
-63,43,Falcon-7B,73.77,58.87,86.45,2023-04-24,Technology Innovation Institute,7.0,,3.5,8,https://huggingface.co/tiiuae/falcon-7b,Epoch AI
-64,42,StarCoder2-7B,73.16,56.34,86.87,2024-02-20,"Hugging Face,ServiceNow,Nvidia,BigCode",7.0,,3.5,8,https://huggingface.co/bigcode/starcoder2-7b,Epoch AI
-65,43,XGen-7B,71.0,53.49,84.92,2023-06-27,Salesforce,6.7,,3.4,8,https://huggingface.co/Salesforce/xgen-7b-8k-base,Epoch AI
-66,46,Phi-1.5,69.15,50.68,83.78,2023-09-11,Microsoft,1.3,,0.7,8,https://huggingface.co/microsoft/phi-1_5,Epoch AI
-67,45,Qwen2.5-Coder-0.5B,68.75,49.37,84.44,2024-09-18,Alibaba,0.5,,0.2,8,https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct,Hugging Face safetensors
-68,46,DeepSeek Coder 6.7B,68.25,49.87,83.26,2023-11-02,"DeepSeek,Peking University",6.7,,3.4,8,https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base,Epoch AI
-69,46,StarCoder2-3B,67.46,49.1,82.68,2024-02-22,"Hugging Face,ServiceNow,Nvidia,BigCode",3.0,,1.5,8,https://huggingface.co/bigcode/starcoder2-3b,Epoch AI
-70,48,OpenLLaMA 7B,65.05,46.48,79.92,2023-06-07,OpenLM Research,7.0,,3.5,8,https://huggingface.co/openlm-research/open_llama_7b,curated
-71,49,Qwen-1.8B,60.55,40.69,76.79,2023-11-30,Alibaba,1.8,,0.9,8,https://huggingface.co/Qwen/Qwen-1_8B,Hugging Face safetensors
-72,50,RedPajama-INCITE-7B,58.72,38.54,75.16,2023-05-04,Together AI,6.9,,3.5,8,https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Base,curated
-73,52,Dolly 2.0 12B,56.64,36.48,73.84,2023-04-11,Databricks,12.0,,6.0,8,,Epoch AI
-74,56,Cerebras-GPT-13B,49.95,27.16,68.66,2023-03-20,Cerebras Systems,13.0,,6.5,12,,Epoch AI
+1,1,Muse Glimmer 1.5,156.34,154.1,158.74,2026-12-18,Meta AI,30.0,,15.0,24,,Epoch AI
+2,1,Muse Glimmer 1.5 INT4,154.73,152.55,157.04,2026-12-18,Meta AI,30.0,,15.0,24,,Epoch AI
+3,2,Inkling 2 Mini,151.02,149.22,152.88,2026-11-20,Thinking Machines,26.4,5.4,13.2,24,https://huggingface.co/thinkingmachines/Inkling-2-Mini,curated
+4,2,Qwen4-35B-A3B,150.89,148.88,153.02,2026-12-04,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen4-35B-A3B,tracked list (watchlist)
+5,3,Qwen3.8-27B,150.74,148.94,152.51,2026-08-14,Alibaba,27.0,,13.5,24,https://huggingface.co/Qwen/Qwen3.8-27B,Epoch AI
+6,5,Qwen3.6-27B,146.71,144.57,148.88,2026-04-22,Alibaba,27.0,,13.5,24,https://huggingface.co/Qwen/Qwen3.6-27B,Epoch AI
+7,6,Gemma 4 31B,145.89,144.0,147.74,2026-04-02,Google DeepMind,31.0,,15.5,24,https://huggingface.co/google/gemma-4-31B-it,Epoch AI
+8,6,Gemma 4 31B (QAT),145.36,143.11,147.63,2026-06-05,Google DeepMind,31.0,,15.5,24,https://huggingface.co/google/gemma-4-31B-it-qat-w4a16-ct,curated
+9,6,Qwen3.5-35B-A3B,143.9,141.36,146.49,2026-02-24,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen3.5-35B-A3B,Epoch AI
+10,6,Qwen3.6-35B-A3B,143.89,142.04,145.73,2026-04-14,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen3.6-35B-A3B,Epoch AI
+11,8,Gemma 4 26B-A4B,141.23,138.98,143.44,2026-04-02,Google DeepMind,25.2,3.8,12.6,24,https://huggingface.co/google/gemma-4-26B-A4B-it,Epoch AI
+12,10,Qwen3.5-9B,139.44,137.12,141.7,2026-02-24,Alibaba,9.0,,4.5,8,https://huggingface.co/Qwen/Qwen3.5-9B,Epoch AI
+13,11,Qwen3-30B-A3B-Thinking-2507,138.14,135.62,140.52,2025-07-30,Alibaba,30.5,3.3,15.3,24,https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507,Hugging Face safetensors
+14,11,Qwen3-32B,136.73,134.42,139.01,2025-04-29,Alibaba,32.8,,16.4,24,https://huggingface.co/Qwen/Qwen3-32B,Epoch AI
+15,11,QwQ-32B,136.38,133.66,139.05,2025-03-05,Alibaba,32.5,,16.2,24,https://huggingface.co/Qwen/QwQ-32B,Epoch AI
+16,12,Qwen3-14B,135.92,133.26,138.41,2025-04-29,Alibaba,14.8,,7.4,12,https://huggingface.co/Qwen/Qwen3-14B,Epoch AI
+17,12,gpt-oss-20b,134.76,132.15,137.17,2025-08-05,OpenAI,20.9,3.6,10.5,16,https://huggingface.co/openai/gpt-oss-20b,Epoch AI
+18,12,Qwen3-30B-A3B-Instruct-2507,134.59,131.69,137.29,2025-07-29,Alibaba,30.5,3.3,15.3,24,https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507,Hugging Face safetensors
+19,13,Qwen3-30B-A3B,134.09,131.47,136.54,2025-04-29,Alibaba,30.0,3.3,15.0,24,https://huggingface.co/Qwen/Qwen3-30B-A3B,Epoch AI
+20,14,Qwen3-8B,132.04,129.04,134.78,2025-04-28,Alibaba,8.2,,4.1,8,https://huggingface.co/Qwen/Qwen3-8B,Epoch AI
+21,17,Phi-4,129.71,126.71,132.5,2024-12-12,Microsoft Research,14.0,,7.0,12,https://huggingface.co/microsoft/phi-4,Epoch AI
+22,20,Gemma 3 27B,127.41,124.32,130.11,2025-03-12,Google DeepMind,27.0,,13.5,24,https://huggingface.co/google/gemma-3-27b-it,Epoch AI
+23,20,Mistral Small 3.1,126.36,123.14,129.46,2025-03-17,Mistral AI,24.0,,12.0,16,,Epoch AI
+24,22,Gemma 3 12B,120.61,116.07,124.65,2025-03-12,Google DeepMind,12.0,,6.0,8,,Epoch AI
+25,24,Gemma 2 27B,119.03,114.73,122.81,2024-06-24,Google DeepMind,27.0,,13.5,24,https://huggingface.co/google/gemma-2-27b-it,Epoch AI
+26,21,Qwen2.5-Coder-32B,118.83,109.7,128.05,2024-09-18,Alibaba,32.8,,16.4,24,https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct,Hugging Face safetensors
+27,24,Qwen2.5-7B,116.38,111.29,120.79,2024-09-19,Alibaba,7.6,,3.8,8,,Epoch AI
+28,24,Phi-3-small,116.14,110.23,121.57,2024-04-23,Microsoft,7.4,,3.7,8,https://huggingface.co/microsoft/Phi-3-small-8k-instruct,Epoch AI
+29,24,Mistral NeMo 12B,114.35,109.32,118.82,2024-07-18,Mistral AI,12.0,,6.0,8,https://huggingface.co/mistralai/Mistral-Nemo-Instruct-2407,Epoch AI
+30,24,Phi-3-medium,114.22,109.24,118.45,2024-04-23,Microsoft,14.0,,7.0,12,https://huggingface.co/microsoft/Phi-3-medium-4k-instruct,Epoch AI
+31,24,Qwen2.5-Coder-14B,113.69,104.47,122.14,2024-09-18,Alibaba,14.8,,7.4,12,https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct,Hugging Face safetensors
+32,24,Mixtral 8x7B,113.48,108.56,117.95,2023-12-11,Mistral AI,46.7,12.9,23.4,32,https://huggingface.co/mistralai/Mixtral-8x7B-v0.1,Epoch AI
+33,24,Gemma 2 9B,111.98,105.72,117.25,2024-06-24,Google DeepMind,9.0,,4.5,8,https://huggingface.co/google/gemma-2-9b-it,Epoch AI
+34,25,Llama 3.1 8B,110.85,104.61,116.06,2024-07-23,Meta AI,8.0,,4.0,8,https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct,Epoch AI
+35,25,Phi-3-mini,110.27,103.69,115.93,2024-04-23,Microsoft,3.8,,1.9,8,https://huggingface.co/microsoft/Phi-3-mini-4k-instruct,Epoch AI
+36,25,Yi-34B,110.26,104.3,115.52,2023-11-02,01.AI,34.0,,17.0,24,,Epoch AI
+37,25,Llama 3 8B,109.82,104.07,114.78,2024-04-18,Meta AI,8.0,,4.0,8,https://huggingface.co/meta-llama/Meta-Llama-3-8B,Epoch AI
+38,25,Qwen2.5-Coder-7B,107.16,97.52,115.89,2024-09-18,Alibaba,7.6,,3.8,8,https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct,Epoch AI
+39,29,Gemma 7B,102.64,94.83,109.37,2024-02-21,Google DeepMind,8.5,,4.3,8,https://huggingface.co/google/gemma-7b,Epoch AI
+40,31,Mistral 7B,102.28,94.28,109.18,2023-09-27,Mistral AI,7.2,,3.6,8,https://huggingface.co/mistralai/Mistral-7B-v0.1,Hugging Face safetensors
+41,26,Yi-9B,101.84,90.37,111.66,2024-03-01,01.AI,8.8,,4.4,8,https://huggingface.co/01-ai/Yi-9B,Hugging Face safetensors
+42,31,Qwen-14B,101.13,91.99,108.8,2023-09-24,Alibaba,14.0,,7.0,12,https://huggingface.co/Qwen/Qwen-14B,Epoch AI
+43,32,DeepSeek-Coder-V2-Lite,98.74,87.83,108.23,2024-06-13,DeepSeek,15.7,2.4,7.9,12,https://huggingface.co/deepseek-ai/DeepSeek-Coder-V2-Lite-Base,Hugging Face safetensors
+44,32,Falcon 2 11B,98.35,87.08,108.15,2024-05-09,Technology Innovation Institute,11.0,,5.5,8,https://huggingface.co/tiiuae/falcon-11B,Epoch AI
+45,32,InternLM-20B,98.21,87.88,107.09,2023-09-18,Shanghai AI Laboratory,20.0,,10.0,16,https://huggingface.co/internlm/internlm-20b,curated
+46,31,Qwen2.5-Coder-3B,96.12,81.47,108.62,2024-09-18,Alibaba,3.1,,1.5,8,https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct,Hugging Face safetensors
+47,37,LLaMA-33B,95.65,85.94,104.01,2023-02-24,Meta AI,32.5,,16.2,24,,Epoch AI
+48,36,Phi-2,95.6,85.3,104.18,2023-12-12,Microsoft,2.7,,1.4,8,https://huggingface.co/microsoft/phi-2,Epoch AI
+49,33,StarCoder2-15B,95.59,83.72,105.36,2024-02-20,"Hugging Face,ServiceNow,Nvidia,BigCode",15.0,,7.5,12,https://huggingface.co/bigcode/starcoder2-15b,Epoch AI
+50,38,Llama 2 13B,94.59,84.42,103.06,2023-07-18,Meta AI,13.0,,6.5,12,https://huggingface.co/meta-llama/Llama-2-13b-hf,Epoch AI
+51,38,Yi-6B,93.43,82.45,102.67,2023-11-22,01.AI,6.0,,3.0,8,https://huggingface.co/01-ai/Yi-6B,Epoch AI
+52,38,Baichuan2-13B,90.8,79.32,100.76,2023-09-06,Baichuan,13.0,,6.5,12,https://huggingface.co/baichuan-inc/Baichuan2-13B-Base,Epoch AI
+53,38,Falcon-40B,89.64,78.29,99.1,2023-05-25,Technology Innovation Institute,40.0,,20.0,32,https://huggingface.co/tiiuae/falcon-40b,Epoch AI
+54,38,Qwen2.5-Coder-1.5B,88.04,74.65,99.21,2024-09-18,Alibaba,1.5,,0.8,8,https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct,Epoch AI
+55,38,Qwen-7B,87.89,75.97,97.9,2023-09-28,Alibaba,7.0,,3.5,8,https://huggingface.co/Qwen/Qwen-7B,Epoch AI
+56,40,LLaMA-13B,83.95,71.62,94.43,2023-02-24,Meta AI,13.0,,6.5,12,,Epoch AI
+57,40,MPT-30B,83.9,71.13,94.64,2023-06-22,MosaicML,30.0,,15.0,24,,Epoch AI
+58,41,InternLM-7B,83.52,70.68,94.03,2023-07-05,Shanghai AI Laboratory,7.0,,3.5,8,https://huggingface.co/internlm/internlm-7b,curated
+59,41,Baichuan2-7B,82.41,68.9,93.76,2023-09-20,Baichuan,7.0,,3.5,8,https://huggingface.co/baichuan-inc/Baichuan2-7B-Base,Epoch AI
+60,41,INTELLECT-1,82.21,68.74,93.67,2024-11-29,Prime Intellect,10.0,,5.0,8,https://huggingface.co/PrimeIntellect/INTELLECT-1,Epoch AI
+61,41,Llama 2 7B,81.82,68.79,92.88,2023-07-18,Meta AI,7.0,,3.5,8,https://huggingface.co/meta-llama/Llama-2-7b-hf,Epoch AI
+62,43,LLaMA-7B,75.74,60.5,87.93,2023-02-24,Meta AI,6.7,,3.4,8,,Epoch AI
+63,43,Vicuna-13B v1.1,74.6,57.75,88.27,2023-04-12,LMSYS,13.0,,6.5,12,https://huggingface.co/lmsys/vicuna-13b-v1.1,curated
+64,43,DeepSeek Coder 33B,74.42,57.31,88.18,2023-11-02,"DeepSeek,Peking University",33.0,,16.5,24,https://huggingface.co/deepseek-ai/deepseek-coder-33b-base,Epoch AI
+65,46,Gemma 2B,74.15,58.62,86.98,2024-02-21,Google DeepMind,2.5,,1.3,8,https://huggingface.co/google/gemma-2b,Epoch AI
+66,45,CodeQwen1.5-7B,73.29,56.16,87.48,2024-04-15,Alibaba,7.2,,3.6,8,https://huggingface.co/Qwen/CodeQwen1.5-7B,Hugging Face safetensors
+67,47,ChatGLM2-6B,72.53,55.42,85.84,2023-06-24,Zhipu AI,6.2,,3.1,8,https://huggingface.co/zai-org/chatglm2-6b,curated
+68,48,MPT-7B,71.53,55.8,84.54,2023-05-05,MosaicML,7.0,,3.5,8,,Epoch AI
+69,48,Falcon-7B,71.34,55.22,84.65,2023-04-24,Technology Innovation Institute,7.0,,3.5,8,https://huggingface.co/tiiuae/falcon-7b,Epoch AI
+70,47,StarCoder2-7B,70.81,53.34,85.6,2024-02-20,"Hugging Face,ServiceNow,Nvidia,BigCode",7.0,,3.5,8,https://huggingface.co/bigcode/starcoder2-7b,Epoch AI
+71,50,Baichuan1-7B,69.89,52.91,83.65,2023-06-01,Baichuan,7.0,,3.5,8,https://huggingface.co/baichuan-inc/Baichuan-7B,Epoch AI
+72,50,XGen-7B,68.27,50.55,83.47,2023-06-27,Salesforce,6.7,,3.4,8,https://huggingface.co/Salesforce/xgen-7b-8k-base,Epoch AI
+73,50,Qwen2.5-Coder-0.5B,66.57,45.98,82.86,2024-09-18,Alibaba,0.5,,0.2,8,https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct,Hugging Face safetensors
+74,51,Phi-1.5,66.39,46.6,81.76,2023-09-11,Microsoft,1.3,,0.7,8,https://huggingface.co/microsoft/phi-1_5,Epoch AI
+75,51,DeepSeek Coder 6.7B,65.35,45.29,81.54,2023-11-02,"DeepSeek,Peking University",6.7,,3.4,8,https://huggingface.co/deepseek-ai/deepseek-coder-6.7b-base,Epoch AI
+76,52,StarCoder2-3B,64.63,44.83,80.45,2024-02-22,"Hugging Face,ServiceNow,Nvidia,BigCode",3.0,,1.5,8,https://huggingface.co/bigcode/starcoder2-3b,Epoch AI
+77,54,OpenLLaMA 7B,61.74,42.85,77.88,2023-06-07,OpenLM Research,7.0,,3.5,8,https://huggingface.co/openlm-research/open_llama_7b,curated
+78,55,RedPajama-INCITE-7B,58.6,37.87,75.86,2023-05-04,Together AI,6.9,,3.5,8,https://huggingface.co/togethercomputer/RedPajama-INCITE-7B-Base,curated
+79,56,Dolly 2.0 12B,56.81,36.63,74.29,2023-04-11,Databricks,12.0,,6.0,8,,Epoch AI
+80,56,Qwen-1.8B,53.65,32.37,71.77,2023-11-30,Alibaba,1.8,,0.9,8,https://huggingface.co/Qwen/Qwen-1_8B,Hugging Face safetensors
+81,62,Cerebras-GPT-13B,49.17,25.3,68.41,2023-03-20,Cerebras Systems,13.0,,6.5,12,,Epoch AI

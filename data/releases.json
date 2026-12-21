@@ -10,8 +10,8 @@
   "active_b": 3.0,
   "params_all_in_b": 31.6,
   "weights_gb": null,
-  "likes": 326,
-  "downloads": 4868
+  "likes": 686,
+  "downloads": 7907
  },
  {
   "hf_repo": "meta-models/Muse-Glimmer-1.5-30B",
@@ -24,8 +24,8 @@
   "active_b": null,
   "params_all_in_b": 29.8,
   "weights_gb": null,
-  "likes": 964,
-  "downloads": 14907
+  "likes": 1272,
+  "downloads": 24309
  },
  {
   "hf_repo": "Nanbeige/Nanbeige4.3-3B",
@@ -37,8 +37,8 @@
   "params_b": 3.0,
   "active_b": null,
   "params_all_in_b": 4.2,
-  "likes": 1734,
-  "downloads": 22115,
+  "likes": 1763,
+  "downloads": 23144,
   "weights_gb": null
  },
  {
@@ -51,8 +51,8 @@
   "params_b": 35.0,
   "active_b": 3.0,
   "params_all_in_b": 56.8,
-  "likes": 10857,
-  "downloads": 439362,
+  "likes": 11058,
+  "downloads": 455790,
   "weights_gb": null
  },
  {
@@ -65,8 +65,8 @@
   "params_b": 39.8,
   "active_b": null,
   "params_all_in_b": 39.8,
-  "likes": 414,
-  "downloads": 8868,
+  "likes": 415,
+  "downloads": 9115,
   "weights_gb": null
  },
  {
@@ -79,9 +79,23 @@
   "params_b": 8.0,
   "active_b": null,
   "params_all_in_b": 8.7,
-  "likes": 226,
-  "downloads": 11906,
+  "likes": 227,
+  "downloads": 12382,
   "weights_gb": null
+ },
+ {
+  "hf_repo": "allenai/DR-Tulu2-4B",
+  "first_seen": "2026-12-21",
+  "name": "DR-Tulu2-4B",
+  "org": "Allen Institute for AI",
+  "country": "United States of America",
+  "created": "2026-11-30",
+  "params_b": 4.0,
+  "active_b": null,
+  "params_all_in_b": 4.5,
+  "weights_gb": null,
+  "likes": 100,
+  "downloads": 9998
  },
  {
   "hf_repo": "allenai/Molmo3-4B",
