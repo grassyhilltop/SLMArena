@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T20:14:54+00:00",
- "today": "2026-12-21",
- "epoch_fetched": "2026-12-21",
+ "generated": "2026-12-22T17:58:31+00:00",
+ "today": "2026-12-22",
+ "epoch_fetched": "2026-12-22",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -2804,7 +2804,7 @@
    "value": 157.15,
    "ref_model": "GPT-5.2 Pro",
    "ref_date": "2025-12-11",
-   "as_of": "2025-12-21",
+   "as_of": "2025-12-22",
    "ref_params_b": null
   }
  ],
@@ -3272,7 +3272,7 @@
    "sxx": 22.652204050201522,
    "s": 4.162806451935401,
    "t": 1.753,
-   "trend_today": 157.85,
+   "trend_today": 157.89,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3316,7 +3316,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "points": 9,
    "slope_per_year": 10.5,
    "r2": 0.96,
@@ -3327,7 +3327,7 @@
    "sxx": 3.4176084735514483,
    "s": 1.5026166032597892,
    "t": 1.895,
-   "trend_today": 153.83,
+   "trend_today": 153.86,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3382,7 +3382,7 @@
    "sxx": 23.829506648552794,
    "s": 4.127500112436822,
    "t": 1.746,
-   "trend_today": 157.88,
+   "trend_today": 157.93,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3426,7 +3426,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "points": 9,
    "slope_per_year": 12.34,
    "r2": 0.921,
@@ -3437,7 +3437,7 @@
    "sxx": 3.151622359833849,
    "s": 2.4265055952182037,
    "t": 1.895,
-   "trend_today": 154.1,
+   "trend_today": 154.13,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3650,7 +3650,7 @@
     "eci": 156.34,
     "frontier_model": "GPT-5.2 Pro",
     "frontier_date": "2025-12-11",
-    "months": 12.3
+    "months": 12.4
    }
   },
   "anthropic": {
@@ -3832,7 +3832,7 @@
     "eci": 156.34,
     "frontier_model": "GPT-5.2 Pro",
     "frontier_date": "2025-12-11",
-    "months": 12.3
+    "months": 12.4
    }
   }
  },
@@ -4120,7 +4120,7 @@
    "anthropic": 151.02
   },
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "frontier": 177.39,
    "fit32": 156.34,
    "anthropic": 156.34
@@ -7592,94 +7592,5 @@
    "hf_repo": ""
   }
  ],
- "events": [
-  {
-   "type": "new_leader",
-   "title": "New No. 1 single-GPU model: Muse Glimmer 1.5 (ECI 156.3)",
-   "detail": "Muse Glimmer 1.5 (Meta AI, 30.0B) now tops the leaderboard.",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "url_label": "Announcement",
-   "key": "Muse Glimmer 1.5"
-  },
-  {
-   "type": "top3",
-   "title": "Muse Glimmer 1.5 INT4 enters the top 3 (ECI 154.7)",
-   "detail": "Rank 2 of 81 single-GPU models.",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "url_label": "Announcement",
-   "key": "Muse Glimmer 1.5 INT4"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Muse Glimmer 1.5 (ECI 156.3, rank 1)",
-   "detail": "30.0B parameters, released 2026-12-18.",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "url_label": "Announcement",
-   "key": "Muse Glimmer 1.5"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Muse Glimmer 1.5 INT4 (ECI 154.7, rank 2)",
-   "detail": "30.0B parameters, released 2026-12-18.",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "url_label": "Announcement",
-   "key": "Muse Glimmer 1.5 INT4"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Mistral Small 3.1 (ECI 126.4, rank 23)",
-   "detail": "24.0B parameters, released 2025-03-17.",
-   "url": "https://mistral.ai/news/mistral-small-3-1",
-   "url_label": "Announcement",
-   "key": "Mistral Small 3.1"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Gemma 3 12B (ECI 120.6, rank 24)",
-   "detail": "12.0B parameters, released 2025-03-12.",
-   "url": "https://storage.googleapis.com/deepmind-media/gemma/Gemma3Report.pdf",
-   "url_label": "Announcement",
-   "key": "Gemma 3 12B"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Qwen2.5-7B (ECI 116.4, rank 27)",
-   "detail": "7.6B parameters, released 2024-09-19.",
-   "url": "https://qwenlm.github.io/blog/qwen2.5/",
-   "url_label": "Announcement",
-   "key": "Qwen2.5-7B"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Yi-34B (ECI 110.3, rank 36)",
-   "detail": "34.0B parameters, released 2023-11-02.",
-   "url": "https://arxiv.org/abs/2403.04652",
-   "url_label": "Announcement",
-   "key": "Yi-34B"
-  },
-  {
-   "type": "new_model",
-   "title": "New single-GPU model scored: Baichuan1-7B (ECI 69.9, rank 71)",
-   "detail": "7.0B parameters, released 2023-06-01.",
-   "url": "https://huggingface.co/baichuan-inc/Baichuan-7B",
-   "url_label": "Model card",
-   "key": "Baichuan1-7B"
-  },
-  {
-   "type": "release",
-   "title": "New single-GPU model released: DR-Tulu2-4B (Allen Institute for AI, 4B)",
-   "detail": "Released on Hugging Face on 2026-11-30: https://huggingface.co/allenai/DR-Tulu2-4B . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
-   "url": "https://huggingface.co/allenai/DR-Tulu2-4B",
-   "url_label": "Model card",
-   "key": "release:allenai/DR-Tulu2-4B"
-  },
-  {
-   "type": "threshold",
-   "title": "A single-GPU model reached Anthropic's self-replication floor on the ECI (153.0)",
-   "detail": "Muse Glimmer 1.5 scores 156.3 on the ECI, at or above GLM-5.2, the only open-weight model that completed end-to-end replication in Anthropic's simplified evaluation. The ECI is a general capability index and only a rough proxy for replication ability; this does not show that Muse Glimmer 1.5 can self-replicate.",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-   "url_label": "Announcement",
-   "key": "selfrep:GLM-5.2"
-  }
- ]
+ "events": []
 }
