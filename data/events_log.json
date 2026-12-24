@@ -196,5 +196,14 @@
   "url_label": "Announcement",
   "key": "selfrep:GLM-5.2",
   "date": "2026-12-21"
+ },
+ {
+  "type": "release",
+  "title": "New single-GPU model released: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (NVIDIA, 4B)",
+  "detail": "Released on Hugging Face on 2026-12-20: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "url_label": "Model card",
+  "key": "release:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+  "date": "2026-12-24"
  }
 ]

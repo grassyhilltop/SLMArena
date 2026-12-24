@@ -522,9 +522,9 @@
  "google/gemma-4-31B-it-qat-w4a16-ct": {
   "id": "google/gemma-4-31B-it-qat-w4a16-ct",
   "params_b": 32.68,
-  "downloads": 251779,
-  "likes": 98,
-  "fetched": "2026-12-17"
+  "downloads": 123441,
+  "likes": 99,
+  "fetched": "2026-12-24"
  },
  "Qwen/Qwen4-35B-A3B": {
   "id": "Qwen/Qwen4-35B-A3B",

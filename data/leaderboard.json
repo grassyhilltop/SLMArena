@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T17:54:07+00:00",
- "today": "2026-12-23",
- "epoch_fetched": "2026-12-23",
+ "generated": "2026-12-24T17:43:52+00:00",
+ "today": "2026-12-24",
+ "epoch_fetched": "2026-12-24",
  "rule": {
   "max_params_b": 48.0,
   "vram_gb": 32,
@@ -260,8 +260,8 @@
    "anthropic_class": true,
    "hf_repo": "google/gemma-4-31B-it-qat-w4a16-ct",
    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/",
-   "downloads": 251779,
-   "likes": 98,
+   "downloads": 123441,
+   "likes": 99,
    "note": "Quantization-aware-trained 4-bit release of Gemma 4 31B IT (June 2026); Epoch scored the w4a16 build.",
    "rank": 8,
    "rank_ub": 6,
@@ -2804,7 +2804,7 @@
    "value": 157.21,
    "ref_model": "GPT-5.2 Pro",
    "ref_date": "2025-12-11",
-   "as_of": "2025-12-23",
+   "as_of": "2025-12-24",
    "ref_params_b": null
   }
  ],
@@ -3272,7 +3272,7 @@
    "sxx": 22.652204050201522,
    "s": 4.154922995219726,
    "t": 1.753,
-   "trend_today": 158.0,
+   "trend_today": 158.04,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3316,7 +3316,7 @@
   "fit32|last24": {
    "def": "fit32",
    "window": "last24",
-   "start": "2024-12-23",
+   "start": "2024-12-24",
    "points": 9,
    "slope_per_year": 10.61,
    "r2": 0.954,
@@ -3327,7 +3327,7 @@
    "sxx": 3.4176084735514483,
    "s": 1.636379245457381,
    "t": 1.895,
-   "trend_today": 154.0,
+   "trend_today": 154.03,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3382,7 +3382,7 @@
    "sxx": 23.829506648552794,
    "s": 4.126513451570913,
    "t": 1.746,
-   "trend_today": 158.04,
+   "trend_today": 158.08,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -3426,7 +3426,7 @@
   "anthropic|last24": {
    "def": "anthropic",
    "window": "last24",
-   "start": "2024-12-23",
+   "start": "2024-12-24",
    "points": 9,
    "slope_per_year": 12.47,
    "r2": 0.918,
@@ -3437,7 +3437,7 @@
    "sxx": 3.151622359833849,
    "s": 2.499971045265926,
    "t": 1.895,
-   "trend_today": 154.29,
+   "trend_today": 154.32,
    "best": {
     "id": "muse-glimmer-1-5",
     "name": "Muse Glimmer 1.5",
@@ -4120,7 +4120,7 @@
    "anthropic": 150.96
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "frontier": 177.25,
    "fit32": 156.81,
    "anthropic": 156.81
@@ -4229,6 +4229,21 @@
   ]
  },
  "watchlist": [
+  {
+   "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "org": "NVIDIA",
+   "hf_repo": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "date": "2026-12-20",
+   "params_b": 4.0,
+   "active_b": null,
+   "country": "United States of America",
+   "region": "US",
+   "aa_index": null,
+   "auto": true,
+   "note": "New on Hugging Face 2026-12-20; found by the daily release scan. No benchmark claims added yet, so no estimate.",
+   "fully_open": false,
+   "estimate": null
+  },
   {
    "name": "Nemotron-Labs-Cascade-3-30B-A3B",
    "org": "NVIDIA",
@@ -7592,5 +7607,14 @@
    "hf_repo": ""
   }
  ],
- "events": []
+ "events": [
+  {
+   "type": "release",
+   "title": "New single-GPU model released: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 (NVIDIA, 4B)",
+   "detail": "Released on Hugging Face on 2026-12-20: https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 . Epoch has not scored it yet; it is now tracked, and its official score will be announced when it arrives.",
+   "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+   "url_label": "Model card",
+   "key": "release:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+  }
+ ]
 }
