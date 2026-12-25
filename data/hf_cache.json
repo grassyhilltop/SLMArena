@@ -529,9 +529,9 @@
  "Qwen/Qwen4-35B-A3B": {
   "id": "Qwen/Qwen4-35B-A3B",
   "params_b": 56.82,
-  "downloads": 403520,
-  "likes": 10491,
-  "fetched": "2026-12-18"
+  "downloads": 536454,
+  "likes": 11697,
+  "fetched": "2026-12-25"
  },
  "search:Mistral Large 2 (Nov 2024)": {
   "hit": null,
