@@ -535,13 +535,13 @@
  },
  "search:Mistral Large 2 (Nov 2024)": {
   "hit": null,
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-28"
  },
  "baichuan-inc/Baichuan-7B": {
   "id": "baichuan-inc/Baichuan-7B",
   "params_b": null,
-  "downloads": 30673,
+  "downloads": 25024,
   "likes": 841,
-  "fetched": "2026-12-21"
+  "fetched": "2026-12-28"
  }
 }
