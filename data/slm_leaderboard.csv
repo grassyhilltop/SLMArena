@@ -1,6 +1,6 @@
 rank,rank_ub,model,eci,eci_ci_low,eci_ci_high,release_date,organization,params_b,active_b,vram_4bit_gb,smallest_gpu_gb,hugging_face,params_source
 1,1,Muse Glimmer 1.5,156.39,154.21,158.76,2026-12-18,Meta AI,30.0,,15.0,24,,Epoch AI
-2,1,Muse Glimmer 1.5 INT4,154.7,152.45,157.12,2026-12-18,Meta AI,30.0,,15.0,24,,Epoch AI
+2,1,Muse Glimmer 1.5 INT4,154.7,152.45,157.12,2026-12-18,Meta AI,30.0,,15.0,24,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF,Epoch AI
 3,2,Inkling 2 Mini,150.88,149.11,152.74,2026-11-20,Thinking Machines,26.4,5.4,13.2,24,https://huggingface.co/thinkingmachines/Inkling-2-Mini,curated
 4,2,Qwen4-35B-A3B,150.69,148.6,152.84,2026-12-04,Alibaba,35.0,3.0,17.5,24,https://huggingface.co/Qwen/Qwen4-35B-A3B,tracked list (watchlist)
 5,2,Qwen3.8-27B,150.66,148.91,152.49,2026-08-14,Alibaba,27.0,,13.5,24,https://huggingface.co/Qwen/Qwen3.8-27B,Epoch AI

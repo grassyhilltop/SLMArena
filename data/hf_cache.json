@@ -529,9 +529,9 @@
  "Qwen/Qwen4-35B-A3B": {
   "id": "Qwen/Qwen4-35B-A3B",
   "params_b": 56.82,
-  "downloads": 536454,
-  "likes": 11697,
-  "fetched": "2026-12-25"
+  "downloads": 657885,
+  "likes": 12784,
+  "fetched": "2027-01-01"
  },
  "search:Mistral Large 2 (Nov 2024)": {
   "hit": null,
@@ -543,5 +543,12 @@
   "downloads": 25024,
   "likes": 841,
   "fetched": "2026-12-28"
+ },
+ "meta-models/Muse-Glimmer-1.5-30B-GGUF": {
+  "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+  "params_b": null,
+  "downloads": 2722444,
+  "likes": 652,
+  "fetched": "2027-01-01"
  }
 }

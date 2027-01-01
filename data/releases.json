@@ -10,8 +10,8 @@
   "active_b": null,
   "params_all_in_b": 4.1,
   "weights_gb": null,
-  "likes": 474,
-  "downloads": 12247
+  "likes": 483,
+  "downloads": 15447
  },
  {
   "hf_repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
@@ -24,8 +24,8 @@
   "active_b": 3.0,
   "params_all_in_b": 31.6,
   "weights_gb": null,
-  "likes": 1457,
-  "downloads": 27255
+  "likes": 1474,
+  "downloads": 32667
  },
  {
   "hf_repo": "meta-models/Muse-Glimmer-1.5-30B",
